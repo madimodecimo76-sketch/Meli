@@ -1,0 +1,51 @@
+[
+ {
+  "texto": "Argos quería ser el decorador oficial de la Navidad.",
+  "inicio": 0.2,
+  "fin": 3.132,
+  "velocidad": 1.0,
+  "ritmo": 6.14
+ },
+ {
+  "texto": "Pero el árbol del año pasado ya estaba… bien chimuelo.",
+  "inicio": 3.292,
+  "fin": 6.499,
+  "velocidad": 0.885,
+  "ritmo": 5.93
+ },
+ {
+  "texto": "Así que pidió este árbol de 1.3 metros, con luces LED y guirnalda.",
+  "inicio": 6.659,
+  "fin": 10.822,
+  "velocidad": 1.086,
+  "ritmo": 5.76
+ },
+ {
+  "texto": "Lo armó en un ratito… bueno, casi.",
+  "inicio": 10.982,
+  "fin": 13.021,
+  "velocidad": 1.0,
+  "ritmo": 5.89
+ },
+ {
+  "texto": "Más de mil vendidos, y hoy con 70% de descuento y envío gratis.",
+  "inicio": 13.181,
+  "fin": 16.781,
+  "velocidad": 1.253,
+  "ritmo": 6.11
+ },
+ {
+  "texto": "Link de compra en la descripción.",
+  "inicio": 16.941,
+  "fin": 18.406,
+  "velocidad": 1.256,
+  "ritmo": 6.14
+ },
+ {
+  "texto": "Envío a todo México con Mercado Libre.",
+  "inicio": 18.566,
+  "fin": 20.992,
+  "velocidad": 1.0,
+  "ritmo": 5.77
+ }
+]

@@ -1,0 +1,73 @@
+{
+  "cobertor": {
+    "titulo": "Argos vs. la cobija de la abuela",
+    "gancho": "Argos vs. la cobija de la abuela 😵",
+    "producto": "cobertor.png",
+    "bloques": [
+      ["Cada noche, Argos peleaba con la cobija de la abuela.", "Cada noche, Argos peleaba con la cobija de la abuela."],
+      ["Pesaba tanto, que una vez lo tuvieron que rescatar.", "Pesaba tanto, que una vez lo tuvieron que rescatar."],
+      ["Hasta que encontró este cobertor matrimonial: ligero, suave y calientito.", "Hasta que encontró este cobertor matrimonial: ligero, suave y calientito."],
+      ["Ahora se tapa solito… y hasta le sobra cobija.", "Ahora se tapa solito, y hasta le sobra cobija."],
+      ["4.6 estrellas y más de 5 mil vendidos.", "Cuatro punto seis estrellas y más de cinco mil vendidos."],
+      ["Hoy con 28% de descuento y envío gratis.", "Hoy con veintiocho por ciento de descuento y envío gratis."],
+      ["Link de compra en la descripción.", "Link de compra en la descripción."],
+      ["Envío a todo México con Mercado Libre.", "Envío a todo México con Mercado Libre."]
+    ],
+    "claves": ["argos", "cobija", "abuela", "rescatar", "cobertor", "ligero", "suave", "calientito", "solito", "sobra", "4.6", "estrellas", "5", "mil", "vendidos", "28%", "descuento", "envío", "gratis", "link", "descripción", "todo", "méxico"],
+    "precio": "$185", "antes": "$260", "descuento": "−28%", "rating": "4.6", "vendidos": "+5 mil vendidos",
+    "chips": ["Ligero", "Suave", "Calientito"]
+  },
+  "arbol": {
+    "titulo": "Argos, el decorador navideño",
+    "gancho": "Argos quiere ser decorador navideño 🎄",
+    "producto": "arbol.png",
+    "bloques": [
+      ["Argos quería ser el decorador oficial de la Navidad.", "Argos quería ser el decorador oficial de la Navidad."],
+      ["Pero el árbol del año pasado ya estaba… bien chimuelo.", "Pero el árbol del año pasado ya estaba, bien chimuelo."],
+      ["Así que pidió este árbol de 1.3 metros, con luces LED y guirnalda.", "Así que pidió este árbol de uno punto tres metros, con luces led y guirnalda."],
+      ["Lo armó en un ratito… bueno, casi.", "Lo armó en un ratito. Bueno, casi."],
+      ["Más de mil vendidos, y hoy con 70% de descuento y envío gratis.", "Más de mil vendidos, y hoy con setenta por ciento de descuento y envío gratis."],
+      ["Link de compra en la descripción.", "Link de compra en la descripción."],
+      ["Envío a todo México con Mercado Libre.", "Envío a todo México con Mercado Libre."]
+    ],
+    "claves": ["argos", "decorador", "navidad", "chimuelo", "árbol", "1.3", "metros", "luces", "led", "guirnalda", "casi", "mil", "vendidos", "70%", "descuento", "envío", "gratis", "link", "descripción", "todo", "méxico"],
+    "precio": "$298", "antes": "$998", "descuento": "−70%", "rating": "", "vendidos": "+1,000 vendidos",
+    "chips": ["1.3 m", "Luces LED", "Guirnalda"]
+  },
+  "botas": {
+    "titulo": "Argos y los zapatos del humano",
+    "gancho": "El humano de Argos trabaja de pie 🥾",
+    "producto": "botas.png",
+    "bloques": [
+      ["El humano de Argos trabaja todo el día de pie.", "El humano de Argos trabaja todo el día de pie."],
+      ["Y sus zapatos viejos ya tenían más hoyos que un queso.", "Y sus zapatos viejos ya tenían más hoyos que un queso."],
+      ["Así que Argos le regaló estas botas de trabajo industriales con casquillo.", "Así que Argos le regaló estas botas de trabajo industriales con casquillo."],
+      ["Ahora llega feliz a casa… y Argos ya no se desmaya con el olor.", "Ahora llega feliz a casa, y Argos ya no se desmaya con el olor."],
+      ["4.7 estrellas y más de 10 mil vendidos.", "Cuatro punto siete estrellas y más de diez mil vendidos."],
+      ["Hoy con 54% de descuento y envío gratis.", "Hoy con cincuenta y cuatro por ciento de descuento y envío gratis."],
+      ["Link de compra en la descripción.", "Link de compra en la descripción."],
+      ["Envío a todo México con Mercado Libre.", "Envío a todo México con Mercado Libre."]
+    ],
+    "claves": ["argos", "pie", "hoyos", "queso", "botas", "industriales", "casquillo", "feliz", "desmaya", "olor", "4.7", "estrellas", "10", "mil", "vendidos", "54%", "descuento", "envío", "gratis", "link", "descripción", "todo", "méxico"],
+    "precio": "$566.25", "antes": "$1,239", "descuento": "−54%", "rating": "4.7", "vendidos": "+10 mil vendidos",
+    "chips": ["Industriales", "Con casquillo", "Cómodas"]
+  },
+  "ottocast": {
+    "titulo": "Argos, el copiloto",
+    "gancho": "Argos, copiloto oficial 🚗",
+    "producto": "ottocast.png",
+    "bloques": [
+      ["Argos es el copiloto oficial de la familia.", "Argos es el copiloto oficial de la familia."],
+      ["Pero cada vez que subían al coche, terminaba enredado en el cable del celular.", "Pero cada vez que subían al coche, terminaba enredado en el cable del celular."],
+      ["Así que encontró este adaptador inalámbrico para CarPlay y Android Auto.", "Así que encontró este adaptador inalámbrico para Car Play y Android Auto."],
+      ["Se conecta solito, sin cables… y Argos ya pone la música.", "Se conecta solito, sin cables, y Argos ya pone la música."],
+      ["4.6 estrellas, más de 5 mil vendidos y 57% de descuento.", "Cuatro punto seis estrellas, más de cinco mil vendidos y cincuenta y siete por ciento de descuento."],
+      ["Con envío gratis y 3 meses sin intereses.", "Con envío gratis y tres meses sin intereses."],
+      ["Link de compra en la descripción.", "Link de compra en la descripción."],
+      ["Envío a todo México con Mercado Libre.", "Envío a todo México con Mercado Libre."]
+    ],
+    "claves": ["argos", "copiloto", "enredado", "cable", "adaptador", "inalámbrico", "carplay", "android", "auto", "solito", "música", "4.6", "estrellas", "5", "mil", "vendidos", "57%", "descuento", "envío", "gratis", "3", "meses", "intereses", "link", "descripción", "todo", "méxico"],
+    "precio": "$450.92", "antes": "$1,072", "descuento": "−57%", "rating": "4.6", "vendidos": "+5 mil vendidos",
+    "chips": ["Inalámbrico", "CarPlay", "Android Auto"]
+  }
+}

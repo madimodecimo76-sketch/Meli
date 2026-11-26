@@ -1,0 +1,58 @@
+[
+ {
+  "texto": "Cada noche, Argos peleaba con la cobija de la abuela.",
+  "inicio": 0.2,
+  "fin": 3.366,
+  "velocidad": 1.0,
+  "ritmo": 6.0
+ },
+ {
+  "texto": "Pesaba tanto, que una vez lo tuvieron que rescatar.",
+  "inicio": 3.526,
+  "fin": 6.464,
+  "velocidad": 1.0,
+  "ritmo": 5.79
+ },
+ {
+  "texto": "Hasta que encontró este cobertor matrimonial: ligero, suave y calientito.",
+  "inicio": 6.624,
+  "fin": 10.634,
+  "velocidad": 1.0,
+  "ritmo": 5.98
+ },
+ {
+  "texto": "Ahora se tapa solito… y hasta le sobra cobija.",
+  "inicio": 10.794,
+  "fin": 13.582,
+  "velocidad": 0.945,
+  "ritmo": 6.1
+ },
+ {
+  "texto": "4.6 estrellas y más de 5 mil vendidos.",
+  "inicio": 13.742,
+  "fin": 16.462,
+  "velocidad": 1.239,
+  "ritmo": 5.88
+ },
+ {
+  "texto": "Hoy con 28% de descuento y envío gratis.",
+  "inicio": 16.622,
+  "fin": 19.388,
+  "velocidad": 1.3,
+  "ritmo": 5.79
+ },
+ {
+  "texto": "Link de compra en la descripción.",
+  "inicio": 19.548,
+  "fin": 21.013,
+  "velocidad": 1.256,
+  "ritmo": 6.14
+ },
+ {
+  "texto": "Envío a todo México con Mercado Libre.",
+  "inicio": 21.173,
+  "fin": 23.599,
+  "velocidad": 1.0,
+  "ritmo": 5.77
+ }
+]

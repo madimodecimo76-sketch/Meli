@@ -1,0 +1,58 @@
+[
+ {
+  "texto": "¡Uf, qué frío! Argos ya no aguantaba más.",
+  "inicio": 0.2,
+  "fin": 2.251,
+  "velocidad": 1.3,
+  "ritmo": 5.85
+ },
+ {
+  "texto": "Así que agarró el celular y buscó en Mercado Libre.",
+  "inicio": 2.411,
+  "fin": 5.387,
+  "velocidad": 0.959,
+  "ritmo": 6.05
+ },
+ {
+  "texto": "¡Un paquete de 2 sudaderas con felpa gruesa, con 47% de descuento!",
+  "inicio": 5.547,
+  "fin": 10.209,
+  "velocidad": 1.158,
+  "ritmo": 6.01
+ },
+ {
+  "texto": "Con envío gratis, en unos días… ¡ding dong!",
+  "inicio": 10.369,
+  "fin": 12.451,
+  "velocidad": 1.3,
+  "ritmo": 5.28
+ },
+ {
+  "texto": "Una para Argos y otra para su humano.",
+  "inicio": 12.611,
+  "fin": 14.863,
+  "velocidad": 0.955,
+  "ritmo": 6.22
+ },
+ {
+  "texto": "Más de 10 mil vendidos.",
+  "inicio": 15.023,
+  "fin": 16.289,
+  "velocidad": 1.3,
+  "ritmo": 5.53
+ },
+ {
+  "texto": "Link de compra en la descripción.",
+  "inicio": 16.449,
+  "fin": 17.914,
+  "velocidad": 1.256,
+  "ritmo": 6.14
+ },
+ {
+  "texto": "Envío a todo México con Mercado Libre.",
+  "inicio": 18.074,
+  "fin": 20.5,
+  "velocidad": 1.0,
+  "ritmo": 5.77
+ }
+]

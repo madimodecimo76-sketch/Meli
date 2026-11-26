@@ -1,0 +1,25 @@
+// Generado de frases.json (voz Kokoro em_alex, es-419). Tiempos por palabra repartidos por sílabas.
+export type Wd = { text: string; start: number; end: number; key?: boolean };
+export const PAGES: Wd[][] = [
+  [{ text: "¡Uf,", start: 0.200, end: 0.395 }, { text: "qué", start: 0.395, end: 0.591 }, { text: "frío!", start: 0.591, end: 0.786, key: true }],
+  [{ text: "Argos", start: 0.786, end: 1.103, key: true }, { text: "ya", start: 1.103, end: 1.299 }, { text: "no", start: 1.299, end: 1.494 }, { text: "aguantaba", start: 1.494, end: 2.056 }],
+  [{ text: "más.", start: 2.056, end: 2.251 }],
+  [{ text: "Así", start: 2.411, end: 2.721 }, { text: "que", start: 2.721, end: 2.911 }, { text: "agarró", start: 2.911, end: 3.340 }, { text: "el", start: 3.340, end: 3.530 }],
+  [{ text: "celular", start: 3.530, end: 3.959, key: true }, { text: "y", start: 3.959, end: 4.149 }, { text: "buscó", start: 4.149, end: 4.458 }, { text: "en", start: 4.458, end: 4.649 }],
+  [{ text: "Mercado", start: 4.649, end: 5.077, key: true }, { text: "Libre.", start: 5.077, end: 5.387, key: true }],
+  [{ text: "¡Un", start: 5.547, end: 5.759 }, { text: "paquete", start: 5.759, end: 6.236 }, { text: "de", start: 6.236, end: 6.448 }, { text: "2", start: 6.448, end: 6.660, key: true }],
+  [{ text: "sudaderas", start: 6.660, end: 7.269, key: true }, { text: "con", start: 7.269, end: 7.481 }, { text: "felpa", start: 7.481, end: 7.825, key: true }],
+  [{ text: "gruesa,", start: 7.825, end: 8.169, key: true }, { text: "con", start: 8.169, end: 8.381 }, { text: "47%", start: 8.381, end: 9.520, key: true }, { text: "de", start: 9.520, end: 9.732 }],
+  [{ text: "descuento!", start: 9.732, end: 10.209, key: true }],
+  [{ text: "Con", start: 10.369, end: 10.580 }, { text: "envío", start: 10.580, end: 10.922, key: true }, { text: "gratis,", start: 10.922, end: 11.265, key: true }, { text: "en", start: 11.265, end: 11.476 }],
+  [{ text: "unos", start: 11.476, end: 11.818 }, { text: "días…", start: 11.818, end: 12.029 }],
+  [{ text: "¡ding", start: 12.029, end: 12.240, key: true }, { text: "dong!", start: 12.240, end: 12.451, key: true }],
+  [{ text: "Una", start: 12.611, end: 12.907 }, { text: "para", start: 12.907, end: 13.202 }, { text: "Argos", start: 13.202, end: 13.498, key: true }, { text: "y", start: 13.498, end: 13.680 }],
+  [{ text: "otra", start: 13.680, end: 13.976 }, { text: "para", start: 13.976, end: 14.272 }, { text: "su", start: 14.272, end: 14.454 }, { text: "humano.", start: 14.454, end: 14.863, key: true }],
+  [{ text: "Más", start: 15.023, end: 15.226 }, { text: "de", start: 15.226, end: 15.428 }, { text: "10", start: 15.428, end: 15.631, key: true }, { text: "mil", start: 15.631, end: 15.833, key: true }],
+  [{ text: "vendidos.", start: 15.833, end: 16.289, key: true }],
+  [{ text: "Link", start: 16.449, end: 16.635, key: true }, { text: "de", start: 16.635, end: 16.821 }, { text: "compra", start: 16.821, end: 17.123 }, { text: "en", start: 17.123, end: 17.309 }],
+  [{ text: "la", start: 17.309, end: 17.495 }, { text: "descripción.", start: 17.495, end: 17.914, key: true }],
+  [{ text: "Envío", start: 18.074, end: 18.421, key: true }, { text: "a", start: 18.421, end: 18.634 }, { text: "todo", start: 18.634, end: 18.980, key: true }, { text: "México", start: 18.980, end: 19.460, key: true }],
+  [{ text: "con", start: 19.460, end: 19.674 }, { text: "Mercado", start: 19.674, end: 20.153, key: true }, { text: "Libre.", start: 20.153, end: 20.500, key: true }],
+];

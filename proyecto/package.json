@@ -1,0 +1,15 @@
+{
+  "name": "cobertor-video",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts Cobertor out/cobertor-9x16.mp4 --browser-executable=/opt/pw-browsers/chromium"
+  },
+  "dependencies": {
+    "remotion": "4.0.500",
+    "@remotion/cli": "4.0.500",
+    "@fontsource/montserrat": "5.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": { "typescript": "5.6.3", "@types/react": "18.3.12" }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Propuesta B: Shiba chibi sentado, estilo plano sin contorno, con collar -->
+  <ellipse cx="200" cy="372" rx="115" ry="12" fill="#000" opacity=".12"/>
+  <g id="cola"><circle cx="292" cy="292" r="36" fill="#D9843F"/><circle cx="296" cy="288" r="16" fill="#FFF3E2"/></g>
+  <g id="cuerpo">
+    <path d="M128 365 Q118 250 200 238 Q282 250 272 365 Z" fill="#F0A45D"/>
+    <path d="M165 365 Q160 282 200 272 Q240 282 235 365 Z" fill="#FFF3E2"/>
+  </g>
+  <g id="patas">
+    <rect x="158" y="312" width="32" height="54" rx="16" fill="#F0A45D"/><rect x="210" y="312" width="32" height="54" rx="16" fill="#F0A45D"/>
+    <ellipse cx="174" cy="363" rx="19" ry="9" fill="#FFF3E2"/><ellipse cx="226" cy="363" rx="19" ry="9" fill="#FFF3E2"/>
+  </g>
+  <g id="cabeza">
+    <g id="oreja-izq"><path d="M122 112 L120 36 L180 74 Z" fill="#F0A45D" stroke="#F0A45D" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M134 98 L133 58 L165 80 Z" fill="#FFD6B8" stroke="#FFD6B8" stroke-width="8" stroke-linejoin="round"/></g>
+    <g id="oreja-der"><path d="M278 112 L280 36 L220 74 Z" fill="#F0A45D" stroke="#F0A45D" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M266 98 L267 58 L235 80 Z" fill="#FFD6B8" stroke="#FFD6B8" stroke-width="8" stroke-linejoin="round"/></g>
+    <circle cx="200" cy="160" r="98" fill="#F0A45D"/>
+    <path d="M200 148 C168 148 112 175 118 216 C124 252 170 258 200 258 C230 258 276 252 282 216 C288 175 232 148 200 148 Z" fill="#FFF3E2"/>
+    <circle cx="158" cy="118" r="9" fill="#FFF3E2"/><circle cx="242" cy="118" r="9" fill="#FFF3E2"/>
+    <g id="ojos">
+      <circle cx="158" cy="166" r="17" fill="#3A2418"/><circle cx="164" cy="159" r="6" fill="#fff"/><circle cx="152" cy="173" r="2.8" fill="#fff"/>
+      <circle cx="242" cy="166" r="17" fill="#3A2418"/><circle cx="248" cy="159" r="6" fill="#fff"/><circle cx="236" cy="173" r="2.8" fill="#fff"/>
+    </g>
+    <g id="parpados" opacity="0"><circle cx="158" cy="166" r="18" fill="#FFF3E2"/><circle cx="242" cy="166" r="18" fill="#FFF3E2"/></g>
+    <ellipse cx="200" cy="197" rx="13" ry="9" fill="#3A2418"/>
+    <g id="boca"><path d="M200 206 v6" stroke="#3A2418" stroke-width="3" stroke-linecap="round"/>
+      <path d="M178 212 Q200 240 222 212 Z" fill="#3A2418"/><ellipse cx="200" cy="225" rx="9" ry="6" fill="#F07C82"/></g>
+    <ellipse cx="128" cy="212" rx="15" ry="9" fill="#F7948E" opacity=".55"/><ellipse cx="272" cy="212" rx="15" ry="9" fill="#F7948E" opacity=".55"/>
+  </g>
+  <g id="collar"><path d="M142 246 Q200 274 258 246 L256 260 Q200 288 144 260 Z" fill="#D6453D"/><circle cx="200" cy="281" r="10" fill="#F5C542"/></g>
+</svg>

@@ -1,0 +1,58 @@
+[
+ {
+  "texto": "El humano de Argos trabaja todo el día de pie.",
+  "inicio": 0.2,
+  "fin": 2.799,
+  "velocidad": 1.0,
+  "ritmo": 6.16
+ },
+ {
+  "texto": "Y sus zapatos viejos ya tenían más hoyos que un queso.",
+  "inicio": 2.959,
+  "fin": 5.598,
+  "velocidad": 1.3,
+  "ritmo": 6.06
+ },
+ {
+  "texto": "Así que Argos le regaló estas botas de trabajo industriales con casquillo.",
+  "inicio": 5.758,
+  "fin": 10.012,
+  "velocidad": 1.052,
+  "ritmo": 5.88
+ },
+ {
+  "texto": "Ahora llega feliz a casa… y Argos ya no se desmaya con el olor.",
+  "inicio": 10.172,
+  "fin": 13.785,
+  "velocidad": 1.0,
+  "ritmo": 6.09
+ },
+ {
+  "texto": "4.7 estrellas y más de 10 mil vendidos.",
+  "inicio": 13.945,
+  "fin": 16.592,
+  "velocidad": 1.3,
+  "ritmo": 6.04
+ },
+ {
+  "texto": "Hoy con 54% de descuento y envío gratis.",
+  "inicio": 16.752,
+  "fin": 19.961,
+  "velocidad": 1.3,
+  "ritmo": 5.61
+ },
+ {
+  "texto": "Link de compra en la descripción.",
+  "inicio": 20.121,
+  "fin": 21.586,
+  "velocidad": 1.256,
+  "ritmo": 6.14
+ },
+ {
+  "texto": "Envío a todo México con Mercado Libre.",
+  "inicio": 21.746,
+  "fin": 24.173,
+  "velocidad": 1.0,
+  "ritmo": 5.77
+ }
+]

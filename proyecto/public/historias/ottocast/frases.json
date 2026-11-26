@@ -1,0 +1,58 @@
+[
+ {
+  "texto": "Argos es el copiloto oficial de la familia.",
+  "inicio": 0.2,
+  "fin": 2.959,
+  "velocidad": 1.0,
+  "ritmo": 5.8
+ },
+ {
+  "texto": "Pero cada vez que subían al coche, terminaba enredado en el cable del celular.",
+  "inicio": 3.119,
+  "fin": 7.581,
+  "velocidad": 0.956,
+  "ritmo": 6.05
+ },
+ {
+  "texto": "Así que encontró este adaptador inalámbrico para CarPlay y Android Auto.",
+  "inicio": 7.741,
+  "fin": 11.967,
+  "velocidad": 1.0,
+  "ritmo": 5.92
+ },
+ {
+  "texto": "Se conecta solito, sin cables… y Argos ya pone la música.",
+  "inicio": 12.127,
+  "fin": 15.366,
+  "velocidad": 1.062,
+  "ritmo": 5.87
+ },
+ {
+  "texto": "4.6 estrellas, más de 5 mil vendidos y 57% de descuento.",
+  "inicio": 15.526,
+  "fin": 20.25,
+  "velocidad": 1.259,
+  "ritmo": 5.93
+ },
+ {
+  "texto": "Con envío gratis y 3 meses sin intereses.",
+  "inicio": 20.41,
+  "fin": 22.726,
+  "velocidad": 1.3,
+  "ritmo": 5.61
+ },
+ {
+  "texto": "Link de compra en la descripción.",
+  "inicio": 22.886,
+  "fin": 24.351,
+  "velocidad": 1.256,
+  "ritmo": 6.14
+ },
+ {
+  "texto": "Envío a todo México con Mercado Libre.",
+  "inicio": 24.511,
+  "fin": 26.937,
+  "velocidad": 1.0,
+  "ritmo": 5.77
+ }
+]
