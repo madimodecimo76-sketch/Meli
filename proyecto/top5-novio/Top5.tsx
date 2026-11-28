@@ -3,12 +3,20 @@ import '@fontsource/montserrat/800.css';
 import '@fontsource/montserrat/900.css';
 import { AbsoluteFill, Audio, Easing, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { Spr } from '../personajes/Modelos';
-import TIEMPOS from '../top5_tiempos.json';
+import LARGO from './tiempos/largo.json';
+import C5 from './tiempos/corto_n5.json';
+import C4 from './tiempos/corto_n4.json';
+import C3 from './tiempos/corto_n3.json';
+import C2 from './tiempos/corto_n2.json';
+import C1 from './tiempos/corto_n1.json';
 import ANCLAS from '../top5_anclas.json';
 
 // Top 5 regalos para tu novio esta Navidad · narra Laika (voz Dora de Kokoro), Argos hace de cada tipo de novio
 export const TOP5_FPS = 30;
-export const TOP5_FRAMES = Math.ceil((TIEMPOS.total + 0.4) * TOP5_FPS);
+type Tiempos = { total: number; escenas: { id: string; ini: number; voz: number; fin: number }[]; lineas: { escena: string; texto: string; ini: number; fin: number }[] };
+export const TOP5_FRAMES = Math.ceil((LARGO.total + 0.4) * TOP5_FPS);
+export const CORTOS: Record<string, Tiempos> = { n5: C5, n4: C4, n3: C3, n2: C2, n1: C1 };
+export const framesCorto = (k: string) => Math.ceil((CORTOS[k].total + 0.3) * TOP5_FPS);
 const FONT = 'Montserrat, sans-serif';
 const LINE = '#40171b';
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -28,13 +36,14 @@ type Beat =
   | { t: 'tambores' };
 
 // Un "beat" visual por cada línea de la narración (mismo orden que el guion)
-const BEATS: Record<string, Beat[]> = {
+export const BEATS: Record<string, Beat[]> = {
   intro: [
     { t: 'titulo', texto: 'TOP 5', sub: 'regalos para tu novio esta Navidad 🎄', laika: 'laika-perfil/pensando' },
     { t: 'laika', src: 'laika-perfil/celebra' },
     { t: 'argos', src: 'argos-hoja/triste', prop: 'regalo', fx: 'signos', acc: ['santa'] },
     { t: 'laika', src: 'laika-perfil/saluda', tag: 'Laika 🎀' },
     { t: 'desfile' },
+    { t: 'laika', src: 'laika-perfil/saluda', tag: '👇 Links en la descripción' },
     { t: 'laika', src: 'laika-perfil/celebra', tag: '¡Empezamos! 🎁' },
   ],
   n5: [
@@ -102,8 +111,9 @@ const BEATS: Record<string, Beat[]> = {
   ],
   cierre: [
     { t: 'duo', argos: 'argos-perfil/saluda', laika: 'laika-perfil/saluda', texto: 'Top 5 🎁' },
-    { t: 'laika', src: 'laika-perfil/pensando', tag: '💬 ¿Cuál le regalarás?' },
-    { t: 'duo', argos: 'argos-perfil/sentado', laika: 'laika-perfil/sentada', texto: '👇 Links en la descripción' },
+    { t: 'laika', src: 'laika-perfil/pensando', tag: '¿Cuál le regalarás? 🎁' },
+    { t: 'duo', argos: 'argos-perfil/sentado', laika: 'laika-perfil/sentada', texto: '👇 Links de compra en la descripción' },
+    { t: 'laika', src: 'laika-perfil/saluda', tag: '💬 Comenta qué otro regalo se te ocurre' },
     { t: 'duo', argos: 'argos-hoja/feliz', laika: 'laika-perfil/celebra', texto: '📲 Envíaselo a tu amiga' },
     { t: 'duo', baile: true, texto: '¡Feliz Navidad! 🎄' },
   ],
@@ -122,7 +132,7 @@ const FONDOS: Record<string, [string, string]> = {
 };
 
 /* ---------------- Accesorios dibujados sobre las poses ---------------- */
-const Personaje: React.FC<{ src: string; x: number; y: number; h: number; acc?: Acc[]; rot?: number; sx?: number; sy?: number; flip?: boolean }> = ({ src, x, y, h, acc = [], rot = 0, sx = 1, sy = 1, flip }) => {
+export const Personaje: React.FC<{ src: string; x: number; y: number; h: number; acc?: Acc[]; rot?: number; sx?: number; sy?: number; flip?: boolean }> = ({ src, x, y, h, acc = [], rot = 0, sx = 1, sy = 1, flip }) => {
   const an = (ANCLAS as Record<string, { cy: number; cx0: number; cx1: number; ar: number }>)[src];
   const ar = an?.ar ?? 0.8;
   const w = h * ar;
@@ -234,7 +244,7 @@ const Globo: React.FC<{ texto: string; lt: number; x?: number; y?: number }> = (
 );
 const Etiqueta: React.FC<{ texto: string; lt: number; y?: number; color?: string; izq?: number }> = ({ texto, lt, y = 1530, color = '#FFD400', izq = 0 }) => (
   <div style={{ position: 'absolute', left: izq, right: 0, top: y, display: 'flex', justifyContent: 'center', transform: `scale(${pop(lt - 0.1)}) rotate(-3deg)` }}>
-    <div style={{ background: color, color: LINE, fontFamily: FONT, fontWeight: 900, fontSize: 60, padding: '16px 40px', borderRadius: 999, border: `7px solid ${LINE}` }}>{texto}</div>
+    <div style={{ background: color, color: LINE, fontFamily: FONT, fontWeight: 900, fontSize: texto.length > 24 ? 50 : 60, padding: '16px 40px', borderRadius: texto.length > 24 ? 40 : 999, border: `7px solid ${LINE}`, maxWidth: 900, textAlign: 'center', lineHeight: 1.12 }}>{texto}</div>
   </div>
 );
 
@@ -428,16 +438,25 @@ const Subtitulo: React.FC<{ texto: string; lt: number; claro: boolean }> = ({ te
   </div>
 );
 
-/* ---------------- Composición ---------------- */
-export const Top5: React.FC = () => {
+/* ---------------- Composición (9:16 o 16:9) ---------------- */
+const FIN_CORTO: Beat[] = [
+  { t: 'laika', src: 'laika-perfil/saluda', tag: '👇 Link de compra en la descripción' },
+  { t: 'laika', src: 'laika-perfil/pensando', tag: '💬 ¿Qué otro regalo se te ocurre?' },
+];
+export const beatsCorto = (k: string): Record<string, Beat[]> => {
+  const salto = k === 'n1' ? 1 : 0;
+  return { [k]: [BEATS[k][salto], ...BEATS[k].slice(salto + 1), ...FIN_CORTO] };
+};
+
+const Video: React.FC<{ datos: Tiempos; beats: Record<string, Beat[]>; voz: string; h?: boolean }> = ({ datos, beats, voz, h }) => {
   const t = useCurrentFrame() / TOP5_FPS;
-  const escenas = TIEMPOS.escenas;
+  const escenas = datos.escenas;
   let ei = 0;
   escenas.forEach((e, k) => {
     if (t >= (k === 0 ? 0 : e.ini)) ei = k;
   });
   const e = escenas[ei];
-  const lineas = TIEMPOS.lineas.filter((l) => l.escena === e.id);
+  const lineas = datos.lineas.filter((l) => l.escena === e.id);
   let li = -1;
   lineas.forEach((l, k) => {
     if (t >= l.ini - 0.05) li = k;
@@ -445,7 +464,7 @@ export const Top5: React.FC = () => {
   const enTarjeta = e.id.startsWith('n') && t < e.voz;
   const linea = li >= 0 ? lineas[li] : null;
   const ltl = linea ? t - linea.ini : t - e.ini;
-  const beat = li >= 0 ? BEATS[e.id][li] : BEATS[e.id][0];
+  const beat = beats[e.id][Math.max(0, li)] ?? beats[e.id][0];
   const habla = linea ? t < linea.fin : false;
   const [f0, f1] = FONDOS[e.id];
   const oscuroFondo = e.id === 'intro' || e.id === 'cierre';
@@ -453,30 +472,51 @@ export const Top5: React.FC = () => {
   const golpe = interpolate(ltl, [0, 0.12, 0.35], [1.04, 1.015, 1], clamp);
   const narradora = !enTarjeta && !['laika', 'titulo', 'duo', 'tambores'].includes(beat.t);
   const poses = ['laika-perfil/frente', 'laika-perfil/saluda', 'laika-perfil/pensando', 'laika-perfil/celebra'];
+  const W = h ? 1920 : 1080;
+  const H = h ? 1080 : 1920;
+  // en 16:9 el escenario vertical se escala y se centra (y 480–1700 queda visible)
+  const sE = h ? 0.75 : 1;
+  const escenario = (hijo: React.ReactNode) =>
+    h ? <div style={{ position: 'absolute', left: (W - 1080 * sE) / 2, top: 150 - 480 * sE, width: 1080, height: 1920, transform: `scale(${sE})`, transformOrigin: '0 0' }}>{hijo}</div> : hijo;
+  const deco = Array.from({ length: h ? 16 : 10 }, (_, k) => (
+    <div key={k} style={{ position: 'absolute', left: (k * 233) % (W - 80), top: 120 + ((k * 389) % (H - 200)), fontSize: 70, opacity: 0.12 }}>{['🎁', '🎄', '⭐', '❄️'][k % 4]}</div>
+  ));
   return (
     <AbsoluteFill style={{ overflow: 'hidden', background: '#111' }}>
       {enTarjeta ? (
-        <Tarjeta id={e.id} lt={t - e.ini} t={t} />
+        h ? (
+          <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, ${CARTAS[e.id].fondo[1]}, ${CARTAS[e.id].fondo[0]})` }}>
+            <div style={{ position: 'absolute', left: (1920 - 1080 * 0.5625) / 2, top: 0, width: 1080, height: 1920, transform: 'scale(0.5625)', transformOrigin: '0 0' }}>
+              <Tarjeta id={e.id} lt={t - e.ini} t={t} />
+            </div>
+          </AbsoluteFill>
+        ) : (
+          <Tarjeta id={e.id} lt={t - e.ini} t={t} />
+        )
       ) : (
         <AbsoluteFill style={{ background: `linear-gradient(180deg, ${f0}, ${f1})`, transform: `scale(${golpe})` }}>
-          {Array.from({ length: 10 }, (_, k) => (
-            <div key={k} style={{ position: 'absolute', left: (k * 233) % 1000, top: 200 + ((k * 389) % 1500), fontSize: 70, opacity: 0.12 }}>{['🎁', '🎄', '⭐', '❄️'][k % 4]}</div>
-          ))}
+          {deco}
           <Nieve t={t} n={oscuroFondo ? 30 : 14} op={oscuroFondo ? 0.85 : 0.9} />
-          <div style={{ position: 'absolute', left: 0, right: 0, top: 1600, bottom: 0, background: oscuroFondo ? '#5a0f1b' : 'rgba(0,0,0,0.06)' }} />
-          <Escenario b={beat} t={t} lt={ltl} esc={e.id} />
-          {narradora && (
-            <div style={{ position: 'absolute', left: 0, top: 0, width: 1080, height: 1920 }}>
-              <Spr src={poses[Math.max(0, li) % poses.length]} x={170} y={1900 + (habla ? -Math.abs(Math.sin(t * 9)) * 14 : 0)} h={430} rot={habla ? Math.sin(t * 7) * 3 : 0} />
+          <div style={{ position: 'absolute', left: 0, right: 0, top: h ? 990 : 1600, bottom: 0, background: oscuroFondo ? '#5a0f1b' : 'rgba(0,0,0,0.06)' }} />
+          {escenario(<Escenario b={beat} t={t} lt={ltl} esc={e.id} />)}
+          {narradora && <Spr src={poses[Math.max(0, li) % poses.length]} x={h ? 230 : 170} y={H + 20 + (habla ? -Math.abs(Math.sin(t * 9)) * 14 : 0)} h={h ? 440 : 430} rot={habla ? Math.sin(t * 7) * 3 : 0} />}
+          <div style={{ position: 'absolute', left: 0, top: 0, transform: h ? 'scale(1.78, 1)' : undefined, transformOrigin: '0 0' }}><Luces t={t} /></div>
+          {linea && (h ? (
+            <div style={{ position: 'absolute', top: 70, left: 260, right: 260, display: 'flex', justifyContent: 'center', opacity: interpolate(ltl, [0, 0.1], [0, 1], clamp) }}>
+              <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 46, lineHeight: 1.15, textAlign: 'center', color: oscuroFondo ? '#fff' : LINE, background: oscuroFondo ? 'rgba(64,23,27,0.55)' : 'rgba(255,255,255,0.92)', padding: '12px 28px', borderRadius: 24 }}>{linea.texto}</div>
             </div>
-          )}
-          <Luces t={t} />
-          {linea && <Subtitulo texto={linea.texto} lt={ltl} claro={!oscuroFondo} />}
+          ) : (
+            <Subtitulo texto={linea.texto} lt={ltl} claro={!oscuroFondo} />
+          ))}
         </AbsoluteFill>
       )}
       <AbsoluteFill style={{ background: '#fff', opacity: flash, pointerEvents: 'none' }} />
-      <Audio src={staticFile('top5/musica.wav')} volume={0.13} />
-      <Audio src={staticFile('top5/voz.wav')} />
+      <Audio src={staticFile('top5/musica.wav')} volume={0.12} />
+      <Audio src={staticFile(voz)} />
     </AbsoluteFill>
   );
 };
+
+export const Top5: React.FC = () => <Video datos={LARGO} beats={BEATS} voz="top5/voz_bella.wav" />;
+export const Top5H: React.FC = () => <Video datos={LARGO} beats={BEATS} voz="top5/voz_bella.wav" h />;
+export const Top5Corto: React.FC<{ k: string }> = ({ k }) => <Video datos={CORTOS[k]} beats={beatsCorto(k)} voz={`top5/cortos/voz_${k}.wav`} />;

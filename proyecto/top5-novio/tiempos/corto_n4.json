@@ -1,0 +1,104 @@
+{
+ "total": 42.41,
+ "escenas": [
+  {
+   "id": "n4",
+   "ini": 0.5,
+   "voz": 0.5,
+   "fin": 42.41
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "n4",
+   "texto": "¿Tu novio es oficinista y siempre pierde sus llaves? Este regalo es para él.",
+   "ini": 0.5,
+   "fin": 4.386,
+   "archivo": "d058cae0b63b5278"
+  },
+  {
+   "escena": "n4",
+   "texto": "Ese que sale corriendo en la mañana y pregunta: ¿dónde dejé mis llaves?",
+   "ini": 4.486,
+   "fin": 8.046,
+   "archivo": "446012db3c09e192"
+  },
+  {
+   "escena": "n4",
+   "texto": "Mira a Argos con su traje. Muy elegante, pero no encuentra ni su cartera.",
+   "ini": 8.146,
+   "fin": 12.008,
+   "archivo": "d4d3ea87a80d59dd"
+  },
+  {
+   "escena": "n4",
+   "texto": "Para él, este organizador de madera es ideal.",
+   "ini": 13.158,
+   "fin": 15.548,
+   "archivo": "ebdf4fe7f2e106cd"
+  },
+  {
+   "escena": "n4",
+   "texto": "Ahí pone su celular cargando, su reloj, sus lentes, sus llaves y su cartera.",
+   "ini": 15.648,
+   "fin": 20.074,
+   "archivo": "847207eb8e1a2657"
+  },
+  {
+   "escena": "n4",
+   "texto": "Todo en un solo lugar.",
+   "ini": 20.174,
+   "fin": 21.213,
+   "archivo": "b38d12a2ac050469"
+  },
+  {
+   "escena": "n4",
+   "texto": "Y en la oficina todos le van a preguntar dónde lo compró.",
+   "ini": 21.313,
+   "fin": 23.668,
+   "archivo": "02d775bf74d7c88b"
+  },
+  {
+   "escena": "n4",
+   "texto": "Se ve súper elegante en el escritorio o en el buró.",
+   "ini": 23.768,
+   "fin": 26.109,
+   "archivo": "4058d13fe6b9c6bb"
+  },
+  {
+   "escena": "n4",
+   "texto": "Mide 25 cm de largo y es de madera resistente.",
+   "ini": 26.209,
+   "fin": 29.292,
+   "archivo": "db18fc5494364342"
+  },
+  {
+   "escena": "n4",
+   "texto": "Y está a solo $185, con 48% de descuento.",
+   "ini": 29.392,
+   "fin": 33.87,
+   "archivo": "e487b8ae5705d488"
+  },
+  {
+   "escena": "n4",
+   "texto": "Así ya no llega tarde por andar buscando sus cosas.",
+   "ini": 33.97,
+   "fin": 36.587,
+   "archivo": "c695e5fc86370bf5"
+  },
+  {
+   "escena": "n4",
+   "texto": "Link de compra en la descripción.",
+   "ini": 37.247,
+   "fin": 38.619,
+   "archivo": "427e61400a616a31"
+  },
+  {
+   "escena": "n4",
+   "texto": "Y comenta qué otro regalo se te ocurre.",
+   "ini": 38.719,
+   "fin": 40.71,
+   "archivo": "065b72e7c95ecd76"
+  }
+ ]
+}

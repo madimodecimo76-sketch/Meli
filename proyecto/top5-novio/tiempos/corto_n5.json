@@ -1,0 +1,111 @@
+{
+ "total": 44.375,
+ "escenas": [
+  {
+   "id": "n5",
+   "ini": 0.5,
+   "voz": 0.5,
+   "fin": 44.375
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "n5",
+   "texto": "¿Tu novio siempre anda con el celular en 1%? Tengo el regalo perfecto.",
+   "ini": 0.5,
+   "fin": 4.728,
+   "archivo": "b13407b3eb492571"
+  },
+  {
+   "escena": "n5",
+   "texto": "¿Te ha pasado que le escribes y no te contesta?",
+   "ini": 4.828,
+   "fin": 6.687,
+   "archivo": "e775cefd23dc2326"
+  },
+  {
+   "escena": "n5",
+   "texto": "Y luego te dice: ¡es que se me murió la pila!",
+   "ini": 6.787,
+   "fin": 8.809,
+   "archivo": "a3947cd62caae645"
+  },
+  {
+   "escena": "n5",
+   "texto": "Argos es así. Mira nada más esa carita.",
+   "ini": 8.909,
+   "fin": 11.11,
+   "archivo": "5076c8e80bae7999"
+  },
+  {
+   "escena": "n5",
+   "texto": "Por eso, el regalo perfecto es esta batería portátil de 10,000 mAh.",
+   "ini": 12.47,
+   "fin": 16.366,
+   "archivo": "6837ca4658d371d2"
+  },
+  {
+   "escena": "n5",
+   "texto": "Trae 4 cables integrados: tipo C, iPhone, micro USB y USB.",
+   "ini": 16.466,
+   "fin": 21.244,
+   "archivo": "c21168cec420bf58"
+  },
+  {
+   "escena": "n5",
+   "texto": "Ya no tiene que andar cargando cables por todos lados.",
+   "ini": 21.344,
+   "fin": 23.653,
+   "archivo": "104470227b98dfec"
+  },
+  {
+   "escena": "n5",
+   "texto": "Tiene una pantallita que le dice cuánta carga le queda, ¡y hasta una lamparita!",
+   "ini": 23.753,
+   "fin": 27.259,
+   "archivo": "32533f92cf3c80ba"
+  },
+  {
+   "escena": "n5",
+   "texto": "Y si se va la luz, ¡también te sirve a ti!",
+   "ini": 27.359,
+   "fin": 29.203,
+   "archivo": "1012cbc378f23baf"
+  },
+  {
+   "escena": "n5",
+   "texto": "Es de las más vendidas: ¡más de 100 mil vendidos!",
+   "ini": 29.303,
+   "fin": 31.731,
+   "archivo": "b4cf7ab4a69444db"
+  },
+  {
+   "escena": "n5",
+   "texto": "Y cuesta solo $183, con 26% de descuento.",
+   "ini": 31.831,
+   "fin": 35.65,
+   "archivo": "058ee849cba7523a"
+  },
+  {
+   "escena": "n5",
+   "texto": "Ahora sí, ya no hay pretexto para no contestarte.",
+   "ini": 35.75,
+   "fin": 38.551,
+   "archivo": "f35ff3ae34ecd726"
+  },
+  {
+   "escena": "n5",
+   "texto": "Link de compra en la descripción.",
+   "ini": 39.211,
+   "fin": 40.583,
+   "archivo": "427e61400a616a31"
+  },
+  {
+   "escena": "n5",
+   "texto": "Y comenta qué otro regalo se te ocurre.",
+   "ini": 40.683,
+   "fin": 42.675,
+   "archivo": "065b72e7c95ecd76"
+  }
+ ]
+}

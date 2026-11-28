@@ -1,0 +1,97 @@
+{
+ "total": 39.611,
+ "escenas": [
+  {
+   "id": "n1",
+   "ini": 0.5,
+   "voz": 0.5,
+   "fin": 39.611
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "n1",
+   "texto": "¿Tu novio es gamer y ya cuenta los días para GTA 6? Este es su regalo.",
+   "ini": 0.5,
+   "fin": 4.328,
+   "archivo": "500404d1f4835aae"
+  },
+  {
+   "escena": "n1",
+   "texto": "¿Tu novio también tiene la cuenta regresiva en el celular?",
+   "ini": 4.428,
+   "fin": 7.084,
+   "archivo": "b91336443d8db100"
+  },
+  {
+   "escena": "n1",
+   "texto": "Entonces este control inalámbrico DualSense para PlayStation 5 es para él.",
+   "ini": 7.184,
+   "fin": 11.133,
+   "archivo": "5f78b8b0a899bf07"
+  },
+  {
+   "escena": "n1",
+   "texto": "Tiene vibración, touchpad, bocina integrada y batería recargable.",
+   "ini": 11.233,
+   "fin": 14.718,
+   "archivo": "c7ac5cac8567ddfd"
+  },
+  {
+   "escena": "n1",
+   "texto": "Se conecta por Bluetooth y es súper cómodo para jugar por horas.",
+   "ini": 14.818,
+   "fin": 18.015,
+   "archivo": "d265e172a32aa8ec"
+  },
+  {
+   "escena": "n1",
+   "texto": "Y es blanco, igualito al de la consola.",
+   "ini": 18.115,
+   "fin": 20.167,
+   "archivo": "81e01f84a96ebd10"
+  },
+  {
+   "escena": "n1",
+   "texto": "Así, cuando por fin salga el juego, va a estar listo desde el primer minuto.",
+   "ini": 20.267,
+   "fin": 24.077,
+   "archivo": "98ce09ec236d506f"
+  },
+  {
+   "escena": "n1",
+   "texto": "Y ya no se va a pelear con sus amigos por el control.",
+   "ini": 24.177,
+   "fin": 26.361,
+   "archivo": "8672c1461331bc3f"
+  },
+  {
+   "escena": "n1",
+   "texto": "Cuesta $1,234, con 17% de descuento.",
+   "ini": 26.461,
+   "fin": 30.436,
+   "archivo": "cfa78d8b2897836a"
+  },
+  {
+   "escena": "n1",
+   "texto": "Eso sí: ponle horario, que tú también necesitas atención.",
+   "ini": 30.536,
+   "fin": 33.788,
+   "archivo": "8752e4991238d4da"
+  },
+  {
+   "escena": "n1",
+   "texto": "Link de compra en la descripción.",
+   "ini": 34.448,
+   "fin": 35.82,
+   "archivo": "427e61400a616a31"
+  },
+  {
+   "escena": "n1",
+   "texto": "Y comenta qué otro regalo se te ocurre.",
+   "ini": 35.92,
+   "fin": 37.911,
+   "archivo": "065b72e7c95ecd76"
+  }
+ ]
+}

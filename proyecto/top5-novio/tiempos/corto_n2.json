@@ -1,0 +1,90 @@
+{
+ "total": 38.755,
+ "escenas": [
+  {
+   "id": "n2",
+   "ini": 0.5,
+   "voz": 0.5,
+   "fin": 38.755
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "n2",
+   "texto": "¿Tu novio es fan de las películas de los 80? Mira este regalo.",
+   "ini": 0.5,
+   "fin": 3.726,
+   "archivo": "db773eb5a318ae50"
+  },
+  {
+   "escena": "n2",
+   "texto": "Ese que ya vio Volver al futuro como 100 veces y todavía se emociona.",
+   "ini": 3.826,
+   "fin": 7.246,
+   "archivo": "8fe81fa677137d32"
+  },
+  {
+   "escena": "n2",
+   "texto": "Para él, este LEGO de la máquina del tiempo es un sueño hecho realidad.",
+   "ini": 8.186,
+   "fin": 11.448,
+   "archivo": "4f1a3b2d8e8a1962"
+  },
+  {
+   "escena": "n2",
+   "texto": "Son 357 piezas para armar el famoso DeLorean.",
+   "ini": 11.548,
+   "fin": 15.026,
+   "archivo": "8e3cfda90ef71837"
+  },
+  {
+   "escena": "n2",
+   "texto": "Con todos sus detallitos, se ve increíble en la repisa.",
+   "ini": 15.126,
+   "fin": 17.837,
+   "archivo": "cd4f9ce905dac066"
+  },
+  {
+   "escena": "n2",
+   "texto": "Trae 2 minifiguras y se puede armar en 2 versiones.",
+   "ini": 17.937,
+   "fin": 20.901,
+   "archivo": "fda35892af1034ca"
+  },
+  {
+   "escena": "n2",
+   "texto": "Es perfecto para armarlo juntos en una tarde de películas.",
+   "ini": 21.001,
+   "fin": 23.752,
+   "archivo": "4236bb7bfaf7d83f"
+  },
+  {
+   "escena": "n2",
+   "texto": "Cuesta $490, con 27% de descuento… ¡y te llega gratis mañana!",
+   "ini": 23.852,
+   "fin": 29.414,
+   "archivo": "817d6a6fe2e1ce62"
+  },
+  {
+   "escena": "n2",
+   "texto": "¿Y si de verdad viaja en el tiempo? Que regrese a darte otro regalo.",
+   "ini": 29.514,
+   "fin": 32.931,
+   "archivo": "98463f4c391d63d4"
+  },
+  {
+   "escena": "n2",
+   "texto": "Link de compra en la descripción.",
+   "ini": 33.591,
+   "fin": 34.963,
+   "archivo": "427e61400a616a31"
+  },
+  {
+   "escena": "n2",
+   "texto": "Y comenta qué otro regalo se te ocurre.",
+   "ini": 35.063,
+   "fin": 37.055,
+   "archivo": "065b72e7c95ecd76"
+  }
+ ]
+}

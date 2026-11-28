@@ -1,433 +1,511 @@
 {
- "total": 292.377,
+ "total": 237.207,
  "escenas": [
   {
    "id": "intro",
-   "ini": 0.6,
-   "voz": 0.6,
-   "fin": 23.643
+   "ini": 0.5,
+   "voz": 0.5,
+   "fin": 20.518
   },
   {
    "id": "n5",
-   "ini": 23.643,
-   "voz": 27.143,
-   "fin": 77.254
+   "ini": 20.518,
+   "voz": 24.018,
+   "fin": 62.548
   },
   {
    "id": "n4",
-   "ini": 77.254,
-   "voz": 80.754,
-   "fin": 126.258
+   "ini": 62.548,
+   "voz": 66.048,
+   "fin": 101.61
   },
   {
    "id": "n3",
-   "ini": 126.258,
-   "voz": 129.758,
-   "fin": 173.804
+   "ini": 101.61,
+   "voz": 105.11,
+   "fin": 140.036
   },
   {
    "id": "n2",
-   "ini": 173.804,
-   "voz": 177.304,
-   "fin": 220.232
+   "ini": 140.036,
+   "voz": 143.536,
+   "fin": 177.446
   },
   {
    "id": "n1",
-   "ini": 220.232,
-   "voz": 223.732,
-   "fin": 270.6
+   "ini": 177.446,
+   "voz": 180.946,
+   "fin": 218.665
   },
   {
    "id": "cierre",
-   "ini": 270.6,
-   "voz": 270.6,
-   "fin": 292.377
+   "ini": 218.665,
+   "voz": 218.665,
+   "fin": 237.207
   }
  ],
  "lineas": [
   {
    "escena": "intro",
    "texto": "¿No sabes qué regalarle a tu novio esta Navidad?",
-   "ini": 0.6,
-   "fin": 3.367
+   "ini": 0.5,
+   "fin": 3.167,
+   "archivo": "a7391a6a7eb38426"
   },
   {
    "escena": "intro",
-   "texto": "¡Tranquila, amiga! Yo pasé por lo mismo con Argos.",
-   "ini": 3.787,
-   "fin": 7.154
+   "texto": "Tranquila, amiga, yo pasé por lo mismo con Argos.",
+   "ini": 3.267,
+   "fin": 5.8,
+   "archivo": "5776566517c2705a"
   },
   {
    "escena": "intro",
-   "texto": "Le compraba cosas que nunca usaba… pero ya aprendí.",
-   "ini": 7.574,
-   "fin": 11.057
+   "texto": "Le compraba cosas que nunca usaba, pero ya aprendí.",
+   "ini": 5.9,
+   "fin": 8.469,
+   "archivo": "89d9b862944793ce"
   },
   {
    "escena": "intro",
    "texto": "Soy Laika, y hoy te traigo mi top 5 de regalos para novios.",
-   "ini": 11.477,
-   "fin": 15.036
+   "ini": 8.569,
+   "fin": 11.891,
+   "archivo": "89a99d5eec50a7bb"
   },
   {
    "escena": "intro",
-   "texto": "Uno para cada tipo de novio. Porque no todos son iguales, ¿verdad?",
-   "ini": 15.456,
-   "fin": 19.525
+   "texto": "Uno para cada tipo de novio, porque no todos son iguales, ¿verdad?",
+   "ini": 11.991,
+   "fin": 14.966,
+   "archivo": "f1177b3824ce1b75"
+  },
+  {
+   "escena": "intro",
+   "texto": "Los links de compra de todos te los dejo en la descripción.",
+   "ini": 15.066,
+   "fin": 17.51,
+   "archivo": "3322a73cb8224b31"
   },
   {
    "escena": "intro",
    "texto": "Ponte cómoda, que empezamos con el número 5.",
-   "ini": 19.945,
-   "fin": 22.623
+   "ini": 17.61,
+   "fin": 20.018,
+   "archivo": "49b1164d7c42acfa"
   },
   {
    "escena": "n5",
    "texto": "Número 5: para el novio que siempre anda con el celular en 1%.",
-   "ini": 27.143,
-   "fin": 31.419
+   "ini": 24.018,
+   "fin": 27.664,
+   "archivo": "185fc8cebaf7ae62"
   },
   {
    "escena": "n5",
    "texto": "¿Te ha pasado que le escribes y no te contesta?",
-   "ini": 31.839,
-   "fin": 34.397
+   "ini": 27.764,
+   "fin": 29.624,
+   "archivo": "e775cefd23dc2326"
   },
   {
    "escena": "n5",
    "texto": "Y luego te dice: ¡es que se me murió la pila!",
-   "ini": 34.817,
-   "fin": 37.45
+   "ini": 29.724,
+   "fin": 31.746,
+   "archivo": "a3947cd62caae645"
   },
   {
    "escena": "n5",
    "texto": "Argos es así. Mira nada más esa carita.",
-   "ini": 37.87,
-   "fin": 40.962
+   "ini": 31.846,
+   "fin": 34.047,
+   "archivo": "5076c8e80bae7999"
   },
   {
    "escena": "n5",
    "texto": "Por eso, el regalo perfecto es esta batería portátil de 10,000 mAh.",
-   "ini": 43.182,
-   "fin": 47.911
+   "ini": 35.407,
+   "fin": 39.303,
+   "archivo": "6837ca4658d371d2"
   },
   {
    "escena": "n5",
    "texto": "Trae 4 cables integrados: tipo C, iPhone, micro USB y USB.",
-   "ini": 48.331,
-   "fin": 52.829
+   "ini": 39.403,
+   "fin": 44.181,
+   "archivo": "c21168cec420bf58"
   },
   {
    "escena": "n5",
    "texto": "Ya no tiene que andar cargando cables por todos lados.",
-   "ini": 53.249,
-   "fin": 56.359
+   "ini": 44.281,
+   "fin": 46.59,
+   "archivo": "104470227b98dfec"
   },
   {
    "escena": "n5",
    "texto": "Tiene una pantallita que le dice cuánta carga le queda, ¡y hasta una lamparita!",
-   "ini": 56.779,
-   "fin": 61.13
+   "ini": 46.69,
+   "fin": 50.196,
+   "archivo": "32533f92cf3c80ba"
   },
   {
    "escena": "n5",
    "texto": "Y si se va la luz, ¡también te sirve a ti!",
-   "ini": 61.55,
-   "fin": 63.876
+   "ini": 50.296,
+   "fin": 52.14,
+   "archivo": "1012cbc378f23baf"
   },
   {
    "escena": "n5",
    "texto": "Es de las más vendidas: ¡más de 100 mil vendidos!",
-   "ini": 64.296,
-   "fin": 67.079
+   "ini": 52.24,
+   "fin": 54.667,
+   "archivo": "b4cf7ab4a69444db"
   },
   {
    "escena": "n5",
    "texto": "Y cuesta solo $183, con 26% de descuento.",
-   "ini": 67.499,
-   "fin": 72.306
+   "ini": 54.767,
+   "fin": 58.587,
+   "archivo": "058ee849cba7523a"
   },
   {
    "escena": "n5",
    "texto": "Ahora sí, ya no hay pretexto para no contestarte.",
-   "ini": 72.726,
-   "fin": 75.434
+   "ini": 58.687,
+   "fin": 61.488,
+   "archivo": "f35ff3ae34ecd726"
   },
   {
    "escena": "n4",
    "texto": "Número 4: para el novio oficinista.",
-   "ini": 80.754,
-   "fin": 83.138
+   "ini": 66.048,
+   "fin": 68.349,
+   "archivo": "abc552e96d977c6e"
   },
   {
    "escena": "n4",
    "texto": "Ese que sale corriendo en la mañana y pregunta: ¿dónde dejé mis llaves?",
-   "ini": 83.558,
-   "fin": 87.596
+   "ini": 68.449,
+   "fin": 72.009,
+   "archivo": "446012db3c09e192"
   },
   {
    "escena": "n4",
    "texto": "Mira a Argos con su traje. Muy elegante, pero no encuentra ni su cartera.",
-   "ini": 88.016,
-   "fin": 92.434
+   "ini": 72.109,
+   "fin": 75.971,
+   "archivo": "d4d3ea87a80d59dd"
   },
   {
    "escena": "n4",
    "texto": "Para él, este organizador de madera es ideal.",
-   "ini": 94.354,
-   "fin": 96.936
+   "ini": 77.121,
+   "fin": 79.511,
+   "archivo": "ebdf4fe7f2e106cd"
   },
   {
    "escena": "n4",
    "texto": "Ahí pone su celular cargando, su reloj, sus lentes, sus llaves y su cartera.",
-   "ini": 97.356,
-   "fin": 101.857
+   "ini": 79.611,
+   "fin": 84.037,
+   "archivo": "847207eb8e1a2657"
   },
   {
    "escena": "n4",
    "texto": "Todo en un solo lugar.",
-   "ini": 102.277,
-   "fin": 103.71
+   "ini": 84.137,
+   "fin": 85.176,
+   "archivo": "b38d12a2ac050469"
   },
   {
    "escena": "n4",
    "texto": "Y en la oficina todos le van a preguntar dónde lo compró.",
-   "ini": 104.13,
-   "fin": 107.58
+   "ini": 85.276,
+   "fin": 87.631,
+   "archivo": "02d775bf74d7c88b"
   },
   {
    "escena": "n4",
    "texto": "Se ve súper elegante en el escritorio o en el buró.",
-   "ini": 108.0,
-   "fin": 110.888
+   "ini": 87.731,
+   "fin": 90.072,
+   "archivo": "4058d13fe6b9c6bb"
   },
   {
    "escena": "n4",
    "texto": "Mide 25 cm de largo y es de madera resistente.",
-   "ini": 111.308,
-   "fin": 115.167
+   "ini": 90.172,
+   "fin": 93.255,
+   "archivo": "db18fc5494364342"
   },
   {
    "escena": "n4",
    "texto": "Y está a solo $185, con 48% de descuento.",
-   "ini": 115.587,
-   "fin": 120.813
+   "ini": 93.355,
+   "fin": 97.833,
+   "archivo": "e487b8ae5705d488"
   },
   {
    "escena": "n4",
    "texto": "Así ya no llega tarde por andar buscando sus cosas.",
-   "ini": 121.233,
-   "fin": 124.438
+   "ini": 97.933,
+   "fin": 100.55,
+   "archivo": "c695e5fc86370bf5"
   },
   {
    "escena": "n3",
    "texto": "Número 3: para el novio que llega cansado del trabajo.",
-   "ini": 129.758,
-   "fin": 132.908
+   "ini": 105.11,
+   "fin": 108.084,
+   "archivo": "7a9b057eaa07a70e"
   },
   {
    "escena": "n3",
    "texto": "Ese que entra a la casa, se avienta al sillón y dice: ¡ya no siento los pies!",
-   "ini": 133.328,
-   "fin": 137.687
+   "ini": 108.184,
+   "fin": 112.214,
+   "archivo": "0915bf4c0f9c2ee0"
   },
   {
    "escena": "n3",
    "texto": "¿Te suena conocido?",
-   "ini": 139.607,
-   "fin": 140.876
+   "ini": 113.364,
+   "fin": 114.272,
+   "archivo": "98878dc3a98e4f66"
   },
   {
    "escena": "n3",
    "texto": "Este masajeador de pies va a ser su nuevo mejor amigo.",
-   "ini": 141.296,
-   "fin": 144.722
+   "ini": 114.372,
+   "fin": 116.921,
+   "archivo": "34205898128a668c"
   },
   {
    "escena": "n3",
    "texto": "Solo pone los pies, aprieta un botón y listo: a relajarse.",
-   "ini": 145.142,
-   "fin": 148.527
+   "ini": 117.021,
+   "fin": 120.061,
+   "archivo": "13828d1a3e18269f"
   },
   {
    "escena": "n3",
    "texto": "Tiene masaje shiatsu y función de calor, de 38 a 42 grados.",
-   "ini": 148.947,
-   "fin": 153.571
+   "ini": 120.161,
+   "fin": 123.998,
+   "archivo": "b414ebc96ee4cf64"
   },
   {
    "escena": "n3",
    "texto": "Tiene 3 niveles de intensidad y se apaga solito a los 15 minutos.",
-   "ini": 153.991,
-   "fin": 158.015
+   "ini": 124.098,
+   "fin": 127.48,
+   "archivo": "9f69f78587932d4e"
   },
   {
    "escena": "n3",
    "texto": "Y no solo es para los pies: también para las piernas y los brazos.",
-   "ini": 158.435,
-   "fin": 162.019
+   "ini": 127.58,
+   "fin": 130.842,
+   "archivo": "bffb3a1c2bb09787"
   },
   {
    "escena": "n3",
    "texto": "Cuesta $568, con 41% de descuento.",
-   "ini": 162.439,
-   "fin": 167.266
+   "ini": 130.942,
+   "fin": 135.009,
+   "archivo": "6a8ccca61530d106"
   },
   {
    "escena": "n3",
    "texto": "Lo mejor: se lo puedes pedir prestado. Un regalo para él… y para ti.",
-   "ini": 167.686,
-   "fin": 171.984
+   "ini": 135.109,
+   "fin": 138.976,
+   "archivo": "45e0f094fd7cb842"
   },
   {
    "escena": "n2",
    "texto": "Número 2: para el novio nostálgico, fan de las películas de los 80.",
-   "ini": 177.304,
-   "fin": 181.437
+   "ini": 143.536,
+   "fin": 147.181,
+   "archivo": "c53c27f4b64fcc30"
   },
   {
    "escena": "n2",
    "texto": "Ese que ya vio Volver al futuro como 100 veces y todavía se emociona.",
-   "ini": 181.857,
-   "fin": 186.015
+   "ini": 147.281,
+   "fin": 150.701,
+   "archivo": "8fe81fa677137d32"
   },
   {
    "escena": "n2",
    "texto": "Para él, este LEGO de la máquina del tiempo es un sueño hecho realidad.",
-   "ini": 187.635,
-   "fin": 191.631
+   "ini": 151.641,
+   "fin": 154.903,
+   "archivo": "4f1a3b2d8e8a1962"
   },
   {
    "escena": "n2",
    "texto": "Son 357 piezas para armar el famoso DeLorean.",
-   "ini": 192.051,
-   "fin": 196.158
+   "ini": 155.003,
+   "fin": 158.481,
+   "archivo": "8e3cfda90ef71837"
   },
   {
    "escena": "n2",
    "texto": "Con todos sus detallitos, se ve increíble en la repisa.",
-   "ini": 196.578,
-   "fin": 199.712
+   "ini": 158.581,
+   "fin": 161.292,
+   "archivo": "cd4f9ce905dac066"
   },
   {
    "escena": "n2",
    "texto": "Trae 2 minifiguras y se puede armar en 2 versiones.",
-   "ini": 200.132,
-   "fin": 203.434
+   "ini": 161.392,
+   "fin": 164.356,
+   "archivo": "fda35892af1034ca"
   },
   {
    "escena": "n2",
    "texto": "Es perfecto para armarlo juntos en una tarde de películas.",
-   "ini": 203.854,
-   "fin": 207.163
+   "ini": 164.456,
+   "fin": 167.207,
+   "archivo": "4236bb7bfaf7d83f"
   },
   {
    "escena": "n2",
    "texto": "Cuesta $490, con 27% de descuento… ¡y te llega gratis mañana!",
-   "ini": 207.583,
-   "fin": 213.793
+   "ini": 167.307,
+   "fin": 172.869,
+   "archivo": "817d6a6fe2e1ce62"
   },
   {
    "escena": "n2",
    "texto": "¿Y si de verdad viaja en el tiempo? Que regrese a darte otro regalo.",
-   "ini": 214.213,
-   "fin": 218.412
+   "ini": 172.969,
+   "fin": 176.386,
+   "archivo": "98463f4c391d63d4"
   },
   {
    "escena": "n1",
    "texto": "Y el número 1… redoble de tambores…",
-   "ini": 223.732,
-   "fin": 226.415
+   "ini": 180.946,
+   "fin": 183.269,
+   "archivo": "9d6d0b147e8cff05"
   },
   {
    "escena": "n1",
    "texto": "Para el novio gamer, que ya cuenta los días para que salga GTA 6.",
-   "ini": 228.335,
-   "fin": 232.146
+   "ini": 184.419,
+   "fin": 188.145,
+   "archivo": "81e610be65632d8d"
   },
   {
    "escena": "n1",
    "texto": "¿Tu novio también tiene la cuenta regresiva en el celular?",
-   "ini": 232.566,
-   "fin": 235.747
+   "ini": 188.245,
+   "fin": 190.902,
+   "archivo": "b91336443d8db100"
   },
   {
    "escena": "n1",
    "texto": "Entonces este control inalámbrico DualSense para PlayStation 5 es para él.",
-   "ini": 236.167,
-   "fin": 240.851
+   "ini": 191.002,
+   "fin": 194.95,
+   "archivo": "5f78b8b0a899bf07"
   },
   {
    "escena": "n1",
    "texto": "Tiene vibración, touchpad, bocina integrada y batería recargable.",
-   "ini": 241.271,
-   "fin": 245.168
+   "ini": 195.05,
+   "fin": 198.536,
+   "archivo": "c7ac5cac8567ddfd"
   },
   {
    "escena": "n1",
    "texto": "Se conecta por Bluetooth y es súper cómodo para jugar por horas.",
-   "ini": 245.588,
-   "fin": 248.973
+   "ini": 198.636,
+   "fin": 201.832,
+   "archivo": "d265e172a32aa8ec"
   },
   {
    "escena": "n1",
    "texto": "Y es blanco, igualito al de la consola.",
-   "ini": 249.393,
-   "fin": 251.676
+   "ini": 201.932,
+   "fin": 203.985,
+   "archivo": "81e01f84a96ebd10"
   },
   {
    "escena": "n1",
    "texto": "Así, cuando por fin salga el juego, va a estar listo desde el primer minuto.",
-   "ini": 252.096,
-   "fin": 256.374
+   "ini": 204.085,
+   "fin": 207.894,
+   "archivo": "98ce09ec236d506f"
   },
   {
    "escena": "n1",
    "texto": "Y ya no se va a pelear con sus amigos por el control.",
-   "ini": 256.794,
-   "fin": 259.802
+   "ini": 207.994,
+   "fin": 210.179,
+   "archivo": "8672c1461331bc3f"
   },
   {
    "escena": "n1",
    "texto": "Cuesta $1,234, con 17% de descuento.",
-   "ini": 260.222,
-   "fin": 265.049
+   "ini": 210.279,
+   "fin": 214.253,
+   "archivo": "cfa78d8b2897836a"
   },
   {
    "escena": "n1",
    "texto": "Eso sí: ponle horario, que tú también necesitas atención.",
-   "ini": 265.469,
-   "fin": 268.78
+   "ini": 214.353,
+   "fin": 217.605,
+   "archivo": "8752e4991238d4da"
   },
   {
    "escena": "cierre",
    "texto": "Y ese fue mi top 5 de regalos para tu novio esta Navidad.",
-   "ini": 270.6,
-   "fin": 273.936
+   "ini": 218.665,
+   "fin": 221.73,
+   "archivo": "b693d657bba8afe8"
   },
   {
    "escena": "cierre",
-   "texto": "¿Cuál le vas a regalar tú? Déjamelo en los comentarios.",
-   "ini": 274.356,
-   "fin": 277.786
+   "texto": "¿Cuál le vas a regalar tú?",
+   "ini": 221.83,
+   "fin": 222.958,
+   "archivo": "702d127a41e6a20e"
   },
   {
    "escena": "cierre",
-   "texto": "Todos los links están en la descripción.",
-   "ini": 278.206,
-   "fin": 280.509
+   "texto": "Recuerda: los links de compra están en la descripción.",
+   "ini": 223.058,
+   "fin": 225.391,
+   "archivo": "ff62a092c6b8b806"
+  },
+  {
+   "escena": "cierre",
+   "texto": "Y comenta qué otro regalo se te ocurre.",
+   "ini": 225.491,
+   "fin": 227.483,
+   "archivo": "065b72e7c95ecd76"
   },
   {
    "escena": "cierre",
    "texto": "Envíaselo a tu amiga que todavía no sabe qué regalarle a su novio.",
-   "ini": 280.929,
-   "fin": 284.849
+   "ini": 227.583,
+   "fin": 230.778,
+   "archivo": "12d76aec0048ba4b"
   },
   {
    "escena": "cierre",
    "texto": "¡Feliz Navidad!",
-   "ini": 285.269,
-   "fin": 286.357
+   "ini": 230.878,
+   "fin": 231.707,
+   "archivo": "a32598acacec5fc2"
   }
  ]
 }

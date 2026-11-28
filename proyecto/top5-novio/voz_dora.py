@@ -11,7 +11,8 @@ from kokoro_onnx import Kokoro
 GUION, SALIDA, TIEMPOS = sys.argv[1:4]
 k = Kokoro("/home/user/kokoro/kokoro-v1.0.onnx", "/home/user/kokoro/voices-v1.0.bin")
 SR = 24000
-PAUSA_ORACION, PAUSA_LINEA, PAUSA_ESCENA, PAUSA_TARJETA, INTRO = 0.12, 0.30, 0.6, 3.5, 0.6
+PAUSA_ORACION, PAUSA_LINEA, PAUSA_ESCENA, PAUSA_TARJETA, INTRO = 0.04, 0.14, 0.5, 3.5, 0.6
+MAX_HUECO = 0.07  # silencio máximo dentro de una frase (comas, entre palabras)
 audio_ini = None
 
 def recortar(a, u=0.01):
@@ -40,7 +41,25 @@ def pregunta(a, sr=SR, semitonos=10.0, ventana=0.45):
     out[c+f:] = y[c+f:]
     return out
 
+def acortar_silencios(a, sr=SR, max_sil=MAX_HUECO, umbral=0.008):
+    win = int(0.01 * sr)
+    en = np.convolve(np.abs(a), np.ones(win) / win, mode="same")
+    sil = en < umbral
+    out, i, n = [], 0, len(a)
+    while i < n:
+        j = i
+        while j < n and sil[j] == sil[i]:
+            j += 1
+        seg = a[i:j]
+        if sil[i] and j - i > int(max_sil * sr):
+            m = int(max_sil * sr) // 2
+            seg = np.concatenate([seg[:m], seg[-m:]])
+        out.append(seg); i = j
+    return np.concatenate(out)
+
 def oraciones(t):
+    if "?" not in t:
+        return [t.strip()]  # la línea completa de una vez: entonación más fluida
     return [o.strip() for o in re.findall(r"[^.!?…]+(?:[.!?…]+|$)", t) if o.strip()]
 
 audio, tiempos, escenas, pos = [], [], [], INTRO
@@ -53,7 +72,7 @@ for escena, lineas in json.load(open(GUION, encoding="utf-8")):
         l0 = pos
         for o in oraciones(dicho):
             a, sr = k.create(o, voice="ef_dora", speed=0.95, lang="es-419")
-            a = recortar(np.asarray(a, dtype=np.float32))
+            a = acortar_silencios(recortar(np.asarray(a, dtype=np.float32)))
             if o.endswith("?"): a = pregunta(a)
             audio.append(a); pos += len(a) / SR
             audio.append(np.zeros(int(PAUSA_ORACION * SR), np.float32)); pos += PAUSA_ORACION

@@ -1,0 +1,97 @@
+{
+ "total": 40.629,
+ "escenas": [
+  {
+   "id": "n3",
+   "ini": 0.5,
+   "voz": 0.5,
+   "fin": 40.629
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "n3",
+   "texto": "¿Tu novio llega cansado del trabajo? Este regalo le va a encantar.",
+   "ini": 0.5,
+   "fin": 3.913,
+   "archivo": "177fe3a978a154f9"
+  },
+  {
+   "escena": "n3",
+   "texto": "Ese que entra a la casa, se avienta al sillón y dice: ¡ya no siento los pies!",
+   "ini": 4.013,
+   "fin": 8.043,
+   "archivo": "0915bf4c0f9c2ee0"
+  },
+  {
+   "escena": "n3",
+   "texto": "¿Te suena conocido?",
+   "ini": 9.193,
+   "fin": 10.101,
+   "archivo": "98878dc3a98e4f66"
+  },
+  {
+   "escena": "n3",
+   "texto": "Este masajeador de pies va a ser su nuevo mejor amigo.",
+   "ini": 10.201,
+   "fin": 12.75,
+   "archivo": "34205898128a668c"
+  },
+  {
+   "escena": "n3",
+   "texto": "Solo pone los pies, aprieta un botón y listo: a relajarse.",
+   "ini": 12.85,
+   "fin": 15.89,
+   "archivo": "13828d1a3e18269f"
+  },
+  {
+   "escena": "n3",
+   "texto": "Tiene masaje shiatsu y función de calor, de 38 a 42 grados.",
+   "ini": 15.99,
+   "fin": 19.827,
+   "archivo": "b414ebc96ee4cf64"
+  },
+  {
+   "escena": "n3",
+   "texto": "Tiene 3 niveles de intensidad y se apaga solito a los 15 minutos.",
+   "ini": 19.927,
+   "fin": 23.309,
+   "archivo": "9f69f78587932d4e"
+  },
+  {
+   "escena": "n3",
+   "texto": "Y no solo es para los pies: también para las piernas y los brazos.",
+   "ini": 23.409,
+   "fin": 26.671,
+   "archivo": "bffb3a1c2bb09787"
+  },
+  {
+   "escena": "n3",
+   "texto": "Cuesta $568, con 41% de descuento.",
+   "ini": 26.771,
+   "fin": 30.838,
+   "archivo": "6a8ccca61530d106"
+  },
+  {
+   "escena": "n3",
+   "texto": "Lo mejor: se lo puedes pedir prestado. Un regalo para él… y para ti.",
+   "ini": 30.938,
+   "fin": 34.805,
+   "archivo": "45e0f094fd7cb842"
+  },
+  {
+   "escena": "n3",
+   "texto": "Link de compra en la descripción.",
+   "ini": 35.465,
+   "fin": 36.838,
+   "archivo": "427e61400a616a31"
+  },
+  {
+   "escena": "n3",
+   "texto": "Y comenta qué otro regalo se te ocurre.",
+   "ini": 36.938,
+   "fin": 38.929,
+   "archivo": "065b72e7c95ecd76"
+  }
+ ]
+}
