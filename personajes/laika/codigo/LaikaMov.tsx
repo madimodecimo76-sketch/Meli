@@ -51,7 +51,7 @@ export const LaikaMov: React.FC = () => {
           return t < 2.1 ? <div key={k} style={{ position: 'absolute', left: x - 300 - p * 90, top: PISO - 70 - p * 30, width: 60 + p * 50, height: 44 + p * 24, borderRadius: '50%', background: '#F3DCC6', border: `4px solid ${LINE}`, opacity: 0.9 - p }} /> : null;
         })}
         <Sombra x={x} />
-        <Sprite n={f} x={x} dy={dy} rot={Math.sin(t * 22) * 2} />
+        <Sprite n={f} x={x} dy={dy} rot={Math.sin(t * 22) * 2} flip />
       </>
     );
   } else if (t < 3.6) {

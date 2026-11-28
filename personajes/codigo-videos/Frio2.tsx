@@ -76,8 +76,8 @@ const tiembla = (t: number, k = 5) => Math.sin(t * 60) * k;
 
 const Cama: React.FC<{ t: number; lt: number }> = ({ t, lt }) => (
   <Recamara t={t}>
-    <Spr src="argos-hoja/acostado" x={310 + tiembla(t)} y={1370} h={430} />
-    <Spr src="laika-perfil/boca-abajo" x={770 - tiembla(t + 0.2)} y={1370} h={470} />
+    <Spr src="modelos/argos/asustado" x={320 + tiembla(t)} y={1400} h={400} />
+    <Spr src="modelos/laika/asustada" x={760 - tiembla(t + 0.2)} y={1400} h={380} />
     <Cobija tipo="fina" t={t} />
     <Vaho t={t} x={300} y={1120} />
     <Vaho t={t + 0.5} x={760} y={1130} />
@@ -90,17 +90,19 @@ const Caras: React.FC<{ t: number; lt: number }> = ({ t, lt }) => {
   const z = interpolate(lt, [0, 1.6], [1, 1.1], clamp);
   return (
     <AbsoluteFill style={{ background: '#2b3a73', transform: `scale(${z})` }}>
-      <Spr src="argos-hoja/triste" x={330 + tiembla(t)} y={1250} h={1150} />
-      <Spr src="laika-perfil/triste" x={760 - tiembla(t + 0.3)} y={2150} h={1200} />
+      <Spr src="modelos/argos/triste-cara" x={340 + tiembla(t)} y={1000} h={620} />
+      <Spr src="modelos/laika/asustada" x={720 - tiembla(t + 0.3)} y={1640} h={500} />
       <Nieve t={t} n={24} />
     </AbsoluteFill>
   );
 };
 
-// Laika acurrucada temblando bajo la sábana delgada
+// Los dos temblando de frío sobre la sábana delgada
 const Patas: React.FC<{ t: number; lt: number }> = ({ t, lt }) => (
   <AbsoluteFill style={{ background: 'repeating-linear-gradient(90deg,#e8e8ee 0 60px,#dcdce6 60px 120px)' }}>
-    <Spr src="laika-perfil/acurrucada" x={540 + tiembla(t, 7)} y={1450} h={interpolate(lt, [0, 1.2], [760, 820], clamp)} />
+    <Spr src="modelos/argos/triste" x={330 + tiembla(t, 7)} y={1400} h={interpolate(lt, [0, 1.2], [640, 680], clamp)} />
+    <Spr src="modelos/laika/triste" x={790 - tiembla(t + 0.2, 7)} y={1300} h={interpolate(lt, [0, 1.2], [520, 550], clamp)} />
+    <div style={{ position: 'absolute', left: 560, right: -20, top: 1150, height: 800, background: 'repeating-linear-gradient(90deg,#f2f2f7 0 60px,#e4e4ee 60px 120px)', borderRadius: '60px 0 0 0', borderTop: `8px solid ${LINE}`, borderLeft: `8px solid ${LINE}`, transform: `translateY(${tiembla(t, 3)}px)` }} />
     <Vaho t={t} x={300} y={1000} />
     <Nieve t={t} n={20} />
   </AbsoluteFill>
@@ -162,12 +164,12 @@ const Caja: React.FC<{ t: number; lt: number }> = ({ t, lt }) => {
       {abre && <div style={{ position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 110, color: '#FFD400', WebkitTextStroke: `13px ${LINE}`, paintOrder: 'stroke fill', transform: `scale(${salta}) rotate(-5deg)` }}>¡LLEGÓ!</div>}
       {corren ? (
         <>
-          <Spr src={paso ? 'laika-perfil/corre' : 'laika-perfil/camina'} x={xL} y={1420 - Math.abs(Math.sin(t * 11)) * 24} h={420} />
+          <Spr src={paso ? 'laika-perfil/corre' : 'laika-perfil/camina'} x={xL} y={1420 - Math.abs(Math.sin(t * 11)) * 24} h={420} flip />
           <Spr src={paso ? 'argos-perfil/correr2' : 'argos-perfil/correr1'} x={xA} y={1430 - Math.abs(Math.sin(t * 11 + 1)) * 24} h={400} flip />
         </>
       ) : (
         <>
-          <Spr src={abre ? 'laika-perfil/celebra' : 'laika-perfil/de-pie'} x={150} y={1420 + brinco} h={abre ? 600 : 440} />
+          <Spr src={abre ? 'laika-perfil/celebra' : 'laika-perfil/de-pie'} x={150} y={1420 + brinco} h={abre ? 600 : 440} flip={!abre} />
           <Spr src={abre ? 'argos-perfil/celebra' : 'argos-hoja/sorprendido'} x={400} y={1430 + brinco * 0.8} h={abre ? 640 : 520} />
         </>
       )}
