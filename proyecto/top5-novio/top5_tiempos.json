@@ -1,0 +1,433 @@
+{
+ "total": 292.377,
+ "escenas": [
+  {
+   "id": "intro",
+   "ini": 0.6,
+   "voz": 0.6,
+   "fin": 23.643
+  },
+  {
+   "id": "n5",
+   "ini": 23.643,
+   "voz": 27.143,
+   "fin": 77.254
+  },
+  {
+   "id": "n4",
+   "ini": 77.254,
+   "voz": 80.754,
+   "fin": 126.258
+  },
+  {
+   "id": "n3",
+   "ini": 126.258,
+   "voz": 129.758,
+   "fin": 173.804
+  },
+  {
+   "id": "n2",
+   "ini": 173.804,
+   "voz": 177.304,
+   "fin": 220.232
+  },
+  {
+   "id": "n1",
+   "ini": 220.232,
+   "voz": 223.732,
+   "fin": 270.6
+  },
+  {
+   "id": "cierre",
+   "ini": 270.6,
+   "voz": 270.6,
+   "fin": 292.377
+  }
+ ],
+ "lineas": [
+  {
+   "escena": "intro",
+   "texto": "¿No sabes qué regalarle a tu novio esta Navidad?",
+   "ini": 0.6,
+   "fin": 3.367
+  },
+  {
+   "escena": "intro",
+   "texto": "¡Tranquila, amiga! Yo pasé por lo mismo con Argos.",
+   "ini": 3.787,
+   "fin": 7.154
+  },
+  {
+   "escena": "intro",
+   "texto": "Le compraba cosas que nunca usaba… pero ya aprendí.",
+   "ini": 7.574,
+   "fin": 11.057
+  },
+  {
+   "escena": "intro",
+   "texto": "Soy Laika, y hoy te traigo mi top 5 de regalos para novios.",
+   "ini": 11.477,
+   "fin": 15.036
+  },
+  {
+   "escena": "intro",
+   "texto": "Uno para cada tipo de novio. Porque no todos son iguales, ¿verdad?",
+   "ini": 15.456,
+   "fin": 19.525
+  },
+  {
+   "escena": "intro",
+   "texto": "Ponte cómoda, que empezamos con el número 5.",
+   "ini": 19.945,
+   "fin": 22.623
+  },
+  {
+   "escena": "n5",
+   "texto": "Número 5: para el novio que siempre anda con el celular en 1%.",
+   "ini": 27.143,
+   "fin": 31.419
+  },
+  {
+   "escena": "n5",
+   "texto": "¿Te ha pasado que le escribes y no te contesta?",
+   "ini": 31.839,
+   "fin": 34.397
+  },
+  {
+   "escena": "n5",
+   "texto": "Y luego te dice: ¡es que se me murió la pila!",
+   "ini": 34.817,
+   "fin": 37.45
+  },
+  {
+   "escena": "n5",
+   "texto": "Argos es así. Mira nada más esa carita.",
+   "ini": 37.87,
+   "fin": 40.962
+  },
+  {
+   "escena": "n5",
+   "texto": "Por eso, el regalo perfecto es esta batería portátil de 10,000 mAh.",
+   "ini": 43.182,
+   "fin": 47.911
+  },
+  {
+   "escena": "n5",
+   "texto": "Trae 4 cables integrados: tipo C, iPhone, micro USB y USB.",
+   "ini": 48.331,
+   "fin": 52.829
+  },
+  {
+   "escena": "n5",
+   "texto": "Ya no tiene que andar cargando cables por todos lados.",
+   "ini": 53.249,
+   "fin": 56.359
+  },
+  {
+   "escena": "n5",
+   "texto": "Tiene una pantallita que le dice cuánta carga le queda, ¡y hasta una lamparita!",
+   "ini": 56.779,
+   "fin": 61.13
+  },
+  {
+   "escena": "n5",
+   "texto": "Y si se va la luz, ¡también te sirve a ti!",
+   "ini": 61.55,
+   "fin": 63.876
+  },
+  {
+   "escena": "n5",
+   "texto": "Es de las más vendidas: ¡más de 100 mil vendidos!",
+   "ini": 64.296,
+   "fin": 67.079
+  },
+  {
+   "escena": "n5",
+   "texto": "Y cuesta solo $183, con 26% de descuento.",
+   "ini": 67.499,
+   "fin": 72.306
+  },
+  {
+   "escena": "n5",
+   "texto": "Ahora sí, ya no hay pretexto para no contestarte.",
+   "ini": 72.726,
+   "fin": 75.434
+  },
+  {
+   "escena": "n4",
+   "texto": "Número 4: para el novio oficinista.",
+   "ini": 80.754,
+   "fin": 83.138
+  },
+  {
+   "escena": "n4",
+   "texto": "Ese que sale corriendo en la mañana y pregunta: ¿dónde dejé mis llaves?",
+   "ini": 83.558,
+   "fin": 87.596
+  },
+  {
+   "escena": "n4",
+   "texto": "Mira a Argos con su traje. Muy elegante, pero no encuentra ni su cartera.",
+   "ini": 88.016,
+   "fin": 92.434
+  },
+  {
+   "escena": "n4",
+   "texto": "Para él, este organizador de madera es ideal.",
+   "ini": 94.354,
+   "fin": 96.936
+  },
+  {
+   "escena": "n4",
+   "texto": "Ahí pone su celular cargando, su reloj, sus lentes, sus llaves y su cartera.",
+   "ini": 97.356,
+   "fin": 101.857
+  },
+  {
+   "escena": "n4",
+   "texto": "Todo en un solo lugar.",
+   "ini": 102.277,
+   "fin": 103.71
+  },
+  {
+   "escena": "n4",
+   "texto": "Y en la oficina todos le van a preguntar dónde lo compró.",
+   "ini": 104.13,
+   "fin": 107.58
+  },
+  {
+   "escena": "n4",
+   "texto": "Se ve súper elegante en el escritorio o en el buró.",
+   "ini": 108.0,
+   "fin": 110.888
+  },
+  {
+   "escena": "n4",
+   "texto": "Mide 25 cm de largo y es de madera resistente.",
+   "ini": 111.308,
+   "fin": 115.167
+  },
+  {
+   "escena": "n4",
+   "texto": "Y está a solo $185, con 48% de descuento.",
+   "ini": 115.587,
+   "fin": 120.813
+  },
+  {
+   "escena": "n4",
+   "texto": "Así ya no llega tarde por andar buscando sus cosas.",
+   "ini": 121.233,
+   "fin": 124.438
+  },
+  {
+   "escena": "n3",
+   "texto": "Número 3: para el novio que llega cansado del trabajo.",
+   "ini": 129.758,
+   "fin": 132.908
+  },
+  {
+   "escena": "n3",
+   "texto": "Ese que entra a la casa, se avienta al sillón y dice: ¡ya no siento los pies!",
+   "ini": 133.328,
+   "fin": 137.687
+  },
+  {
+   "escena": "n3",
+   "texto": "¿Te suena conocido?",
+   "ini": 139.607,
+   "fin": 140.876
+  },
+  {
+   "escena": "n3",
+   "texto": "Este masajeador de pies va a ser su nuevo mejor amigo.",
+   "ini": 141.296,
+   "fin": 144.722
+  },
+  {
+   "escena": "n3",
+   "texto": "Solo pone los pies, aprieta un botón y listo: a relajarse.",
+   "ini": 145.142,
+   "fin": 148.527
+  },
+  {
+   "escena": "n3",
+   "texto": "Tiene masaje shiatsu y función de calor, de 38 a 42 grados.",
+   "ini": 148.947,
+   "fin": 153.571
+  },
+  {
+   "escena": "n3",
+   "texto": "Tiene 3 niveles de intensidad y se apaga solito a los 15 minutos.",
+   "ini": 153.991,
+   "fin": 158.015
+  },
+  {
+   "escena": "n3",
+   "texto": "Y no solo es para los pies: también para las piernas y los brazos.",
+   "ini": 158.435,
+   "fin": 162.019
+  },
+  {
+   "escena": "n3",
+   "texto": "Cuesta $568, con 41% de descuento.",
+   "ini": 162.439,
+   "fin": 167.266
+  },
+  {
+   "escena": "n3",
+   "texto": "Lo mejor: se lo puedes pedir prestado. Un regalo para él… y para ti.",
+   "ini": 167.686,
+   "fin": 171.984
+  },
+  {
+   "escena": "n2",
+   "texto": "Número 2: para el novio nostálgico, fan de las películas de los 80.",
+   "ini": 177.304,
+   "fin": 181.437
+  },
+  {
+   "escena": "n2",
+   "texto": "Ese que ya vio Volver al futuro como 100 veces y todavía se emociona.",
+   "ini": 181.857,
+   "fin": 186.015
+  },
+  {
+   "escena": "n2",
+   "texto": "Para él, este LEGO de la máquina del tiempo es un sueño hecho realidad.",
+   "ini": 187.635,
+   "fin": 191.631
+  },
+  {
+   "escena": "n2",
+   "texto": "Son 357 piezas para armar el famoso DeLorean.",
+   "ini": 192.051,
+   "fin": 196.158
+  },
+  {
+   "escena": "n2",
+   "texto": "Con todos sus detallitos, se ve increíble en la repisa.",
+   "ini": 196.578,
+   "fin": 199.712
+  },
+  {
+   "escena": "n2",
+   "texto": "Trae 2 minifiguras y se puede armar en 2 versiones.",
+   "ini": 200.132,
+   "fin": 203.434
+  },
+  {
+   "escena": "n2",
+   "texto": "Es perfecto para armarlo juntos en una tarde de películas.",
+   "ini": 203.854,
+   "fin": 207.163
+  },
+  {
+   "escena": "n2",
+   "texto": "Cuesta $490, con 27% de descuento… ¡y te llega gratis mañana!",
+   "ini": 207.583,
+   "fin": 213.793
+  },
+  {
+   "escena": "n2",
+   "texto": "¿Y si de verdad viaja en el tiempo? Que regrese a darte otro regalo.",
+   "ini": 214.213,
+   "fin": 218.412
+  },
+  {
+   "escena": "n1",
+   "texto": "Y el número 1… redoble de tambores…",
+   "ini": 223.732,
+   "fin": 226.415
+  },
+  {
+   "escena": "n1",
+   "texto": "Para el novio gamer, que ya cuenta los días para que salga GTA 6.",
+   "ini": 228.335,
+   "fin": 232.146
+  },
+  {
+   "escena": "n1",
+   "texto": "¿Tu novio también tiene la cuenta regresiva en el celular?",
+   "ini": 232.566,
+   "fin": 235.747
+  },
+  {
+   "escena": "n1",
+   "texto": "Entonces este control inalámbrico DualSense para PlayStation 5 es para él.",
+   "ini": 236.167,
+   "fin": 240.851
+  },
+  {
+   "escena": "n1",
+   "texto": "Tiene vibración, touchpad, bocina integrada y batería recargable.",
+   "ini": 241.271,
+   "fin": 245.168
+  },
+  {
+   "escena": "n1",
+   "texto": "Se conecta por Bluetooth y es súper cómodo para jugar por horas.",
+   "ini": 245.588,
+   "fin": 248.973
+  },
+  {
+   "escena": "n1",
+   "texto": "Y es blanco, igualito al de la consola.",
+   "ini": 249.393,
+   "fin": 251.676
+  },
+  {
+   "escena": "n1",
+   "texto": "Así, cuando por fin salga el juego, va a estar listo desde el primer minuto.",
+   "ini": 252.096,
+   "fin": 256.374
+  },
+  {
+   "escena": "n1",
+   "texto": "Y ya no se va a pelear con sus amigos por el control.",
+   "ini": 256.794,
+   "fin": 259.802
+  },
+  {
+   "escena": "n1",
+   "texto": "Cuesta $1,234, con 17% de descuento.",
+   "ini": 260.222,
+   "fin": 265.049
+  },
+  {
+   "escena": "n1",
+   "texto": "Eso sí: ponle horario, que tú también necesitas atención.",
+   "ini": 265.469,
+   "fin": 268.78
+  },
+  {
+   "escena": "cierre",
+   "texto": "Y ese fue mi top 5 de regalos para tu novio esta Navidad.",
+   "ini": 270.6,
+   "fin": 273.936
+  },
+  {
+   "escena": "cierre",
+   "texto": "¿Cuál le vas a regalar tú? Déjamelo en los comentarios.",
+   "ini": 274.356,
+   "fin": 277.786
+  },
+  {
+   "escena": "cierre",
+   "texto": "Todos los links están en la descripción.",
+   "ini": 278.206,
+   "fin": 280.509
+  },
+  {
+   "escena": "cierre",
+   "texto": "Envíaselo a tu amiga que todavía no sabe qué regalarle a su novio.",
+   "ini": 280.929,
+   "fin": 284.849
+  },
+  {
+   "escena": "cierre",
+   "texto": "¡Feliz Navidad!",
+   "ini": 285.269,
+   "fin": 286.357
+  }
+ ]
+}
