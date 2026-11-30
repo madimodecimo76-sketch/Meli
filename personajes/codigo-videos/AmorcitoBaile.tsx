@@ -1,4 +1,5 @@
 import React from 'react';
+import '@fontsource/montserrat/900.css';
 import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
 import { Sala, BEAT, G_FPS, G_FRAMES } from '../gatitos/Gatitos';
 import { Spr } from './Modelos';
@@ -31,6 +32,12 @@ export const AmorcitoBaile: React.FC = () => {
         <Spr src={quiebra ? 'argos-hoja/sorprendido' : a} x={290 + lado * 14 + shake} y={1640 + salto} h={760} sx={sx} sy={sy} rot={rot} flip={!quiebra && espejo} />
         <Spr src={quiebra ? 'laika-perfil/triste' : l} x={790 + lado * 14 - shake} y={1640 + salto} h={720} sx={sx} sy={sy} rot={rot} flip={!quiebra && espejo} />
       </AbsoluteFill>
+      {/* texto fijo, estilo meme */}
+      <div style={{ position: 'absolute', top: 170, left: 50, right: 50, display: 'flex', justifyContent: 'center' }}>
+        <div style={{ background: 'white', color: '#1a1a1a', fontFamily: 'Montserrat, sans-serif', fontWeight: 900, fontSize: 54, padding: '24px 36px', borderRadius: 26, textAlign: 'center', lineHeight: 1.18, boxShadow: '0 10px 30px rgba(0,0,0,0.18)' }}>
+          Mi amorcito y yo después de gastarnos el aguinaldo, porque el dinero vuelve, pero las promociones no 🛒💸
+        </div>
+      </div>
     </AbsoluteFill>
   );
 };
