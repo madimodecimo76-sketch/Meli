@@ -34,7 +34,9 @@ def rango(arg):
     ini = dt.datetime(a, m, 1, tzinfo=TZ); fin = dt.datetime(a, m, calendar.monthrange(a, m)[1], 23, 59, 59, tzinfo=TZ)
     return a, m, ini, min(fin, hoy)
 
-def titulo(t): return (t or "").strip().split("\n")[0][:70]
+import re
+_EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200d\u2B00-\u2BFF]")
+def titulo(t): return re.sub(r"\s+", " ", _EMOJI.sub("", (t or "").strip().split("\n")[0])).strip()[:70]
 
 def ig(ini, fin):
     cuenta = meta(f"{IG}?fields=followers_count,media_count,username")
@@ -122,7 +124,7 @@ def imagen(datos, previo, salida):
                 dif = v - ant; d.text((x + cw - 24, yy + 34), f"{'+' if dif >= 0 else ''}{dif} vs mes anterior", font=f(20), fill="#2a9d4b" if dif >= 0 else "#d33", anchor="ra")
             yy += 52
     y += 470
-    d.text((40, y), "🏆 Mejores contenidos del mes", font=f(40, True), fill="#222"); y += 60
+    d.text((40, y), "Mejores contenidos del mes", font=f(40, True), fill="#222"); y += 60
     top = sorted(datos["posts"], key=puntos, reverse=True)[:8]
     if not top: d.text((40, y), "Todavía no hay publicaciones en este mes.", font=f(30), fill="#666"); y += 50
     for k, p in enumerate(top):
