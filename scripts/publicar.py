@@ -129,11 +129,20 @@ RED = {"instagram": instagram, "facebook": facebook, "tiktok": buffer, "youtube"
 
 
 def verificar():
-    m = meta("me/accounts?fields=name,instagram_business_account{username}")
-    print("Meta:", [(a["name"], "pagina", a["id"], a.get("instagram_business_account", {}).get("username"), "ig", a.get("instagram_business_account", {}).get("id")) for a in m["data"]])
-    b = pedir("https://api.buffer.com", {"query": "{ account { organizations { name channels { id name service } } } }"},
-              {"Authorization": f"Bearer {os.environ['BUFFER_TOKEN']}", "Content-Type": "application/json"})
-    print("Buffer:", b.get("data") or b)
+    for nombre in ("META_TOKEN", "BUFFER_TOKEN"):
+        v = os.environ.get(nombre, "")
+        print(f"{nombre}: {'vacío' if not v else f'{len(v)} caracteres'}")
+    try:
+        m = meta("me/accounts?fields=name,instagram_business_account{username}")
+        print("Meta:", [(a["name"], "pagina", a["id"], a.get("instagram_business_account", {}).get("username"), "ig", a.get("instagram_business_account", {}).get("id")) for a in m["data"]])
+    except Exception as x:
+        print("Meta ERROR:", x)
+    try:
+        b = pedir("https://api.buffer.com", {"query": "{ account { organizations { name channels { id name service } } } }"},
+                  {"Authorization": f"Bearer {os.environ['BUFFER_TOKEN']}", "Content-Type": "application/json"})
+        print("Buffer:", b.get("data") or b)
+    except Exception as x:
+        print("Buffer ERROR:", x)
 
 
 def probar_facebook():
