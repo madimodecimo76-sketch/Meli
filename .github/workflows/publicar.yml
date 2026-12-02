@@ -1,0 +1,43 @@
+name: Publicar en redes (Argos)
+# Corre cada hora (minuto 50) y publica lo que toque en publicar/calendario.json.
+on:
+  schedule:
+    - cron: "40 * * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar | probar-facebook | publicar"
+        default: verificar
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar claves (solo al lanzarlo a mano)
+        if: github.event_name == 'workflow_dispatch' && inputs.modo != 'publicar'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+        run: python3 scripts/publicar.py --${{ inputs.modo }}
+      - name: Publicar
+        if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+        run: python3 scripts/publicar.py
+      - name: Guardar lo publicado
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain publicar/hecho.json)" ]; then
+            git config user.name "publicador-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add publicar/hecho.json
+            git commit -m "Publicado: $(date -u +%FT%RZ)"
+            git pull --rebase -q && git push -q
+          fi
