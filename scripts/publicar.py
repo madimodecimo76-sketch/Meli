@@ -138,9 +138,12 @@ def verificar():
     except Exception as x:
         print("Meta ERROR:", x)
     try:
-        b = pedir("https://api.buffer.com", {"query": "{ account { organizations { name channels { id name service } } } }"},
-                  {"Authorization": f"Bearer {os.environ['BUFFER_TOKEN']}", "Content-Type": "application/json"})
+        H = {"Authorization": f"Bearer {os.environ['BUFFER_TOKEN']}", "Content-Type": "application/json"}
+        b = pedir("https://api.buffer.com", {"query": "{ account { email organizations { id name } } }"}, H)
         print("Buffer:", b.get("data") or b)
+        for o in (b.get("data") or {}).get("account", {}).get("organizations", []):
+            c = pedir("https://api.buffer.com", {"query": 'query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }', "variables": {"o": o["id"]}}, H)
+            print("  canales de", o["name"], ":", c.get("data") or c)
     except Exception as x:
         print("Buffer ERROR:", x)
 
