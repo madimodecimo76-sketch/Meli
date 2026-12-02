@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "verificar | probar-facebook | publicar"
+        description: "verificar | probar-facebook | publicar | explorar"
         default: verificar
 permissions:
   contents: write
@@ -20,11 +20,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Verificar claves (solo al lanzarlo a mano)
-        if: github.event_name == 'workflow_dispatch' && inputs.modo != 'publicar'
+        if: github.event_name == 'workflow_dispatch' && inputs.modo != 'publicar' && inputs.modo != 'explorar'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
         run: python3 scripts/publicar.py --${{ inputs.modo }}
+      - name: Explorar métricas
+        if: github.event_name == 'workflow_dispatch' && inputs.modo == 'explorar'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+        run: python3 scripts/explorar.py
       - name: Publicar
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
         env:
