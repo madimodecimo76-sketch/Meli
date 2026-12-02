@@ -1,11 +1,12 @@
 import React from 'react';
-import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from 'remotion';
+import '@fontsource/montserrat/900.css';
+import { AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { Sala } from '../gatitos/Gatitos';
 import { Spr } from './Modelos';
 
-// "El paquete misterioso": sin palabras, solo acciones. Modelos oficiales de Argos y Laika. Sin audio.
+// "El paquete misterioso": sin diálogo, con texto fijo arriba, música de elevador y efectos (public/paquete/audio.wav).
 export const PAQ_FPS = 30;
-export const PAQ_FRAMES = Math.round(12.5 * PAQ_FPS);
+export const PAQ_FRAMES = Math.round(15 * PAQ_FPS);
 const LINE = '#40171b';
 const PISO = 1640;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -128,8 +129,8 @@ export const PaqueteMisterioso: React.FC = () => {
       }
     }
     if (salida) {
-      const gx = k(t, [10.6, 11.2], [400, 640], Easing.out(Easing.back(1.4)));
-      const gy = k(t, [10.2, 10.5], [PISO, PISO - 260], Easing.out(Easing.quad));
+      const gx = k(t, [10.6, 11.2], [400, 590], Easing.out(Easing.back(1.4)));
+      const gy = k(t, [10.2, 10.5, 10.9], [PISO, PISO - 300, PISO - 110], Easing.out(Easing.quad));
       regalo = <Regalo x={gx} y={gy} s={pop(t - 10.2, 0.3)} rot={Math.sin(t * 6) * 4} />;
     }
 
@@ -183,6 +184,13 @@ export const PaqueteMisterioso: React.FC = () => {
       <Puerta />
       {els}
       {regalo}
+      {/* texto fijo arriba; cambia cuando aparece el regalo */}
+      <div style={{ position: 'absolute', top: 170, left: 50, right: 50, display: 'flex', justifyContent: 'center', transform: `scale(${t >= 10.2 ? interpolate(t, [10.2, 10.35, 10.5], [0.6, 1.08, 1], clamp) : 1})` }}>
+        <div style={{ background: t >= 10.2 ? '#ffe3ef' : 'white', color: '#1a1a1a', fontFamily: 'Montserrat, sans-serif', fontWeight: 900, fontSize: 58, padding: '24px 36px', borderRadius: 26, textAlign: 'center', lineHeight: 1.18, boxShadow: '0 10px 30px rgba(0,0,0,0.18)' }}>
+          {t < 10.2 ? 'Cuando tu amorcito compra muchas cosas con tu tarjeta 💳😰' : 'Pero también te compró algo a ti 🥹💕'}
+        </div>
+      </div>
+      <Audio src={staticFile('paquete/audio.wav')} />
     </AbsoluteFill>
   );
 };
