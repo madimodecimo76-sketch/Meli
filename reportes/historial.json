@@ -1,0 +1,37 @@
+{
+ "2026-11": {
+  "corte": "2026-12-02T17:53-06:00",
+  "redes": {
+   "instagram": {
+    "publicaciones": 8,
+    "vistas": 0,
+    "likes": 7,
+    "comentarios": 0,
+    "compartidos": 0,
+    "seguidores": 0
+   },
+   "facebook": {
+    "publicaciones": 10,
+    "vistas": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "seguidores": 0
+   },
+   "tiktok": {
+    "publicaciones": 8,
+    "vistas": 480,
+    "likes": 22,
+    "comentarios": 1,
+    "compartidos": 1
+   },
+   "youtube": {
+    "publicaciones": 8,
+    "vistas": 3698,
+    "likes": 22,
+    "comentarios": 3,
+    "compartidos": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "perfil": "Argos Recomienda",
+ "año": 2026,
+ "mes": 11,
+ "corte": "2026-12-02T17:53-06:00",
+ "redes": {
+  "instagram": {
+   "publicaciones": 8,
+   "vistas": 0,
+   "likes": 7,
+   "comentarios": 0,
+   "compartidos": 0,
+   "seguidores": 0
+  },
+  "facebook": {
+   "publicaciones": 10,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "seguidores": 0
+  },
+  "tiktok": {
+   "publicaciones": 8,
+   "vistas": 480,
+   "likes": 22,
+   "comentarios": 1,
+   "compartidos": 1
+  },
+  "youtube": {
+   "publicaciones": 8,
+   "vistas": 3698,
+   "likes": 22,
+   "comentarios": 3,
+   "compartidos": 0
+  }
+ },
+ "posts": [
+  {
+   "red": "youtube",
+   "fecha": "2026-11-26T00:13:18.000Z",
+   "titulo": "Una para mí y otra para mi humano 🧥🐾 ¡Adiós frío!",
+   "link": "https://www.youtube.com/watch?v=tXET2A-WUaU",
+   "vistas": 1220,
+   "likes": 9,
+   "comentarios": 2,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-11-26T21:00:06.000Z",
+   "titulo": "Decorador oficial reportándose 🎅🐶 (las luces ganaron 😅)",
+   "link": "https://www.youtube.com/watch?v=1ThjxnltlPs",
+   "vistas": 1159,
+   "likes": 6,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-11-30T20:43:27.000Z",
+   "titulo": "Para el novio oficinista que cada mañana pregunta \"¿dónde dejé mis lla",
+   "link": "https://www.youtube.com/watch?v=HVLSirrNqgY",
+   "vistas": 493,
+   "likes": 3,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-11-26T16:00:07.000Z",
+   "titulo": "Copiloto sin cables y con el control de la música 😎🎶",
+   "link": "https://www.youtube.com/watch?v=xNk1yLPmSW4",
+   "vistas": 362,
+   "likes": 1,
+   "comentarios": 1,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-11-28T18:12:24.000Z",
+   "titulo": "Para el novio que nunca te contesta porque \"se le murió la pila\" 🪫😤 Ya",
+   "link": "https://www.youtube.com/watch?v=lFdhNfgvYkI",
+   "vistas": 236,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-28T18:08:37.000Z",
+   "titulo": "Para el novio que nunca te contesta porque \"se le murió la pila\" 🪫😤 Ya",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7713285860208282901?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 174,
+   "likes": 13,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 2.62
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-30T21:43:37.000Z",
+   "titulo": "El aguinaldo duró lo que dura una promo relámpago ⚡🛒 pero valió cada p",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7714083388491156788?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 143,
+   "likes": 5,
+   "comentarios": 0,
+   "compartidos": 1,
+   "tiempo_prom_seg": 2.7
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-11-27T01:00:14.000Z",
+   "titulo": "Por fin puedo respirar en casa 😮‍💨🥾",
+   "link": "https://www.youtube.com/watch?v=h_3kuNJwNnI",
+   "vistas": 148,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-30T20:48:29.000Z",
+   "titulo": "Para el novio oficinista que cada mañana pregunta \"¿dónde dejé mis lla",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7714069212607597845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 95,
+   "likes": 4,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 1.88
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-12-01T01:00:22.000Z",
+   "titulo": "Para el novio que llega del trabajo diciendo \"ya no siento los pies\" 😮",
+   "link": "https://www.youtube.com/watch?v=-xUb3DzJLwQ",
+   "vistas": 74,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-12-01T01:00:00.000Z",
+   "titulo": "Para el novio que llega del trabajo diciendo \"ya no siento los pies\" 😮",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7714072113870834965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 68,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 1.56
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-28T11:44:58-06:00",
+   "titulo": "Para el novio que nunca te contesta porque \"se le murió la pila\" 🪫😤 Ya",
+   "link": "https://www.instagram.com/reel/DgS0hFJQZIE/",
+   "vistas": null,
+   "likes": 4,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-30T16:58:08-06:00",
+   "titulo": "El aguinaldo duró lo que dura una promo relámpago pero valió cada peso",
+   "link": "https://www.instagram.com/reel/DgYh8m3NvwW/",
+   "vistas": null,
+   "likes": 2,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-26T16:00:00.000Z",
+   "titulo": "Copiloto sin cables y con el control de la música 😎🎶 🔗 https://meli.la",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7712328851786894593?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 1,
+   "compartidos": 0,
+   "tiempo_prom_seg": 12.86
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-11-28T18:24:23.000Z",
+   "titulo": "¿No sabes qué regalarle a tu novio? Yo ya pasé por eso con Argos 🐾 Aqu",
+   "link": "https://www.youtube.com/watch?v=2Rq1GhyZpew",
+   "vistas": 6,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-26T10:00:55-06:00",
+   "titulo": "Copiloto sin cables y con el control de la música 😎🎶",
+   "link": "https://www.instagram.com/reel/DgNfCQnBPux/",
+   "vistas": null,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-30T19:00:37-06:00",
+   "titulo": "Para el novio que llega del trabajo diciendo \"ya no siento los pies\" 😮",
+   "link": "https://www.instagram.com/reel/DgYv-iIz7Qt/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-30T14:40:57-06:00",
+   "titulo": "Para el novio oficinista que cada mañana pregunta \"¿dónde dejé mis lla",
+   "link": "https://www.instagram.com/reel/DgYSQmthdtA/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-26T19:00:50-06:00",
+   "titulo": "Por fin puedo respirar en casa 😮‍💨🥾",
+   "link": "https://www.instagram.com/reel/DgOc1I3JMwW/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-26T15:00:53-06:00",
+   "titulo": "Decorador oficial reportándose 🎅🐶 (las luces ganaron 😅)",
+   "link": "https://www.instagram.com/reel/DgOBXkaIjei/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-25T18:14:31-06:00",
+   "titulo": "Una para mí y otra para mi humano 🧥🐾 ¡Adiós frío!",
+   "link": "https://www.instagram.com/reel/DgLytmhTLDE/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-30T19:00:15-06:00",
+   "titulo": "Para el novio que llega del trabajo diciendo \"ya no siento los pies\" 😮",
+   "link": "https://www.facebook.com/reel/1510205694361840/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-30T15:40:43-06:00",
+   "titulo": "El aguinaldo duró lo que dura una promo relámpago ⚡🛒 pero valió cada p",
+   "link": "https://www.facebook.com/reel/1691385069357132/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-30T14:35:35-06:00",
+   "titulo": "Para el novio oficinista que cada mañana pregunta \"¿dónde dejé mis lla",
+   "link": "https://www.facebook.com/reel/1150836277543633/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-28T12:20:33-06:00",
+   "titulo": "Anoche Laika y yo temblábamos de frío 🥶 Así que agarré el celular y pe",
+   "link": "https://www.facebook.com/reel/1698533665278407/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-28T12:20:33-06:00",
+   "titulo": "Anoche Laika y yo temblábamos de frío 🥶 Así que agarré el celular y pe",
+   "link": "https://www.facebook.com/reel/1484494083638480/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-28T11:42:22-06:00",
+   "titulo": "Para el novio que nunca te contesta porque \"se le murió la pila\" 🪫😤 Ya",
+   "link": "https://www.facebook.com/reel/2515774112246923/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-26T19:00:01-06:00",
+   "titulo": "Por fin puedo respirar en casa 😮‍💨🥾",
+   "link": "https://www.facebook.com/reel/2235297047421010/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-26T15:00:03-06:00",
+   "titulo": "Decorador oficial reportándose 🎅🐶 (las luces ganaron 😅)",
+   "link": "https://www.facebook.com/reel/1157211950620674/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-26T10:00:19-06:00",
+   "titulo": "Copiloto sin cables y con el control de la música 😎🎶",
+   "link": "https://www.facebook.com/reel/2345528389540668/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-11-25T18:12:28-06:00",
+   "titulo": "Una para mí y otra para mi humano 🧥🐾 ¡Adiós frío!",
+   "link": "https://www.facebook.com/reel/29910013055283374/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-26T00:10:35.000Z",
+   "titulo": "Una para mí y otra para mi humano 🧥🐾 ¡Adiós frío! 🔗 https://meli.la/24",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7712265885532130580?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 8.35
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-27T01:00:00.000Z",
+   "titulo": "Por fin puedo respirar en casa 😮‍💨🥾 🔗 https://meli.la/2AN52bj Revisa t",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7712530636447206677?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 0
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-11-26T21:00:00.000Z",
+   "titulo": "Decorador oficial reportándose 🎅🐶 (las luces ganaron 😅) 🔗 https://meli",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7712523875044592916?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 0
+  }
+ ],
+ "notas": [
+  "Instagram y Facebook: las vistas necesitan el permiso de estadísticas en la clave de Meta (instagram_manage_insights y read_insights).",
+  "TikTok y YouTube: los seguidores no los entrega Buffer; vistas y likes sí (se actualizan cada día)."
+ ]
+}
