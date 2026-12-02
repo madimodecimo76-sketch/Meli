@@ -1,0 +1,33 @@
+{
+ "paquete-instagram": {
+  "ok": true,
+  "en": "2026-12-02T23:02:49+00:00",
+  "r": {
+   "id": "18031947410699956"
+  }
+ },
+ "paquete-facebook": {
+  "ok": true,
+  "en": "2026-12-02T23:02:49+00:00",
+  "r": {
+   "video_id": "2031590937511979",
+   "portada": true
+  }
+ },
+ "paquete-tiktok": {
+  "ok": true,
+  "en": "2026-12-02T23:02:49+00:00",
+  "r": {
+   "id": "6b10a3ee31d76fbe66a83e0f",
+   "status": "sending"
+  }
+ },
+ "paquete-youtube": {
+  "ok": true,
+  "en": "2026-12-02T23:02:49+00:00",
+  "r": {
+   "id": "6b10a3f937ad1221ca0d3358",
+   "status": "sent"
+  }
+ }
+}
