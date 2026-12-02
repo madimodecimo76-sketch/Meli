@@ -1,0 +1,206 @@
+{
+ "perfil": "Argos Recomienda",
+ "año": 2026,
+ "mes": 12,
+ "corte": "2026-12-02T17:54-06:00",
+ "redes": {
+  "instagram": {
+   "publicaciones": 4,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "seguidores": 0
+  },
+  "facebook": {
+   "publicaciones": 3,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "seguidores": 0
+  },
+  "tiktok": {
+   "publicaciones": 4,
+   "vistas": 331,
+   "likes": 4,
+   "comentarios": 0,
+   "compartidos": 0
+  },
+  "youtube": {
+   "publicaciones": 4,
+   "vistas": 426,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": 0
+  }
+ },
+ "posts": [
+  {
+   "red": "youtube",
+   "fecha": "2026-12-01T20:00:31.000Z",
+   "titulo": "Para el novio gamer que ya tiene la cuenta regresiva para GTA 6 🎮⏳ Eso",
+   "link": "https://www.youtube.com/watch?v=9DzcrG5RvW8",
+   "vistas": 360,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-12-01T16:00:00.000Z",
+   "titulo": "Para el novio que ya vio Volver al futuro como 100 veces 📼⚡ Arménlo ju",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7714073266641571093?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 135,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 2.82
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-12-01T20:00:00.000Z",
+   "titulo": "corto-n1-Para el novio gamer que ya tiene la cuenta regresiva para GTA",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7714075238266408212?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 121,
+   "likes": 3,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 2.46
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-12-02T00:00:00.000Z",
+   "titulo": "Anoche Laika y yo temblábamos de frío 🥶 Así que agarré el celular y pe",
+   "link": "https://www.tiktok.com/@argosrecomienda/video/7714080057710497045?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vistas": 75,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 2.21
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-12-01T16:00:28.000Z",
+   "titulo": "Para el novio que ya vio Volver al futuro como 100 veces 📼⚡ Arménlo ju",
+   "link": "https://www.youtube.com/watch?v=enP_uTKoayE",
+   "vistas": 62,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-12-02T00:00:30.000Z",
+   "titulo": "Anoche Laika y yo temblábamos de frío 🥶 Así que agarré el celular y pe",
+   "link": "https://www.youtube.com/watch?v=DQMiqj_AV2U",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-02T17:03:55-06:00",
+   "titulo": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕",
+   "link": "https://www.instagram.com/reel/DgdsMeLuHAm/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-01T18:01:15-06:00",
+   "titulo": "Anoche Laika y yo temblábamos de frío 🥶 Así que agarré el celular y pe",
+   "link": "https://www.instagram.com/reel/DgbN_MRhqOI/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-01T14:00:47-06:00",
+   "titulo": "Para el novio gamer que ya tiene la cuenta regresiva para GTA 6 🎮⏳ Eso",
+   "link": "https://www.instagram.com/reel/DgaydVlRurT/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-01T10:01:31-06:00",
+   "titulo": "Para el novio que ya vio Volver al futuro como 100 veces 📼⚡ Arménlo ju",
+   "link": "https://www.instagram.com/reel/DgaXEgkhzTE/",
+   "vistas": null,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "guardados": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-12-02T17:04:02-06:00",
+   "titulo": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕",
+   "link": "https://www.facebook.com/reel/2031590937511979/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-12-01T14:00:25-06:00",
+   "titulo": "Para el novio gamer que ya tiene la cuenta regresiva para GTA 6 🎮⏳ Eso",
+   "link": "https://www.facebook.com/reel/1529148922753379/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "facebook",
+   "fecha": "2026-12-01T10:01:05-06:00",
+   "titulo": "Para el novio que ya vio Volver al futuro como 100 veces 📼⚡ Arménlo ju",
+   "link": "https://www.facebook.com/reel/1594241345796996/",
+   "vistas": null,
+   "likes": null,
+   "comentarios": null,
+   "compartidos": null
+  },
+  {
+   "red": "youtube",
+   "fecha": "2026-12-02T23:04:32.909Z",
+   "titulo": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕",
+   "link": "https://www.youtube.com/shorts/TaVPgFMTRco",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": null,
+   "tiempo_prom_seg": null
+  },
+  {
+   "red": "tiktok",
+   "fecha": "2026-12-02T23:05:03.780Z",
+   "titulo": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕",
+   "link": "https://tiktok.com/@argosrecomienda/video/7714846405789109522",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "tiempo_prom_seg": 0
+  }
+ ],
+ "notas": [
+  "Instagram y Facebook: las vistas necesitan el permiso de estadísticas en la clave de Meta (instagram_manage_insights y read_insights).",
+  "TikTok y YouTube: los seguidores no los entrega Buffer; vistas y likes sí (se actualizan cada día)."
+ ]
+}
