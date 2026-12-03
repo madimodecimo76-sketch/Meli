@@ -60,5 +60,36 @@
    "id": "6b10cfbf1be418ef027a50bd",
    "status": "sent"
   }
+ },
+ "siempre-tiempo-instagram": {
+  "ok": true,
+  "en": "2026-12-03T15:13:01+00:00",
+  "r": {
+   "id": "18121629550990353"
+  }
+ },
+ "siempre-tiempo-facebook": {
+  "ok": true,
+  "en": "2026-12-03T15:13:01+00:00",
+  "r": {
+   "video_id": "1125424006923641",
+   "portada": true
+  }
+ },
+ "siempre-tiempo-tiktok": {
+  "ok": true,
+  "en": "2026-12-03T15:13:01+00:00",
+  "r": {
+   "id": "6b118726a4f6933b6ccb3452",
+   "status": "sending"
+  }
+ },
+ "siempre-tiempo-youtube": {
+  "ok": true,
+  "en": "2026-12-03T15:13:01+00:00",
+  "r": {
+   "id": "6b118730a4f6933b6ccb3a3d",
+   "status": "sent"
+  }
  }
 }
