@@ -29,5 +29,36 @@
    "id": "6b10a3f937ad1221ca0d3358",
    "status": "sent"
   }
+ },
+ "primera-navidad-instagram": {
+  "ok": true,
+  "en": "2026-12-03T02:10:19+00:00",
+  "r": {
+   "id": "18216506440365381"
+  }
+ },
+ "primera-navidad-facebook": {
+  "ok": true,
+  "en": "2026-12-03T02:10:19+00:00",
+  "r": {
+   "video_id": "2403266670491781",
+   "portada": true
+  }
+ },
+ "primera-navidad-tiktok": {
+  "ok": true,
+  "en": "2026-12-03T02:10:19+00:00",
+  "r": {
+   "id": "6b10cfb4d3dcc50e950729ae",
+   "status": "sending"
+  }
+ },
+ "primera-navidad-youtube": {
+  "ok": true,
+  "en": "2026-12-03T02:10:19+00:00",
+  "r": {
+   "id": "6b10cfbf1be418ef027a50bd",
+   "status": "sent"
+  }
  }
 }
