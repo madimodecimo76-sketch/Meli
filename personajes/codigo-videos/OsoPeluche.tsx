@@ -208,7 +208,7 @@ export const OsoPeluche: React.FC = () => {
       </Camara>
     );
   }
-  const flash = Math.max(...[T.s2, T.s3, T.s4, T.s5, T.s6].map((m) => interpolate(t, [m, m + 0.12], [0.5, 0], clamp)));
+  const flash = Math.max(0, ...[T.s2, T.s3, T.s4, T.s5, T.s6].map((m) => interpolate(t, [m - 0.01, m, m + 0.15], [0, 0.45, 0], clamp)));
   return (
     <AbsoluteFill style={{ overflow: 'hidden', background: '#111' }}>
       {escena}
