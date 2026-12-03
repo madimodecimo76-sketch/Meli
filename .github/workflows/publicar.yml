@@ -2,7 +2,7 @@ name: Publicar en redes (Argos)
 # Corre cada hora (minuto 50) y publica lo que toque en publicar/calendario.json.
 on:
   schedule:
-    - cron: "55 * * * *"
+    - cron: "2,12,22,32,42,52 * * * *"
   workflow_dispatch:
     inputs:
       modo:

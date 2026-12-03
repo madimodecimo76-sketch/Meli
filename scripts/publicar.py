@@ -23,7 +23,7 @@ RAIZ = os.path.join(os.path.dirname(__file__), "..", "publicar")
 CAL = os.path.join(RAIZ, "calendario.json")
 HECHO = os.path.join(RAIZ, "hecho.json")
 G = "https://graph.facebook.com/v21.0"
-ADELANTO_MIN = 10  # el flujo corre en el minuto 55: publica lo que toque en los próximos 10 min (GitHub suele retrasar el cron)
+ADELANTO_MIN = 5  # el flujo corre cada 10 min: publica lo que toque en los próximos 5 min
 PRUEBA = "--prueba" in sys.argv
 
 
