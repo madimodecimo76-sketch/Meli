@@ -175,22 +175,20 @@ export const OsoPeluche: React.FC = () => {
       </>
     );
   } else if (t < T.s6) {
-    /* 5. Sillón: el osito en medio… Argos celoso */
+    /* 5. Sillón: ven la tele juntas, Laika y su osito */
     const lt = t - T.s5;
     const celoso = lt > 1.3;
     escena = (
       <Camara x={540} y={1180} z={k(lt, [0, 2.8], [1.05, 1.18])}>
         <Sala t={t} />
         <AbsoluteFill style={{ background: `rgba(120,170,255,${0.08 + 0.05 * Math.sin(t * 20)})` }} />
-        <Spr src="laika-perfil/sentada" x={340} y={1500} h={440} sy={resp} rot={Math.sin(t * 2) * 2} />
-        <Oso x={540} y={1490} h={250} rot={4} />
-        <Spr src={celoso ? 'argos-hoja/enojado' : 'argos-perfil/sentado'} x={770} y={1500} h={celoso ? 400 : 380} sy={celoso ? aplasta(lt - 1.3).sy : resp} />
-        {celoso && <Emoji e="💢" x={880} y={1080} s={1 + Math.abs(Math.sin(t * 8)) * 0.15} size={90} />}
-        {celoso && <Emoji e="👀" x={640} y={1150} s={pop(t, T.s5 + 1.5)} size={70} />}
+        <Spr src="laika-perfil/sentada" x={450} y={1500} h={440} sy={resp} rot={Math.sin(t * 2) * 2} />
+        <Oso x={660} y={1490} h={250} rot={-6 + Math.sin(t * 2) * 2} />
+        <Corazones t={t} t0={T.s5 + 0.8} x={560} y={1150} n={5} r={200} />
       </Camara>
     );
   } else {
-    /* 6. Noche: duerme abrazada a su osito; Argos los mira y se acurruca con ellos */
+    /* 6. Noche: duerme abrazada a su osito */
     const lt = t - T.s6;
     const llega = lt > 2.0, acuesta = lt > 3.6;
     const resp2 = 1 + Math.sin(t * 1.8) * 0.03;
@@ -200,8 +198,6 @@ export const OsoPeluche: React.FC = () => {
         <Spr src="laika-perfil/acurrucada" x={420} y={1330} h={300} sy={resp2} />
         {/* osito acostado entre sus patitas, la cobija lo tapa a la mitad */}
         <Oso x={540} y={1330} h={210} rot={78} origen="50% 50%" sy={resp2} />
-        {acuesta && <Spr src="argos-perfil/dormir" x={760} y={1340} h={240} flip sy={resp2} />}
-        {llega && !acuesta && <Spr src={lt < 2.9 ? 'argos-hoja/feliz' : 'argos-perfil/enamorado'} x={880} y={1300} h={lt < 2.9 ? 430 : 380} sy={aplasta(lt - 2.0).sy} />}
         <div style={{ position: 'absolute', left: 30, top: 1300, width: 1020, height: 340, background: 'linear-gradient(180deg,#e8a7c8,#d98bb5)', borderRadius: '60px 60px 40px 40px', border: `9px solid ${LINE}` }} />
         {[0, 1, 2].map((i) => { const p = ((lt * 0.55 + i * 0.33) % 1); return <Emoji key={i} e="💤" x={470 + p * 90} y={1130 - p * 220} size={44 + i * 12} op={1 - p} />; })}
         <Corazones t={t} t0={T.s6 + 4.0} x={600} y={1150} n={7} r={260} />

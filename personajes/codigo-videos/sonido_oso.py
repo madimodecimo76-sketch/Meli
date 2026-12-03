@@ -37,7 +37,5 @@ add(5.1, tono(400, 0.5, (1, 0.3), d=0.3, fend=1000), 0, 0.12)
 add(5.75, tono(520, 1.0, (1, 0.5, 0.2), a=0.08, d=0.6, s=0.3, fend=700), 0, 0.07)  # "awww"
 for i in range(10): add(7.9 + i * 0.26, ruido(0.05, d=0.02) * 0.8 + 0, 0.2, 0.08)  # ñam ñam
 for i in range(10): add(10.3 + i * 0.25, tono(3300 + (i % 3) * 300, 0.07, (1,), d=0.03, fend=4200), -0.6, 0.04)  # pajaritos
-add(14.1, tono(140, 0.5, (1, 0.6), a=0.02, d=0.35, s=0.4), 0.3, 0.1)  # gruñidito celoso
-add(17.6, tono(300, 0.4, (1,), a=0.02, d=0.25, fend=600), 0.4, 0.05); add(19.2, tono(90, 0.25, (1, 0.4), d=0.1, fend=55), 0, 0.15)
 for i, m in enumerate([72, 76, 79, 84]): add(19.6 + i * 0.1, tono(nota(m), 1.2, (1, 0, 0.3), d=0.5), -0.3 + 0.2 * i, 0.06)
 f = int(0.8 * SR); b[-f:] *= np.linspace(1, 0, f)[:, None]; b /= np.abs(b).max() / 0.9; sf.write(sys.argv[1], b, SR); print("listo")
