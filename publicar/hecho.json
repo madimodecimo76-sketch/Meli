@@ -107,5 +107,20 @@
    "id": "6b12d5e127b613328e9baae8",
    "status": "sent"
   }
+ },
+ "osito-instagram": {
+  "ok": true,
+  "en": "2026-12-04T15:27:46+00:00",
+  "r": {
+   "id": "18137935690754161"
+  }
+ },
+ "osito-facebook": {
+  "ok": true,
+  "en": "2026-12-04T15:27:46+00:00",
+  "r": {
+   "video_id": "1182213374341036",
+   "portada": true
+  }
  }
 }
