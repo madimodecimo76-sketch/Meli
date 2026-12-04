@@ -107,5 +107,15 @@
    "id": "6b12d5e127b613328e9baae8",
    "status": "sent"
   }
+ },
+ "osito-instagram": {
+  "ok": false,
+  "en": "2026-12-04T15:15:43+00:00",
+  "error": "HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AFN7eV9_3_fSljxjKdtCxOW\"}}"
+ },
+ "osito-facebook": {
+  "ok": false,
+  "en": "2026-12-04T15:15:43+00:00",
+  "error": "HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AS1wvpgIqFP_GNbhP59UoPw\"}}"
  }
 }
