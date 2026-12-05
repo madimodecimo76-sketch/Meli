@@ -189,5 +189,36 @@
    "id": "6b1362a5a9e9f3efc0eb3d69",
    "status": "sent"
   }
+ },
+ "juguetes3-instagram": {
+  "ok": true,
+  "en": "2026-12-05T17:00:34+00:00",
+  "r": {
+   "id": "17955090432346979"
+  }
+ },
+ "juguetes3-facebook": {
+  "ok": true,
+  "en": "2026-12-05T17:00:34+00:00",
+  "r": {
+   "video_id": "2341884876609881",
+   "portada": true
+  }
+ },
+ "juguetes3-tiktok": {
+  "ok": true,
+  "en": "2026-12-05T17:00:34+00:00",
+  "r": {
+   "id": "6b14437b13cbf224990a6f3f",
+   "status": "sending"
+  }
+ },
+ "juguetes3-youtube": {
+  "ok": true,
+  "en": "2026-12-05T17:00:34+00:00",
+  "r": {
+   "id": "6b1443866eec0b01ffba1b52",
+   "status": "sent"
+  }
  }
 }
