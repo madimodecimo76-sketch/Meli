@@ -158,5 +158,36 @@
   "ok": false,
   "en": "2026-12-04T20:01:20+00:00",
   "error": "Buffer: Invalid post: Video must be vertical or square for YouTube Shorts."
+ },
+ "juguetes2-instagram": {
+  "ok": true,
+  "en": "2026-12-05T01:01:23+00:00",
+  "r": {
+   "id": "18105152519647252"
+  }
+ },
+ "juguetes2-facebook": {
+  "ok": true,
+  "en": "2026-12-05T01:01:23+00:00",
+  "r": {
+   "video_id": "1684130586512972",
+   "portada": true
+  }
+ },
+ "juguetes2-tiktok": {
+  "ok": true,
+  "en": "2026-12-05T01:01:23+00:00",
+  "r": {
+   "id": "6b13629a7dfe7571aa1613fc",
+   "status": "sending"
+  }
+ },
+ "juguetes2-youtube": {
+  "ok": true,
+  "en": "2026-12-05T01:01:23+00:00",
+  "r": {
+   "id": "6b1362a5a9e9f3efc0eb3d69",
+   "status": "sent"
+  }
  }
 }
