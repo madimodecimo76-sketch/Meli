@@ -220,5 +220,36 @@
    "id": "6b1443866eec0b01ffba1b52",
    "status": "sent"
   }
+ },
+ "juguetes4-instagram": {
+  "ok": true,
+  "en": "2026-12-05T21:01:16+00:00",
+  "r": {
+   "id": "17867581233694729"
+  }
+ },
+ "juguetes4-facebook": {
+  "ok": true,
+  "en": "2026-12-05T21:01:16+00:00",
+  "r": {
+   "video_id": "1473213821692737",
+   "portada": true
+  }
+ },
+ "juguetes4-tiktok": {
+  "ok": true,
+  "en": "2026-12-05T21:01:16+00:00",
+  "r": {
+   "id": "6b147bd9b4760ec00e16aab1",
+   "status": "sending"
+  }
+ },
+ "juguetes4-youtube": {
+  "ok": true,
+  "en": "2026-12-05T21:01:16+00:00",
+  "r": {
+   "id": "6b147be41c202fc1dc2316bf",
+   "status": "sent"
+  }
  }
 }
