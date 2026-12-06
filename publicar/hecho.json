@@ -282,5 +282,36 @@
    "id": "6b14b469b4760ec00e30cbca",
    "status": "sent"
   }
+ },
+ "estaciones-instagram": {
+  "ok": true,
+  "en": "2026-12-06T17:01:07+00:00",
+  "r": {
+   "id": "18120007487113240"
+  }
+ },
+ "estaciones-facebook": {
+  "ok": true,
+  "en": "2026-12-06T17:01:07+00:00",
+  "r": {
+   "video_id": "1700015584871367",
+   "portada": true
+  }
+ },
+ "estaciones-tiktok": {
+  "ok": true,
+  "en": "2026-12-06T17:01:07+00:00",
+  "r": {
+   "id": "6b15950c0b3f568c37bf930d",
+   "status": "sending"
+  }
+ },
+ "estaciones-youtube": {
+  "ok": true,
+  "en": "2026-12-06T17:01:07+00:00",
+  "r": {
+   "id": "6b1595171c3199c0f2b2c4de",
+   "status": "sending"
+  }
  }
 }
