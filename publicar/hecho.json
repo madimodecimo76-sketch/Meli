@@ -313,5 +313,36 @@
    "id": "6b1595171c3199c0f2b2c4de",
    "status": "sending"
   }
+ },
+ "tiempo-sin-ti-instagram": {
+  "ok": true,
+  "en": "2026-12-06T21:01:15+00:00",
+  "r": {
+   "id": "17924288334456247"
+  }
+ },
+ "tiempo-sin-ti-facebook": {
+  "ok": true,
+  "en": "2026-12-06T21:01:15+00:00",
+  "r": {
+   "video_id": "1718889086630302",
+   "portada": true
+  }
+ },
+ "tiempo-sin-ti-tiktok": {
+  "ok": true,
+  "en": "2026-12-06T21:01:15+00:00",
+  "r": {
+   "id": "6b15cd85083dff6f3f727435",
+   "status": "sending"
+  }
+ },
+ "tiempo-sin-ti-youtube": {
+  "ok": true,
+  "en": "2026-12-06T21:01:15+00:00",
+  "r": {
+   "id": "6b15cd8fe86a979a5a5e07a8",
+   "status": "sent"
+  }
  }
 }
