@@ -367,5 +367,13 @@
    "id": "6b160589e73672f5f7d959a1",
    "status": "sending"
   }
+ },
+ "lugar-seguro-youtube": {
+  "ok": true,
+  "en": "2026-12-07T02:05:03+00:00",
+  "r": {
+   "id": "6b161450e32eb2caf203f877",
+   "status": "sent"
+  }
  }
 }
