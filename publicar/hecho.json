@@ -344,5 +344,36 @@
    "id": "6b15cd8fe86a979a5a5e07a8",
    "status": "sent"
   }
+ },
+ "lugar-seguro-instagram": {
+  "ok": true,
+  "en": "2026-12-07T01:01:09+00:00",
+  "r": {
+   "id": "18136848517828453"
+  }
+ },
+ "lugar-seguro-facebook": {
+  "ok": true,
+  "en": "2026-12-07T01:01:09+00:00",
+  "r": {
+   "video_id": "1733585901487336",
+   "portada": true
+  }
+ },
+ "lugar-seguro-tiktok": {
+  "ok": true,
+  "en": "2026-12-07T01:01:09+00:00",
+  "r": {
+   "id": "6b160589e73672f5f7d959a1",
+   "status": "sending"
+  }
+ },
+ "lugar-seguro-youtube": {
+  "ok": true,
+  "en": "2026-12-07T01:01:09+00:00",
+  "r": {
+   "id": "6b160594ae5ec0475a82e674",
+   "status": "error"
+  }
  }
 }
