@@ -375,5 +375,36 @@
    "id": "6b161450e32eb2caf203f877",
    "status": "sent"
   }
+ },
+ "por-que-corres-instagram": {
+  "ok": true,
+  "en": "2026-12-08T01:01:43+00:00",
+  "r": {
+   "id": "18103585451086904"
+  }
+ },
+ "por-que-corres-facebook": {
+  "ok": true,
+  "en": "2026-12-08T01:01:43+00:00",
+  "r": {
+   "video_id": "1793523931725556",
+   "portada": true
+  }
+ },
+ "por-que-corres-tiktok": {
+  "ok": true,
+  "en": "2026-12-08T01:01:43+00:00",
+  "r": {
+   "id": "6b1757381242f3bd97faacda",
+   "status": "sending"
+  }
+ },
+ "por-que-corres-youtube": {
+  "ok": true,
+  "en": "2026-12-08T01:01:43+00:00",
+  "r": {
+   "id": "6b175743a8ee5de04690ffc8",
+   "status": "sent"
+  }
  }
 }
