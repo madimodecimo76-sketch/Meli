@@ -406,5 +406,36 @@
    "id": "6b175743a8ee5de04690ffc8",
    "status": "sent"
   }
+ },
+ "regalos1-instagram": {
+  "ok": true,
+  "en": "2026-12-10T19:49:39+00:00",
+  "r": {
+   "id": "18130305610927898"
+  }
+ },
+ "regalos1-facebook": {
+  "ok": true,
+  "en": "2026-12-10T19:49:39+00:00",
+  "r": {
+   "video_id": "1933995957609071",
+   "portada": true
+  }
+ },
+ "regalos1-tiktok": {
+  "ok": true,
+  "en": "2026-12-10T19:49:39+00:00",
+  "r": {
+   "id": "6b1b0290affe20aa213c3475",
+   "status": "sending"
+  }
+ },
+ "regalos1-youtube": {
+  "ok": true,
+  "en": "2026-12-10T19:49:39+00:00",
+  "r": {
+   "id": "6b1b029aaffe20aa213c3502",
+   "status": "sent"
+  }
  }
 }
