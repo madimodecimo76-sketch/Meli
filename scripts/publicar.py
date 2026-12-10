@@ -171,7 +171,27 @@ def probar_facebook():
     print("borrar:", pedir(f"{G}/{ini['video_id']}?access_token={tok}", None, None, "DELETE"))
 
 
+def editar():
+    """Corrige publicaciones ya hechas según publicar/ediciones.json: [{red, id, cuenta, texto}].
+    Facebook: cambia la descripción del video. Instagram: intenta cambiar el pie y, si la API no lo permite, deja el texto como comentario."""
+    for e in json.load(open("publicar/ediciones.json")):
+        try:
+            if e["red"] == "facebook":
+                tok = meta(f"{e['cuenta']}?fields=access_token")["access_token"]
+                print(e["id"], "facebook:", pedir(f"{G}/{e['id']}", {"description": e["texto"], "access_token": tok}), flush=True)
+            elif e["red"] == "instagram":
+                try:
+                    print(e["id"], "instagram pie:", meta(e["id"], {"caption": e["texto"]}), flush=True)
+                except Exception as x:
+                    print(e["id"], "pie no editable:", str(x)[:200], flush=True)
+                    print(e["id"], "instagram comentario:", meta(f"{e['id']}/comments", {"message": e["comentario"]}), flush=True)
+        except Exception as x:
+            print(e["id"], "ERROR:", str(x)[:400], flush=True)
+
+
 def main():
+    if "--editar" in sys.argv:
+        return editar()
     if "--verificar" in sys.argv:
         return verificar()
     if "--probar-facebook" in sys.argv:
