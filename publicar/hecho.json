@@ -592,5 +592,36 @@
    "id": "6b1d73cde4127730e16f669a",
    "status": "error"
   }
+ },
+ "regalos7-instagram": {
+  "ok": true,
+  "en": "2026-12-12T21:54:21+00:00",
+  "r": {
+   "id": "18362247094174915"
+  }
+ },
+ "regalos7-facebook": {
+  "ok": true,
+  "en": "2026-12-12T21:54:21+00:00",
+  "r": {
+   "video_id": "1483853369868353",
+   "portada": true
+  }
+ },
+ "regalos7-tiktok": {
+  "ok": true,
+  "en": "2026-12-12T21:54:21+00:00",
+  "r": {
+   "id": "6b1dc2e0bc9ba00e328d8b7a",
+   "status": "sending"
+  }
+ },
+ "regalos7-youtube": {
+  "ok": true,
+  "en": "2026-12-12T21:54:21+00:00",
+  "r": {
+   "id": "6b1dc2eb6424bceeb23de8b6",
+   "status": "sent"
+  }
  }
 }
