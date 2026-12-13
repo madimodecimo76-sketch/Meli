@@ -654,5 +654,36 @@
    "id": "6b1dfa5374fb133409267ea0",
    "status": "error"
   }
+ },
+ "regalos9-instagram": {
+  "ok": true,
+  "en": "2026-12-13T21:33:56+00:00",
+  "r": {
+   "id": "18001170576059450"
+  }
+ },
+ "regalos9-facebook": {
+  "ok": true,
+  "en": "2026-12-13T21:33:56+00:00",
+  "r": {
+   "video_id": "1154743090484434",
+   "portada": true
+  }
+ },
+ "regalos9-tiktok": {
+  "ok": true,
+  "en": "2026-12-13T21:33:56+00:00",
+  "r": {
+   "id": "6b1f0fb2bee0e9daae05f88d",
+   "status": "sending"
+  }
+ },
+ "regalos9-youtube": {
+  "ok": true,
+  "en": "2026-12-13T21:33:56+00:00",
+  "r": {
+   "id": "6b1f0fbccc218f1d97cd0995",
+   "status": "sent"
+  }
  }
 }
