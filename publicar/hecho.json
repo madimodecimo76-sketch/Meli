@@ -623,5 +623,36 @@
    "id": "6b1dc2eb6424bceeb23de8b6",
    "status": "sent"
   }
+ },
+ "regalos8-instagram": {
+  "ok": true,
+  "en": "2026-12-13T01:51:12+00:00",
+  "r": {
+   "id": "18158641222541200"
+  }
+ },
+ "regalos8-facebook": {
+  "ok": true,
+  "en": "2026-12-13T01:51:12+00:00",
+  "r": {
+   "video_id": "2401225023957801",
+   "portada": true
+  }
+ },
+ "regalos8-tiktok": {
+  "ok": true,
+  "en": "2026-12-13T01:51:12+00:00",
+  "r": {
+   "id": "6b1dfa49cc218f1d977a5f94",
+   "status": "sending"
+  }
+ },
+ "regalos8-youtube": {
+  "ok": true,
+  "en": "2026-12-13T01:51:12+00:00",
+  "r": {
+   "id": "6b1dfa5374fb133409267ea0",
+   "status": "error"
+  }
  }
 }
