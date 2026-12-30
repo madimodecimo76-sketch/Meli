@@ -35,8 +35,8 @@ def _pedir(url, datos=None, headers=None, metodo=None, crudo=False):
 
 def token():
     datos = urllib.parse.urlencode({
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token",
+        "client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token",
     }).encode()
     return _pedir("https://oauth2.googleapis.com/token", datos,
                   {"Content-Type": "application/x-www-form-urlencoded"})["access_token"]
@@ -118,6 +118,9 @@ def publicar(e, raiz_repo):
 
 
 def verificar():
+    for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        v = os.environ.get(n, "")
+        print(f"{n}: {len(v)} caracteres, empieza con {v.strip()[:4]!r}, termina en ...{v.strip()[-22:] if n == 'YT_CLIENT_ID' else ''}, espacios/saltos al borde: {v != v.strip()}")
     tok = token()
     c = _pedir(f"{API}/channels?part=snippet,status&mine=true", headers={"Authorization": f"Bearer {tok}"})
     for ch in c.get("items", []):
