@@ -112,7 +112,7 @@ CREAR = """mutation($i: CreatePostInput!) { createPost(input: $i) {
 
 def buffer(e):
     md = {"tiktok": {"title": e.get("titulo", "")}} if e["red"] == "tiktok" else {"youtube": {
-        "type": "short", "title": e["titulo"], "categoryId": e.get("categoria", "27"),
+        "type": "regularVideo" if e.get("formato") in ("largo", "16x9") else "short", "title": e["titulo"][:100], "categoryId": e.get("categoria", "27"),
         "madeForKids": False, "privacy": "public", "notifySubscribers": True}}
     i = {"channelId": e["cuenta"], "text": e["texto"], "mode": "shareNow", "schedulingType": "automatic",
          "needsApproval": False, "metadata": md,

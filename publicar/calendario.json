@@ -1,840 +1,945 @@
 [
-  {
-    "id": "paquete-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-02T17:01:20-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
-    "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre #Reels"
-  },
-  {
-    "id": "paquete-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-02T17:01:20-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
-    "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre",
-    "portada": "publicar/portadas/paquete-misterioso.jpg"
-  },
-  {
-    "id": "paquete-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-02T17:01:20-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
-    "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre",
-    "titulo": "Cuando tu amorcito compra muchas cosas con tu tarjeta 📦💕"
-  },
-  {
-    "id": "paquete-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-02T17:01:20-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
-    "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre #Shorts",
-    "titulo": "Cuando tu amorcito compra muchas cosas con tu tarjeta 📦💕 #Shorts",
-    "categoria": "23"
-  },
-  {
-    "id": "primera-navidad-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-02T20:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
-    "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos #Reels"
-  },
-  {
-    "id": "primera-navidad-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-02T20:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
-    "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos",
-    "portada": "publicar/portadas/primera-navidad.jpg"
-  },
-  {
-    "id": "primera-navidad-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-02T20:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
-    "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos",
-    "titulo": "Nuestra primera Navidad juntos 🎄💕"
-  },
-  {
-    "id": "primera-navidad-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-02T20:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
-    "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos #Shorts",
-    "titulo": "Nuestra primera Navidad juntos 🎄💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "siempre-tiempo-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-03T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
-    "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina #Reels"
-  },
-  {
-    "id": "siempre-tiempo-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-03T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
-    "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina",
-    "portada": "publicar/portadas/siempre-hay-tiempo.jpg"
-  },
-  {
-    "id": "siempre-tiempo-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-03T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
-    "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina",
-    "titulo": "Siempre hay tiempo para las cosas importantes 💕"
-  },
-  {
-    "id": "siempre-tiempo-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-03T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
-    "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina #Shorts",
-    "titulo": "Siempre hay tiempo para las cosas importantes 💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "estaciones-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-06T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
-    "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera #Reels"
-  },
-  {
-    "id": "estaciones-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-06T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
-    "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera",
-    "portada": "publicar/portadas/estaciones.jpg"
-  },
-  {
-    "id": "estaciones-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-06T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
-    "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera",
-    "titulo": "Todas las estaciones… contigo 💕"
-  },
-  {
-    "id": "estaciones-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-06T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
-    "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera #Shorts",
-    "titulo": "Todas las estaciones… contigo 💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "tiempo-sin-ti-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-06T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
-    "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos #Reels"
-  },
-  {
-    "id": "tiempo-sin-ti-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-06T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
-    "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos",
-    "portada": "publicar/portadas/tiempo-sin-ti.jpg"
-  },
-  {
-    "id": "tiempo-sin-ti-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-06T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
-    "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos",
-    "titulo": "El tiempo sin ti no avanza… 💕"
-  },
-  {
-    "id": "tiempo-sin-ti-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-06T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
-    "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos #Shorts",
-    "titulo": "El tiempo sin ti no avanza… 💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "lugar-seguro-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-06T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
-    "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos #Reels"
-  },
-  {
-    "id": "lugar-seguro-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-06T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
-    "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos",
-    "portada": "publicar/portadas/lugar-seguro.jpg"
-  },
-  {
-    "id": "lugar-seguro-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-06T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
-    "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos",
-    "titulo": "Yo llegando a mi lugar seguro 🏠💕"
-  },
-  {
-    "id": "lugar-seguro-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-06T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
-    "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos #Shorts",
-    "titulo": "Yo llegando a mi lugar seguro 🏠💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "por-que-corres-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-07T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
-    "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos #Reels"
-  },
-  {
-    "id": "por-que-corres-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-07T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
-    "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos",
-    "portada": "publicar/portadas/por-que-corres.jpg"
-  },
-  {
-    "id": "por-que-corres-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-07T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
-    "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos",
-    "titulo": "¿Por qué corres, si ya estamos juntos? 💕"
-  },
-  {
-    "id": "por-que-corres-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-07T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
-    "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos #Shorts",
-    "titulo": "¿Por qué corres, si ya estamos juntos? 💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "osito-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-04T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
-    "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito #Reels"
-  },
-  {
-    "id": "osito-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-04T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
-    "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito",
-    "portada": "publicar/portadas/osito.jpg"
-  },
-  {
-    "id": "osito-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-04T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
-    "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito",
-    "titulo": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕"
-  },
-  {
-    "id": "osito-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-04T09:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
-    "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito #Shorts",
-    "titulo": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕 #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "juguetes1-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-04T14:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
-    "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto #Reels"
-  },
-  {
-    "id": "juguetes1-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-04T14:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
-    "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto",
-    "portada": "publicar/portadas/juguete1-carro-robot.jpg"
-  },
-  {
-    "id": "juguetes1-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-04T14:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
-    "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto",
-    "titulo": "¿Carro o robot? ¡Los dos! 🤖 Juguetes para tu hijo esta Navidad (Parte 1)"
-  },
-  {
-    "id": "juguetes1-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-04T14:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
-    "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto #Shorts",
-    "titulo": "¿Carro o robot? ¡Los dos! 🤖 Juguetes para tu hijo esta Navidad (Parte 1) #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "juguetes2-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-04T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
-    "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo #Reels"
-  },
-  {
-    "id": "juguetes2-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-04T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
-    "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo",
-    "portada": "publicar/portadas/juguete2-lego-astronauta.jpg"
-  },
-  {
-    "id": "juguetes2-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-04T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
-    "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo",
-    "titulo": "Para tu futuro astronauta 🚀 LEGO 3 en 1 | Juguetes para Navidad (Parte 2)"
-  },
-  {
-    "id": "juguetes2-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-04T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
-    "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo #Shorts",
-    "titulo": "Para tu futuro astronauta 🚀 LEGO 3 en 1 | Juguetes para Navidad (Parte 2) #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "juguetes3-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-05T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
-    "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Reels"
-  },
-  {
-    "id": "juguetes3-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-05T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
-    "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
-    "portada": "publicar/portadas/juguete3-miles-morales.jpg"
-  },
-  {
-    "id": "juguetes3-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-05T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
-    "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
-    "titulo": "El regalo para el fan de Spider-Man 🕷️ Miles Morales | Juguetes para Navidad (Parte 3)"
-  },
-  {
-    "id": "juguetes3-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-05T11:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
-    "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Shorts",
-    "titulo": "El regalo para el fan de Spider-Man 🕷️ Miles Morales | Juguetes para Navidad (Parte 3) #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "juguetes4-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-05T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
-    "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026 #Reels"
-  },
-  {
-    "id": "juguetes4-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-05T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
-    "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026",
-    "portada": "publicar/portadas/juguete4-hidrogel.jpg"
-  },
-  {
-    "id": "juguetes4-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-05T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
-    "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026",
-    "titulo": "¡Adiós pantallas, hola patio! 🌳 Juguetes para tu hijo esta Navidad (Parte 4)"
-  },
-  {
-    "id": "juguetes4-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-05T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
-    "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026 #Shorts",
-    "titulo": "¡Adiós pantallas, hola patio! 🌳 Juguetes para tu hijo esta Navidad (Parte 4) #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "juguetes5-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-05T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
-    "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Reels"
-  },
-  {
-    "id": "juguetes5-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-05T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
-    "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
-    "portada": "publicar/portadas/juguete5-peluche.jpg"
-  },
-  {
-    "id": "juguetes5-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-05T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
-    "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
-    "titulo": "Su superhéroe para dormir 🧸 Peluche gigante | Juguetes para Navidad (Parte 5)"
-  },
-  {
-    "id": "juguetes5-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-05T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
-    "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Shorts",
-    "titulo": "Su superhéroe para dormir 🧸 Peluche gigante | Juguetes para Navidad (Parte 5) #Shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "juguetes-largo-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-04T14:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguetes-navidad-16x9.mp4",
-    "texto": "¿Todavía no sabes qué regalarle a tu hijo esta Navidad? 🎁\nJuntamos 5 juguetes que cumplen con tres cosas: cuestan menos de $500 pesos, son muy divertidos y lo ponen a crear, a moverse y a imaginar. Todos son igual de buenos; la pregunta es cuál va más con tu hijo.\n\nTodos tienen descuento en Mercado Libre ahora mismo 🔥\n1️⃣ Carro que se transforma en robot 🤖 → https://meli.la/1zu3MJC\n2️⃣ LEGO Creator 3 en 1 Transbordador Espacial 🚀 → https://meli.la/1egcbLx\n3️⃣ Figura de Miles Morales (Spider-Man) 🕷️ → https://meli.la/2oNbSxF\n4️⃣ Pistola de hidrogel MP5 🌳 → https://meli.la/1gv48K2\n5️⃣ Peluche gigante de Spider-Man 60 cm 🧸 → https://meli.la/19PcoZA\n\n💬 ¿Cuál es el ideal para tu hijo? Cuéntamelo en los comentarios.\n\nCapítulos:\n0:00 Introducción\n0:20 Número 1 – Carro que se transforma en robot\n0:43 Número 2 – LEGO Creator 3 en 1 Transbordador Espacial\n1:06 Número 3 – Figura de Miles Morales\n1:30 Número 4 – Pistola de hidrogel MP5\n1:51 Número 5 – Peluche gigante de Spider-Man\n2:11 ¿Cuál es el ideal para tu hijo?\n\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo",
-    "titulo": "5 juguetes que tu hijo va a AMAR esta Navidad 🎄 (todos por menos de $500 MXN)",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos1-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-10T13:50:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos1-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-10T13:50:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo1.jpg"
-  },
-  {
-    "id": "regalos1-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-10T13:50:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 1: el termo que mantiene tu agua helada todo el día 🧊 #shorts"
-  },
-  {
-    "id": "regalos1-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-10T13:50:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 1: el termo que mantiene tu agua helada todo el día 🧊 #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos2-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-10T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos2-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-10T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo2.jpg"
-  },
-  {
-    "id": "regalos2-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-10T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 2: audífonos con cancelación de ruido y 60 h de batería 🎧 #shorts"
-  },
-  {
-    "id": "regalos2-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-10T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 2: audífonos con cancelación de ruido y 60 h de batería 🎧 #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos3-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-11T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos3-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-11T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo3.jpg"
-  },
-  {
-    "id": "regalos3-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-11T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 3: el auto volador de LEGO Harry Potter ⚡ #shorts"
-  },
-  {
-    "id": "regalos3-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-11T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 3: el auto volador de LEGO Harry Potter ⚡ #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos4-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-11T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos4-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-11T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo4.jpg"
-  },
-  {
-    "id": "regalos4-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-11T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 4: la bocina que llevas a todos lados 🔊 #shorts"
-  },
-  {
-    "id": "regalos4-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-11T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 4: la bocina que llevas a todos lados 🔊 #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos5-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-11T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos5-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-11T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo5.jpg"
-  },
-  {
-    "id": "regalos5-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-11T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 5: máscara del Hombre Araña con ojos que se mueven 🕷️ #shorts"
-  },
-  {
-    "id": "regalos5-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-11T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 5: máscara del Hombre Araña con ojos que se mueven 🕷️ #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos6-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-12T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos6-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-12T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo6.jpg"
-  },
-  {
-    "id": "regalos6-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-12T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 6: las pantuflas más tiernas para el frío 🐮 #shorts"
-  },
-  {
-    "id": "regalos6-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-12T10:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 6: las pantuflas más tiernas para el frío 🐮 #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos7-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-12T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos7-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-12T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo7.jpg"
-  },
-  {
-    "id": "regalos7-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-12T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 7: 120 plumones de doble punta para dibujar 🎨 #shorts"
-  },
-  {
-    "id": "regalos7-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-12T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 7: 120 plumones de doble punta para dibujar 🎨 #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos8-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-12T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos8-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-12T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo8.jpg"
-  },
-  {
-    "id": "regalos8-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-12T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 8: el regalo para él que nunca falla 👌 #shorts"
-  },
-  {
-    "id": "regalos8-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-12T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 8: el regalo para él que nunca falla 👌 #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos9-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-13T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos9-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-13T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo9.jpg"
-  },
-  {
-    "id": "regalos9-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-13T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 9: el kit perfecto para quien ama viajar ✈️ #shorts"
-  },
-  {
-    "id": "regalos9-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-13T15:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 9: el kit perfecto para quien ama viajar ✈️ #shorts",
-    "categoria": "22"
-  },
-  {
-    "id": "regalos10-instagram",
-    "red": "instagram",
-    "cuenta": "17841456665443845",
-    "cuando": "2026-12-13T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda"
-  },
-  {
-    "id": "regalos10-facebook",
-    "red": "facebook",
-    "cuenta": "1505273415993361",
-    "cuando": "2026-12-13T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda",
-    "portada": "publicar/portadas/regalo10.jpg"
-  },
-  {
-    "id": "regalos10-tiktok",
-    "red": "tiktok",
-    "cuenta": "6b109e228541f09ecb24b3b9",
-    "cuando": "2026-12-13T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 10: la mochila de Totoro para fans del anime 🌱 #shorts"
-  },
-  {
-    "id": "regalos10-youtube",
-    "red": "youtube",
-    "cuenta": "6b109e478541f09ecb24b4d4",
-    "cuando": "2026-12-13T19:00:00-06:00",
-    "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
-    "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda",
-    "titulo": "Regalo de Navidad Parte 10: la mochila de Totoro para fans del anime 🌱 #shorts",
-    "categoria": "22"
-  }
+ {
+  "id": "paquete-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-02T17:01:20-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
+  "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre #Reels"
+ },
+ {
+  "id": "paquete-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-02T17:01:20-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
+  "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre",
+  "portada": "publicar/portadas/paquete-misterioso.jpg"
+ },
+ {
+  "id": "paquete-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-02T17:01:20-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
+  "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre",
+  "titulo": "Cuando tu amorcito compra muchas cosas con tu tarjeta 📦💕"
+ },
+ {
+  "id": "paquete-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-02T17:01:20-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-paquete-misterioso-9x16.mp4",
+  "texto": "Cuando ves llegar los paquetes… pero uno es para ti 🥹📦💕\nComparte con esa persona que te vino a la mente 👀\n#parejas #compras #humor #amor #perritos #mercadolibre #Shorts",
+  "titulo": "Cuando tu amorcito compra muchas cosas con tu tarjeta 📦💕 #Shorts",
+  "categoria": "23"
+ },
+ {
+  "id": "primera-navidad-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-02T20:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
+  "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos #Reels"
+ },
+ {
+  "id": "primera-navidad-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-02T20:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
+  "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos",
+  "portada": "publicar/portadas/primera-navidad.jpg"
+ },
+ {
+  "id": "primera-navidad-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-02T20:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
+  "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos",
+  "titulo": "Nuestra primera Navidad juntos 🎄💕"
+ },
+ {
+  "id": "primera-navidad-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-02T20:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-primera-navidad-9x16.mp4",
+  "texto": "Parece que es una Navidad cualquiera… pero es nuestra primera Navidad juntos 🎄💕\nMándaselo a tu persona favorita 👀\n¿Cuántas Navidades llevan juntos? 👇\n#PrimeraNavidad #Parejas #Navidad #Amor #Perritos #Shorts",
+  "titulo": "Nuestra primera Navidad juntos 🎄💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "siempre-tiempo-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-03T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
+  "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina #Reels"
+ },
+ {
+  "id": "siempre-tiempo-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-03T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
+  "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina",
+  "portada": "publicar/portadas/siempre-hay-tiempo.jpg"
+ },
+ {
+  "id": "siempre-tiempo-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-03T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
+  "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina",
+  "titulo": "Siempre hay tiempo para las cosas importantes 💕"
+ },
+ {
+  "id": "siempre-tiempo-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-03T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-siempre-hay-tiempo-9x16.mp4",
+  "texto": "Siempre hay tiempo para las cosas importantes 💕\nMándaselo a quien nunca se va sin despedirse 👀\n¿Tú también regresas por tu besito? 👇\n#Parejas #Amor #Detalles #Perritos #Rutina #Shorts",
+  "titulo": "Siempre hay tiempo para las cosas importantes 💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "estaciones-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-06T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
+  "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera #Reels"
+ },
+ {
+  "id": "estaciones-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-06T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
+  "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera",
+  "portada": "publicar/portadas/estaciones.jpg"
+ },
+ {
+  "id": "estaciones-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-06T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
+  "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera",
+  "titulo": "Todas las estaciones… contigo 💕"
+ },
+ {
+  "id": "estaciones-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-06T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-4-estaciones-9x16.mp4",
+  "texto": "Todas las estaciones… contigo 💕\nEtiqueta a quien quieres en todas tus estaciones 👇\n#Parejas #Amor #Perritos #Invierno #Primavera #Shorts",
+  "titulo": "Todas las estaciones… contigo 💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "tiempo-sin-ti-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-06T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
+  "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos #Reels"
+ },
+ {
+  "id": "tiempo-sin-ti-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-06T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
+  "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos",
+  "portada": "publicar/portadas/tiempo-sin-ti.jpg"
+ },
+ {
+  "id": "tiempo-sin-ti-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-06T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
+  "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos",
+  "titulo": "El tiempo sin ti no avanza… 💕"
+ },
+ {
+  "id": "tiempo-sin-ti-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-06T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-el-tiempo-sin-ti-9x16.mp4",
+  "texto": "El tiempo sin ti no avanza… y cuando estás, avanza muy rápido 💕\nMándaselo a quien extrañas aunque se haya ido hace 5 minutos 👀\n#Parejas #Amor #TeExtraño #Perritos #Shorts",
+  "titulo": "El tiempo sin ti no avanza… 💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "lugar-seguro-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-06T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
+  "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos #Reels"
+ },
+ {
+  "id": "lugar-seguro-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-06T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
+  "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos",
+  "portada": "publicar/portadas/lugar-seguro.jpg"
+ },
+ {
+  "id": "lugar-seguro-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-06T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
+  "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos",
+  "titulo": "Yo llegando a mi lugar seguro 🏠💕"
+ },
+ {
+  "id": "lugar-seguro-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-06T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-lugar-seguro-9x16.mp4",
+  "texto": "Yo llegando a mi lugar seguro 🏠💕\nEtiqueta a tu lugar seguro 👇\n#Parejas #Amor #Hogar #Perritos #Shorts",
+  "titulo": "Yo llegando a mi lugar seguro 🏠💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "por-que-corres-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-07T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
+  "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos #Reels"
+ },
+ {
+  "id": "por-que-corres-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-07T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
+  "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos",
+  "portada": "publicar/portadas/por-que-corres.jpg"
+ },
+ {
+  "id": "por-que-corres-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-07T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
+  "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos",
+  "titulo": "¿Por qué corres, si ya estamos juntos? 💕"
+ },
+ {
+  "id": "por-que-corres-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-07T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-por-que-corres-9x16.mp4",
+  "texto": "¿Por qué corres, si ya estamos juntos? 💕\nMándaselo a quien siempre va con prisa 🏃‍♂️💨\n#Parejas #Amor #Disfrutar #Perritos #Shorts",
+  "titulo": "¿Por qué corres, si ya estamos juntos? 💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "osito-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-04T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
+  "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito #Reels"
+ },
+ {
+  "id": "osito-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-04T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
+  "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito",
+  "portada": "publicar/portadas/osito.jpg"
+ },
+ {
+  "id": "osito-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-04T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
+  "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito",
+  "titulo": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕"
+ },
+ {
+  "id": "osito-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-04T09:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/pruebas/argos-laika-osito-9x16.mp4",
+  "texto": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕\nEtiqueta a quien le regalarías uno 🐻\n#Parejas #Amor #Regalos #Perritos #Osito #Shorts",
+  "titulo": "Le regalé un osito… y ahora lo lleva a todos lados 🧸💕 #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "juguetes1-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-04T14:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
+  "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto #Reels"
+ },
+ {
+  "id": "juguetes1-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-04T14:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
+  "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto",
+  "portada": "publicar/portadas/juguete1-carro-robot.jpg"
+ },
+ {
+  "id": "juguetes1-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-04T14:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
+  "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto",
+  "titulo": "¿Carro o robot? ¡Los dos! 🤖 Juguetes para tu hijo esta Navidad (Parte 1)"
+ },
+ {
+  "id": "juguetes1-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-04T14:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete1-carro-robot-9x16.mp4",
+  "texto": "¿Tu hijo no sabe si ama más los carros o los robots? 🚗🤖 ¡Que no elija!\nEste carro a control remoto se transforma en robot con un solo botón, gira 360°, tiene luces LED y es recargable (nada de pilas 🔋).\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1zu3MJC\nGuárdalo para tu lista de regalos y sígueme para la parte 2 🎄\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo #CarroControlRemoto #Shorts",
+  "titulo": "¿Carro o robot? ¡Los dos! 🤖 Juguetes para tu hijo esta Navidad (Parte 1) #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "juguetes2-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-04T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
+  "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo #Reels"
+ },
+ {
+  "id": "juguetes2-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-04T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
+  "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo",
+  "portada": "publicar/portadas/juguete2-lego-astronauta.jpg"
+ },
+ {
+  "id": "juguetes2-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-04T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
+  "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo",
+  "titulo": "Para tu futuro astronauta 🚀 LEGO 3 en 1 | Juguetes para Navidad (Parte 2)"
+ },
+ {
+  "id": "juguetes2-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-04T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete2-lego-astronauta-9x16.mp4",
+  "texto": "¿Tu hijo dice que de grande quiere ser astronauta? 🚀👨‍🚀\nCon este LEGO Creator 3 en 1 arma un transbordador, un astronauta o una nave: cuando se aburra de uno, ¡arma otro!\nDesarrolla su motricidad, su paciencia y su imaginación, y es LEGO original 🛡️\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1egcbLx\nSígueme para la parte 3 🎄\n#LEGO #RegalosDeNavidad #JuguetesEducativos #Navidad2026 #MercadoLibre #IdeasDeRegalo #Shorts",
+  "titulo": "Para tu futuro astronauta 🚀 LEGO 3 en 1 | Juguetes para Navidad (Parte 2) #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "juguetes3-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-05T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
+  "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Reels"
+ },
+ {
+  "id": "juguetes3-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-05T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
+  "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
+  "portada": "publicar/portadas/juguete3-miles-morales.jpg"
+ },
+ {
+  "id": "juguetes3-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-05T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
+  "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
+  "titulo": "El regalo para el fan de Spider-Man 🕷️ Miles Morales | Juguetes para Navidad (Parte 3)"
+ },
+ {
+  "id": "juguetes3-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-05T11:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete3-miles-morales-9x16.mp4",
+  "texto": "¿Tu hijo ya vio la película del Hombre Araña más veces que tú? 🕷️🍿\nEsta figura de Miles Morales tiene 14 puntos de articulación, cara con y sin máscara, efecto de telaraña y base para lucirla.\nPara jugar hoy… y para coleccionar siempre 🏆\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/2oNbSxF\nEtiqueta a alguien que tenga un pequeño fan arácnido 🕸️\n#SpiderMan #MilesMorales #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Shorts",
+  "titulo": "El regalo para el fan de Spider-Man 🕷️ Miles Morales | Juguetes para Navidad (Parte 3) #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "juguetes4-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-05T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
+  "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026 #Reels"
+ },
+ {
+  "id": "juguetes4-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-05T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
+  "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026",
+  "portada": "publicar/portadas/juguete4-hidrogel.jpg"
+ },
+ {
+  "id": "juguetes4-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-05T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
+  "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026",
+  "titulo": "¡Adiós pantallas, hola patio! 🌳 Juguetes para tu hijo esta Navidad (Parte 4)"
+ },
+ {
+  "id": "juguetes4-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-05T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete4-hidrogel-9x16.mp4",
+  "texto": "¿Tu hijo tiene energía de sobra y se la pasa pegado a la pantalla? 📱➡️🌳\nSácalo al patio a jugar en equipo con sus primos, sus amigos… ¡o contigo!\nLas bolitas de gel son biodegradables, no son tóxicas y no manchan la ropa. Incluye visor de protección, láser, batería recargable y 60,000 bolitas.\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/1gv48K2\nSígueme para la parte 5 🎄\n#RegalosDeNavidad #JuegosAlAireLibre #JuguetesParaNiños #Hidrogel #MercadoLibre #Navidad2026 #Shorts",
+  "titulo": "¡Adiós pantallas, hola patio! 🌳 Juguetes para tu hijo esta Navidad (Parte 4) #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "juguetes5-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-05T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
+  "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Reels"
+ },
+ {
+  "id": "juguetes5-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-05T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
+  "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
+  "portada": "publicar/portadas/juguete5-peluche.jpg"
+ },
+ {
+  "id": "juguetes5-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-05T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
+  "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026",
+  "titulo": "Su superhéroe para dormir 🧸 Peluche gigante | Juguetes para Navidad (Parte 5)"
+ },
+ {
+  "id": "juguetes5-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-05T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguete5-peluche-9x16.mp4",
+  "texto": "¿Tu peque es fan del Hombre Araña, pero le da miedo la oscuridad? 🌙🕷️\nEste peluche gigante de 60 cm va a ser su superhéroe de noche 🦸‍♂️\nAlgodón suave, hipoalergénico, se lava en lavadora y no lleva pilas ni nada eléctrico: solo abrazos 🤗\n🔥 Ahora tiene descuento en Mercado Libre.\n👇 Link en la descripción / comentarios: https://meli.la/19PcoZA\nEnvíaselo a esa mamá o papá que todavía no sabe qué regalar 🎁\n#Peluche #SpiderMan #RegalosDeNavidad #JuguetesParaNiños #MercadoLibre #Navidad2026 #Shorts",
+  "titulo": "Su superhéroe para dormir 🧸 Peluche gigante | Juguetes para Navidad (Parte 5) #Shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "juguetes-largo-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-04T14:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/juguetes/juguetes-navidad-16x9.mp4",
+  "texto": "¿Todavía no sabes qué regalarle a tu hijo esta Navidad? 🎁\nJuntamos 5 juguetes que cumplen con tres cosas: cuestan menos de $500 pesos, son muy divertidos y lo ponen a crear, a moverse y a imaginar. Todos son igual de buenos; la pregunta es cuál va más con tu hijo.\n\nTodos tienen descuento en Mercado Libre ahora mismo 🔥\n1️⃣ Carro que se transforma en robot 🤖 → https://meli.la/1zu3MJC\n2️⃣ LEGO Creator 3 en 1 Transbordador Espacial 🚀 → https://meli.la/1egcbLx\n3️⃣ Figura de Miles Morales (Spider-Man) 🕷️ → https://meli.la/2oNbSxF\n4️⃣ Pistola de hidrogel MP5 🌳 → https://meli.la/1gv48K2\n5️⃣ Peluche gigante de Spider-Man 60 cm 🧸 → https://meli.la/19PcoZA\n\n💬 ¿Cuál es el ideal para tu hijo? Cuéntamelo en los comentarios.\n\nCapítulos:\n0:00 Introducción\n0:20 Número 1 – Carro que se transforma en robot\n0:43 Número 2 – LEGO Creator 3 en 1 Transbordador Espacial\n1:06 Número 3 – Figura de Miles Morales\n1:30 Número 4 – Pistola de hidrogel MP5\n1:51 Número 5 – Peluche gigante de Spider-Man\n2:11 ¿Cuál es el ideal para tu hijo?\n\n#RegalosDeNavidad #JuguetesParaNiños #Navidad2026 #MercadoLibre #IdeasDeRegalo",
+  "titulo": "5 juguetes que tu hijo va a AMAR esta Navidad 🎄 (todos por menos de $500 MXN)",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos1-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-10T13:50:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos1-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-10T13:50:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo1.jpg"
+ },
+ {
+  "id": "regalos1-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-10T13:50:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 1: el termo que mantiene tu agua helada todo el día 🧊 #shorts"
+ },
+ {
+  "id": "regalos1-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-10T13:50:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte1.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 1\n¿Conoces a alguien que siempre olvida tomar agua? 💧\nEste termo de 1.18 L tiene doble pared al vacío: frío hasta 24 h y caliente hasta 12 h. Tapa 2 en 1 con popote, no se derrama y viene en muchos colores.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1Jk89Tx\n#regalosdenavidad #ideasderegalo #navidad #termo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 1: el termo que mantiene tu agua helada todo el día 🧊 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos2-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-10T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos2-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-10T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo2.jpg"
+ },
+ {
+  "id": "regalos2-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-10T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 2: audífonos con cancelación de ruido y 60 h de batería 🎧 #shorts"
+ },
+ {
+  "id": "regalos2-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-10T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte2.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 2\nPara quien ama la música, pero vive rodeado de ruido 😩\nAudífonos Anker con cancelación de ruido, hasta 60 h de batería (5 min de carga = 4 h), graves potentes, modo ambiente y app con ecualizador. Súper cómodos.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2G3huJr\n#regalosdenavidad #ideasderegalo #audifonos #anker #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 2: audífonos con cancelación de ruido y 60 h de batería 🎧 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos3-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-11T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos3-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-11T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo3.jpg"
+ },
+ {
+  "id": "regalos3-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-11T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 3: el auto volador de LEGO Harry Potter ⚡ #shorts"
+ },
+ {
+  "id": "regalos3-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-11T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte3.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 3\n¿Tienes a un fan de Harry Potter en casa? ⚡\nEl auto volador de LEGO: 165 piezas, minifiguras de Harry y Ron, su lechuza y maletas en la cajuela. Puertas que abren. Para niños desde 7 años.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/18dc99Y\n#regalosdenavidad #lego #harrypotter #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 3: el auto volador de LEGO Harry Potter ⚡ #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos4-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-11T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos4-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-11T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo4.jpg"
+ },
+ {
+  "id": "regalos4-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-11T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 4: la bocina que llevas a todos lados 🔊 #shorts"
+ },
+ {
+  "id": "regalos4-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-11T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte4.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 4\nEl regalo para el que siempre pone la música 🎶\nBocina Bluetooth Heysong Solo: 16 W, sonido 360°, resistente al agua y al polvo (IP67), luces de colores, 12 h de batería y puedes conectar 2.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2zirV4C\n#regalosdenavidad #bocinabluetooth #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 4: la bocina que llevas a todos lados 🔊 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos5-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-11T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos5-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-11T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo5.jpg"
+ },
+ {
+  "id": "regalos5-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-11T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 5: máscara del Hombre Araña con ojos que se mueven 🕷️ #shorts"
+ },
+ {
+  "id": "regalos5-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-11T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte5.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 5\nPara el fan número 1 del Hombre Araña 🕷️\nSus ojos se abren, se cierran y parpadean con un anillo de control, ¡y tienen luz! Cubre toda la cara, es transpirable y tiene cierre invisible.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2cu5yAu\n#regalosdenavidad #spiderman #hombrearaña #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 5: máscara del Hombre Araña con ojos que se mueven 🕷️ #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos6-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-12T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos6-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-12T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo6.jpg"
+ },
+ {
+  "id": "regalos6-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-12T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 6: las pantuflas más tiernas para el frío 🐮 #shorts"
+ },
+ {
+  "id": "regalos6-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-12T10:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte6.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 6\n¿Conoces a alguien que siempre tiene los pies fríos? 🥶\nPantuflas de vaquita de felpa suavecita, interior calientito, cerradas al frente y con suela antiderrapante. Tallas para toda la familia.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/1GfbLuD\n#regalosdenavidad #pantuflas #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 6: las pantuflas más tiernas para el frío 🐮 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos7-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-12T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos7-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-12T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo7.jpg"
+ },
+ {
+  "id": "regalos7-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-12T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 7: 120 plumones de doble punta para dibujar 🎨 #shorts"
+ },
+ {
+  "id": "regalos7-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-12T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte7.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 7\nPara quien ama dibujar, colorear o hacer lettering 🎨\nSet de 120 plumones de doble punta: fina de 0.4 mm y de pincel. Tinta a base de agua, no tóxica, para niños y adultos. Con estuche organizador.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TJHvcU\n#regalosdenavidad #plumones #lettering #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 7: 120 plumones de doble punta para dibujar 🎨 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos8-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-12T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos8-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-12T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo8.jpg"
+ },
+ {
+  "id": "regalos8-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-12T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 8: el regalo para él que nunca falla 👌 #shorts"
+ },
+ {
+  "id": "regalos8-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-12T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte8.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 8\n¿No sabes qué regalarle a él? 🤔\nCartera de piel genuina con protección RFID, espacio para 8 tarjetas, billetes y monedero con cierre. Resiste el agua y los rayones.\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2QqLQee\n#regalosdenavidad #regaloparael #cartera #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 8: el regalo para él que nunca falla 👌 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos9-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-13T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos9-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-13T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo9.jpg"
+ },
+ {
+  "id": "regalos9-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-13T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 9: el kit perfecto para quien ama viajar ✈️ #shorts"
+ },
+ {
+  "id": "regalos9-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-13T15:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte9.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 9\nEl regalo perfecto para quien ama viajar ✈️\nKit de 7 neceseres transparentes e impermeables para organizar maquillaje, cremas y cables en la maleta. En color rosa 💕\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2knxxhZ\n#regalosdenavidad #viajes #neceser #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 9: el kit perfecto para quien ama viajar ✈️ #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "regalos10-instagram",
+  "red": "instagram",
+  "cuenta": "17841456665443845",
+  "cuando": "2026-12-13T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda"
+ },
+ {
+  "id": "regalos10-facebook",
+  "red": "facebook",
+  "cuenta": "1505273415993361",
+  "cuando": "2026-12-13T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda",
+  "portada": "publicar/portadas/regalo10.jpg"
+ },
+ {
+  "id": "regalos10-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-13T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 10: la mochila de Totoro para fans del anime 🌱 #shorts"
+ },
+ {
+  "id": "regalos10-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-13T19:00:00-06:00",
+  "video": "https://raw.githubusercontent.com/madimodecimo76-sketch/Meli/main/videos-final/regalos/regalo-navidad-parte10.mp4",
+  "texto": "🎄 Ideas de regalo para esta Navidad, parte 10\n¿Tienes a un fan del anime en tu lista? ✨\nMochila de Totoro con espacio para laptop de 15.6\", interior forrado, lona resistente y correas acolchadas. ¡Incluye llavero y pin de colección!\n🔥 Ahorita tiene descuento en Mercado Libre\n👉 Link: https://meli.la/2TrGFzu\n#regalosdenavidad #totoro #anime #mochila #ideasderegalo #mercadolibre #argosrecomienda",
+  "titulo": "Regalo de Navidad Parte 10: la mochila de Totoro para fans del anime 🌱 #shorts",
+  "categoria": "22"
+ },
+ {
+  "id": "historia-jefe-proyecto-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-29T20:55:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1JPpJsSEefZ_h9_D8drTYHViYk5b6oRU9&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Mi jefe me robó mi proyecto frente al director… pero le dejé una TRAMPA escondida 😏",
+  "texto": "Mi jefe presentó MI proyecto como suyo frente al director 😤 …no sabía que escondí mi nombre en cada diapositiva 🔍 #historias #storytime #trabajo #jefe #karma #parati #fyp"
+ },
+ {
+  "id": "historia-jefe-proyecto-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-29T20:55:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1JPpJsSEefZ_h9_D8drTYHViYk5b6oRU9&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Mi jefe me robó mi proyecto frente al director… pero le dejé una TRAMPA escondida 😏",
+  "texto": "Pasé tres meses creando un sistema que ahorraría millones a la empresa. Mi jefe lo presentó como suyo… sin saber que mi nombre estaba escondido en cada diapositiva. 🔍\n¿Qué habrías hecho tú? 👇 Suscríbete para más historias 🔔\n#historias #storytime #trabajo",
+  "categoria": "24"
+ },
+ {
+  "id": "historia-mesera-boda-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-29T20:55:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1aOhnnPTDPeafU-Lak65MfIyfPCjpgUOE&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Me humilló en su boda por ser mesera… sin saber que el salón era MÍO 💍",
+  "texto": "Me humilló en su boda por ser mesera 😡 …no sabía que el salón era MÍO 💍 #historias #storytime #boda #cuñada #karma #parati #fyp"
+ },
+ {
+  "id": "historia-mesera-boda-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-29T20:55:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1aOhnnPTDPeafU-Lak65MfIyfPCjpgUOE&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Me humilló en su boda por ser mesera… sin saber que el salón era MÍO 💍",
+  "texto": "La novia de mi hermano me despreciaba por ser mesera. En plena boda me gritó frente a todos… y no sabía que yo era la dueña del salón, ni que el micrófono seguía encendido. 🎤\nTe leo en los comentarios 👇 Suscríbete para más historias 🔔\n#historias #storytime #boda",
+  "categoria": "24"
+ },
+ {
+  "id": "historia-deposito-casero-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-30T09:00:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1-681ULQoCd4YFwH64n_q2W2wXniMBVhJ&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Mi casero se quedó con mi depósito… pero su PROPIO anuncio lo delató 🏠",
+  "texto": "Mi casero dijo que destrocé el depa para quedarse con mi depósito 😤 …y 2 días después publicó \"departamento como nuevo\" 🤦‍♂️ #historias #storytime #casero #renta #karma #parati #fyp"
+ },
+ {
+  "id": "historia-deposito-casero-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-30T09:00:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1-681ULQoCd4YFwH64n_q2W2wXniMBVhJ&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Mi casero se quedó con mi depósito… pero su PROPIO anuncio lo delató 🏠",
+  "texto": "Soy enfermera, ahorré meses para mi depósito y lo entregué todo impecable. Mi casero dijo que estaba destrozado… pero dos días después publicó un anuncio que decía \"como nuevo\". 🤦‍♂️ Así recuperé mi dinero y el de otros seis inquilinos.\nConsejo: graba siempre el departamento al recibirlo y al entregarlo 📹\n#historias #storytime #renta",
+  "categoria": "24"
+ },
+ {
+  "id": "historia-testamento-abuelo-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-30T14:00:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1N7nOaceT56eDkz-Ulk10IOHGrx4OBxKt&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Me trataban como SIRVIENTA… hasta que leyeron el testamento del abuelo 📜",
+  "texto": "Me trataban como sirvienta… hasta que leyeron el testamento del abuelo 📜👀 #historias #storytime #testamento #familia #karma #parati #fyp"
+ },
+ {
+  "id": "historia-testamento-abuelo-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-30T14:00:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1N7nOaceT56eDkz-Ulk10IOHGrx4OBxKt&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "Me trataban como SIRVIENTA… hasta que leyeron el testamento del abuelo 📜",
+  "texto": "La familia de mi esposo nunca me aceptó. Cuidé al abuelo tres años mientras ellos solo esperaban su dinero… pero el abuelo les tenía preparada una prueba, y un video que nadie esperaba. 🎥\nTe leo en los comentarios 👇 Suscríbete para más historias 🔔\n#historias #storytime #testamento",
+  "categoria": "24"
+ },
+ {
+  "id": "historia-tesis-copiada-tiktok",
+  "red": "tiktok",
+  "cuenta": "6b109e228541f09ecb24b3b9",
+  "cuando": "2026-12-30T18:00:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1KKb8yRQZboBHsyEScbnHp08E3cPEvC_D&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "El hijo del rector me acusó de copiar su tesis… y UNA pregunta lo destruyó 🎓",
+  "texto": "El hijo del rector me acusó de copiar su tesis 😤 …pero copió hasta la dedicatoria a MI abuela 🤦‍♂️ #historias #storytime #universidad #tesis #karma #parati #fyp"
+ },
+ {
+  "id": "historia-tesis-copiada-youtube",
+  "red": "youtube",
+  "cuenta": "6b109e478541f09ecb24b4d4",
+  "cuando": "2026-12-30T18:00:00-06:00",
+  "video": "https://drive.usercontent.google.com/download?id=1KKb8yRQZboBHsyEScbnHp08E3cPEvC_D&export=download&confirm=t",
+  "formato": "largo",
+  "titulo": "El hijo del rector me acusó de copiar su tesis… y UNA pregunta lo destruyó 🎓",
+  "texto": "Soy becado, trabajo de noche y mi mamá vende tamales. El hijo del rector copió mi tesis y me acusó a mí de plagio… pero copió hasta la dedicatoria a mi abuela. 🤦‍♂️\n¿Qué habrías hecho tú? 👇 Suscríbete para más historias 🔔\n#historias #storytime #universidad",
+  "categoria": "24"
+ }
 ]
