@@ -120,7 +120,7 @@ def publicar(e, raiz_repo):
 def verificar():
     for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
         v = os.environ.get(n, "")
-        print(f"{n}: {len(v)} caracteres, empieza con {v.strip()[:4]!r}, termina en ...{v.strip()[-22:] if n == 'YT_CLIENT_ID' else ''}, espacios/saltos al borde: {v != v.strip()}")
+        print(f"{n}: {len(v)} caracteres, empieza con {v.strip()[:4]!r}, completo (el ID no es secreto): {v.strip() if n == 'YT_CLIENT_ID' else '-'}, espacios/saltos al borde: {v != v.strip()}")
     tok = token()
     c = _pedir(f"{API}/channels?part=snippet,status&mine=true", headers={"Authorization": f"Bearer {tok}"})
     for ch in c.get("items", []):
