@@ -93,7 +93,7 @@ def publicar(e, raiz_repo):
     meta = {
         "snippet": {"title": e["titulo"][:100], "description": e["texto"][:5000],
                     "categoryId": e.get("categoria", "27"), "defaultLanguage": "es", "defaultAudioLanguage": "es-419",
-                    "tags": [t.lstrip("#") for t in e["texto"].split() if t.startswith("#")][:15]},
+                    "tags": (e.get("etiquetas") or [t.lstrip("#") for t in e["texto"].split() if t.startswith("#")])[:15]},
         "status": {"privacyStatus": e.get("privacidad", "public"), "selfDeclaredMadeForKids": False,
                    "embeddable": True},
     }
