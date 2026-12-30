@@ -35,8 +35,8 @@ def _pedir(url, datos=None, headers=None, metodo=None, crudo=False):
 
 def token():
     datos = urllib.parse.urlencode({
-        "client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token",
+        "client_id": os.environ["YT_CLIENT_ID"].strip().strip('"\'').strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip().strip('"\'').strip(),
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip().strip('"\'').strip(), "grant_type": "refresh_token",
     }).encode()
     return _pedir("https://oauth2.googleapis.com/token", datos,
                   {"Content-Type": "application/x-www-form-urlencoded"})["access_token"]
