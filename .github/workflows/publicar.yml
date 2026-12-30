@@ -24,18 +24,27 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 scripts/publicar.py --${{ inputs.modo }}
       - name: Explorar métricas
         if: github.event_name == 'workflow_dispatch' && inputs.modo == 'explorar'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 scripts/explorar.py
       - name: Publicar
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 scripts/publicar.py
       - name: Guardar lo publicado
         if: always()

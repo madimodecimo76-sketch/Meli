@@ -125,7 +125,16 @@ def buffer(e):
     return p["post"]
 
 
-RED = {"instagram": instagram, "facebook": facebook, "tiktok": buffer, "youtube": buffer}
+def youtube(e):
+    """Directo con la API de YouTube si existen los secretos YT_*; si no, Buffer."""
+    if not os.environ.get("YT_REFRESH_TOKEN"):
+        return buffer(e)
+    sys.path.insert(0, os.path.dirname(__file__))
+    import youtube_directo
+    return youtube_directo.publicar(e, os.path.join(RAIZ, ".."))
+
+
+RED = {"instagram": instagram, "facebook": facebook, "tiktok": buffer, "youtube": youtube}
 
 
 def verificar():
@@ -146,6 +155,12 @@ def verificar():
             print("  canales de", o["name"], ":", c.get("data") or c)
     except Exception as x:
         print("Buffer ERROR:", x)
+    if os.environ.get("YT_REFRESH_TOKEN"):
+        sys.path.insert(0, os.path.dirname(__file__))
+        import youtube_directo
+        youtube_directo.verificar()
+    else:
+        print("YouTube directo: faltan los secretos YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN")
 
 
 def probar_facebook():
