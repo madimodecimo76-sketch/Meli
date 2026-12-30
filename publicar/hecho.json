@@ -742,5 +742,25 @@
   "ok": false,
   "en": "2026-12-30T02:56:33+00:00",
   "error": "Buffer: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "historia-jefe-proyecto-yt": {
+  "ok": true,
+  "en": "2026-12-30T04:10:37+00:00",
+  "r": {
+   "id": "59LfUPXihEI",
+   "url": "https://youtu.be/59LfUPXihEI",
+   "privacidad": "public",
+   "miniatura": "ok"
+  }
+ },
+ "historia-mesera-boda-yt": {
+  "ok": true,
+  "en": "2026-12-30T04:10:37+00:00",
+  "r": {
+   "id": "gColycopUG0",
+   "url": "https://youtu.be/gColycopUG0",
+   "privacidad": "public",
+   "miniatura": "ok"
+  }
  }
 }
