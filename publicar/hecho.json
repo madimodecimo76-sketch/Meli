@@ -716,5 +716,31 @@
    "id": "6b1f5ad75764005428b66f6f",
    "status": "sent"
   }
+ },
+ "historia-jefe-proyecto-tiktok": {
+  "ok": true,
+  "en": "2026-12-30T02:56:33+00:00",
+  "r": {
+   "id": "6b3472e157756705bf8fa93d",
+   "status": "sending"
+  }
+ },
+ "historia-jefe-proyecto-youtube": {
+  "ok": false,
+  "en": "2026-12-30T02:56:33+00:00",
+  "error": "Buffer: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "historia-mesera-boda-tiktok": {
+  "ok": true,
+  "en": "2026-12-30T02:56:33+00:00",
+  "r": {
+   "id": "6b3472ec83506ddadd0dcc61",
+   "status": "sending"
+  }
+ },
+ "historia-mesera-boda-youtube": {
+  "ok": false,
+  "en": "2026-12-30T02:56:33+00:00",
+  "error": "Buffer: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  }
 }
