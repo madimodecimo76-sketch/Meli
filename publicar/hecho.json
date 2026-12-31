@@ -834,5 +834,37 @@
    "privacidad": "public",
    "miniatura": "ok"
   }
+ },
+ "confesion-06-jueves-instagram": {
+  "ok": true,
+  "en": "2026-12-31T17:04:23+00:00",
+  "r": {
+   "id": "18166773154454639"
+  }
+ },
+ "confesion-06-jueves-facebook": {
+  "ok": true,
+  "en": "2026-12-31T17:04:23+00:00",
+  "r": {
+   "video_id": "1476232167521899",
+   "portada": true
+  }
+ },
+ "confesion-06-jueves-tiktok": {
+  "ok": true,
+  "en": "2026-12-31T17:04:23+00:00",
+  "r": {
+   "id": "6b368b595871fb99d5f8816b",
+   "status": "sending"
+  }
+ },
+ "confesion-06-jueves-youtube": {
+  "ok": true,
+  "en": "2026-12-31T17:04:23+00:00",
+  "r": {
+   "id": "zXCVPRhkMiE",
+   "url": "https://youtu.be/zXCVPRhkMiE",
+   "privacidad": "public"
+  }
  }
 }
