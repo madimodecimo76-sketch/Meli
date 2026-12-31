@@ -866,5 +866,37 @@
    "url": "https://youtu.be/zXCVPRhkMiE",
    "privacidad": "public"
   }
+ },
+ "confesion-07-padrino-instagram": {
+  "ok": true,
+  "en": "2026-12-31T21:04:05+00:00",
+  "r": {
+   "id": "18011854431034689"
+  }
+ },
+ "confesion-07-padrino-facebook": {
+  "ok": true,
+  "en": "2026-12-31T21:04:05+00:00",
+  "r": {
+   "video_id": "1241183801829582",
+   "portada": true
+  }
+ },
+ "confesion-07-padrino-tiktok": {
+  "ok": true,
+  "en": "2026-12-31T21:04:05+00:00",
+  "r": {
+   "id": "6b36c3cc2d966fc1e366a33d",
+   "status": "sending"
+  }
+ },
+ "confesion-07-padrino-youtube": {
+  "ok": true,
+  "en": "2026-12-31T21:04:05+00:00",
+  "r": {
+   "id": "JKs-rZK7T8Q",
+   "url": "https://youtu.be/JKs-rZK7T8Q",
+   "privacidad": "public"
+  }
  }
 }
