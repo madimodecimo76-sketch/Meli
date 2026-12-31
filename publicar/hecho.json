@@ -798,5 +798,23 @@
    "privacidad": "public",
    "miniatura": "ok"
   }
+ },
+ "historia-tesis-copiada-tiktok": {
+  "ok": true,
+  "en": "2026-12-31T01:09:58+00:00",
+  "r": {
+   "id": "6b35ab675871fb99d59a47e3",
+   "status": "sending"
+  }
+ },
+ "historia-tesis-copiada-yt": {
+  "ok": true,
+  "en": "2026-12-31T01:09:58+00:00",
+  "r": {
+   "id": "8B7x28yDeqI",
+   "url": "https://youtu.be/8B7x28yDeqI",
+   "privacidad": "public",
+   "miniatura": "ok"
+  }
  }
 }
