@@ -930,5 +930,37 @@
    "url": "https://youtu.be/Bwo-VS6R7MQ",
    "privacidad": "public"
   }
+ },
+ "confesion-08-audios-instagram": {
+  "ok": true,
+  "en": "2027-01-01T17:04:19+00:00",
+  "r": {
+   "id": "18122224547612495"
+  }
+ },
+ "confesion-08-audios-facebook": {
+  "ok": true,
+  "en": "2027-01-01T17:04:19+00:00",
+  "r": {
+   "video_id": "1098753959906727",
+   "portada": true
+  }
+ },
+ "confesion-08-audios-tiktok": {
+  "ok": true,
+  "en": "2027-01-01T17:04:19+00:00",
+  "r": {
+   "id": "6b37dcd74ded4d9c910c9ca0",
+   "status": "sending"
+  }
+ },
+ "confesion-08-audios-youtube": {
+  "ok": true,
+  "en": "2027-01-01T17:04:19+00:00",
+  "r": {
+   "id": "n8b_CeJc_Vw",
+   "url": "https://youtu.be/n8b_CeJc_Vw",
+   "privacidad": "public"
+  }
  }
 }
