@@ -35,18 +35,18 @@
   }
  },
  "2026-12": {
-  "corte": "2026-12-02T18:00-06:00",
+  "corte": "2027-01-01T09:51-06:00",
   "redes": {
    "instagram": {
-    "publicaciones": 4,
+    "publicaciones": 10,
     "vistas": 0,
-    "likes": 0,
+    "likes": 4,
     "comentarios": 0,
     "compartidos": 0,
     "seguidores": 0
    },
    "facebook": {
-    "publicaciones": 3,
+    "publicaciones": 10,
     "vistas": 0,
     "likes": 0,
     "comentarios": 0,
@@ -54,17 +54,17 @@
     "seguidores": 0
    },
    "tiktok": {
-    "publicaciones": 4,
-    "vistas": 331,
-    "likes": 4,
-    "comentarios": 0,
-    "compartidos": 0
+    "publicaciones": 36,
+    "vistas": 8581,
+    "likes": 265,
+    "comentarios": 3,
+    "compartidos": 17
    },
    "youtube": {
-    "publicaciones": 4,
-    "vistas": 426,
-    "likes": 1,
-    "comentarios": 0,
+    "publicaciones": 33,
+    "vistas": 26180,
+    "likes": 218,
+    "comentarios": 5,
     "compartidos": 0
    }
   }
