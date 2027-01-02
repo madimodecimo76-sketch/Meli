@@ -607,3 +607,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #amistad #viuda #familia #shorts
+
+## Estuve casado 26 años con mi mejor amiga, y soy gay 🏳️‍🌈
+2027-01-03 11:00 (hora de México) · 15-fachada
+
+**instagram**
+Ella estaba embarazada de otro. Él no sabía cómo decirle que le gustaban los hombres. Esa noche hicieron un trato. 💍
+Duró veintiséis años, y nadie los ha cuidado mejor.
+
+¿Tú le llamarías un matrimonio de mentiras? 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amistad #matrimonio #familia #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+Ella estaba embarazada de otro. Él no sabía cómo decirle que le gustaban los hombres. Esa noche hicieron un trato. 💍
+Duró veintiséis años, y nadie los ha cuidado mejor.
+
+¿Tú le llamarías un matrimonio de mentiras? 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amistad #matrimonio #familia
+
+**tiktok**
+Estuve casado 26 años con mi mejor amiga, y soy gay 🏳️‍🌈
+¿Tú le llamarías un matrimonio de mentiras? 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amistad #matrimonio #familia #historiasdevida #storytime #parati #fyp
+
+**youtube**
+Ella estaba embarazada de otro. Él no sabía cómo decirle que le gustaban los hombres. Esa noche hicieron un trato. 💍
+Duró veintiséis años, y nadie los ha cuidado mejor.
+
+¿Tú le llamarías un matrimonio de mentiras? 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amistad #matrimonio #familia #shorts
