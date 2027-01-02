@@ -645,3 +645,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #amistad #matrimonio #familia #shorts
+
+## Cuidé hasta el final al papá que me pegaba 🥀
+2027-01-05 19:00 (hora de México) · 23-toalla
+
+**instagram**
+De niño sabía cómo venía su papá por el ruido de las llaves. Treinta años después, el único que contestó la llamada del hospital fue él. 🥀
+Una tarde, al alcanzar una toalla, lo entendió todo.
+
+¿Tú lo habrías cuidado? 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #papa #perdon #sanar #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+De niño sabía cómo venía su papá por el ruido de las llaves. Treinta años después, el único que contestó la llamada del hospital fue él. 🥀
+Una tarde, al alcanzar una toalla, lo entendió todo.
+
+¿Tú lo habrías cuidado? 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #papa #perdon #sanar
+
+**tiktok**
+Cuidé hasta el final al papá que me pegaba 🥀
+¿Tú lo habrías cuidado? 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #papa #perdon #sanar #historiasdevida #storytime #parati #fyp
+
+**youtube**
+De niño sabía cómo venía su papá por el ruido de las llaves. Treinta años después, el único que contestó la llamada del hospital fue él. 🥀
+Una tarde, al alcanzar una toalla, lo entendió todo.
+
+¿Tú lo habrías cuidado? 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #papa #perdon #sanar #shorts
