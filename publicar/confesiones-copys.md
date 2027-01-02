@@ -531,3 +531,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #alzheimer #amor #familia #shorts
+
+## Me fui un año al otro lado, y volví 19 años después 📒
+2027-01-05 11:00 (hora de México) · 21-libreta
+
+**instagram**
+Mandaba dinero cada quincena, y con eso sentía que cumplía. 📒
+Cuando regresó, su esposa sacó una libreta con todo apuntado.
+
+¿Tienes a alguien del otro lado? Etiquétalo 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #migrantes #familia #mexico #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+Mandaba dinero cada quincena, y con eso sentía que cumplía. 📒
+Cuando regresó, su esposa sacó una libreta con todo apuntado.
+
+¿Tienes a alguien del otro lado? Etiquétalo 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #migrantes #familia #mexico
+
+**tiktok**
+Me fui un año al otro lado, y volví 19 años después 📒
+¿Tienes a alguien del otro lado? Etiquétalo 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #migrantes #familia #mexico #historiasdevida #storytime #parati #fyp
+
+**youtube**
+Mandaba dinero cada quincena, y con eso sentía que cumplía. 📒
+Cuando regresó, su esposa sacó una libreta con todo apuntado.
+
+¿Tienes a alguien del otro lado? Etiquétalo 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #migrantes #familia #mexico #shorts
