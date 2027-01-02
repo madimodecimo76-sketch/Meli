@@ -417,3 +417,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #amorprohibido #infidelidad #duelo #shorts
+
+## Mi hermano pagó siete años de cárcel por mí ⚖️
+2027-01-04 11:00 (hora de México) · 18-hermano
+
+**instagram**
+Él iba manejando. Su hermano lo bajó del carro y se sentó en su lugar. 🚗
+Años después, su hija tuvo que escribir sobre la persona que más admira.
+
+¿Hasta dónde llegarías por un hermano? 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #hermanos #familia #arrepentimiento #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+Él iba manejando. Su hermano lo bajó del carro y se sentó en su lugar. 🚗
+Años después, su hija tuvo que escribir sobre la persona que más admira.
+
+¿Hasta dónde llegarías por un hermano? 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #hermanos #familia #arrepentimiento
+
+**tiktok**
+Mi hermano pagó siete años de cárcel por mí ⚖️
+¿Hasta dónde llegarías por un hermano? 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #hermanos #familia #arrepentimiento #historiasdevida #storytime #parati #fyp
+
+**youtube**
+Él iba manejando. Su hermano lo bajó del carro y se sentó en su lugar. 🚗
+Años después, su hija tuvo que escribir sobre la persona que más admira.
+
+¿Hasta dónde llegarías por un hermano? 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #hermanos #familia #arrepentimiento #shorts
