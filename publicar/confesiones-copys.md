@@ -341,3 +341,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #infidelidad #hijos #familia #shorts
+
+## Le mentí a mi hija sobre su papá durante 12 años 🎁
+2027-01-03 15:00 (hora de México) · 16-regalos
+
+**instagram**
+Cada cumpleaños compraba dos regalos: el suyo, y el del papá que nunca llamó. 🎁
+A ella siempre le gustaba más el del otro.
+
+¿Le habrías dicho la verdad? 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #padrastro #papaehija #familia #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+Cada cumpleaños compraba dos regalos: el suyo, y el del papá que nunca llamó. 🎁
+A ella siempre le gustaba más el del otro.
+
+¿Le habrías dicho la verdad? 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #padrastro #papaehija #familia
+
+**tiktok**
+Le mentí a mi hija sobre su papá durante 12 años 🎁
+¿Le habrías dicho la verdad? 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #padrastro #papaehija #familia #historiasdevida #storytime #parati #fyp
+
+**youtube**
+Cada cumpleaños compraba dos regalos: el suyo, y el del papá que nunca llamó. 🎁
+A ella siempre le gustaba más el del otro.
+
+¿Le habrías dicho la verdad? 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #padrastro #papaehija #familia #shorts
