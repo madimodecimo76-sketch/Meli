@@ -493,3 +493,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #sindromededown #papa #familia #shorts
+
+## Mi esposa tiene Alzheimer, y yo amo a otra mujer 🤍
+2027-01-04 19:00 (hora de México) · 20-novia
+
+**instagram**
+La baña, la peina y le da de comer. Y en la misma clínica se enamoró de alguien más. 🤍
+Un domingo, su hija llegó sin avisar.
+
+¿Está mal lo que hace? Te leo 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #alzheimer #amor #familia #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+La baña, la peina y le da de comer. Y en la misma clínica se enamoró de alguien más. 🤍
+Un domingo, su hija llegó sin avisar.
+
+¿Está mal lo que hace? Te leo 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #alzheimer #amor #familia
+
+**tiktok**
+Mi esposa tiene Alzheimer, y yo amo a otra mujer 🤍
+¿Está mal lo que hace? Te leo 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #alzheimer #amor #familia #historiasdevida #storytime #parati #fyp
+
+**youtube**
+La baña, la peina y le da de comer. Y en la misma clínica se enamoró de alguien más. 🤍
+Un domingo, su hija llegó sin avisar.
+
+¿Está mal lo que hace? Te leo 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #alzheimer #amor #familia #shorts
