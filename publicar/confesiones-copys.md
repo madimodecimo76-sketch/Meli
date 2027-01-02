@@ -455,3 +455,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #hermanos #familia #arrepentimiento #shorts
+
+## Abandoné a mi hijo con síndrome de Down, y volví 💙
+2027-01-04 15:00 (hora de México) · 19-viene
+
+**instagram**
+Le dijo a su esposa que iba por unas cobijas al carro, y se fue. Tardó cinco años en volver. 💙
+Ella le abrió la puerta con una sola condición.
+
+¿Tú le habrías abierto la puerta? 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #sindromededown #papa #familia #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+Le dijo a su esposa que iba por unas cobijas al carro, y se fue. Tardó cinco años en volver. 💙
+Ella le abrió la puerta con una sola condición.
+
+¿Tú le habrías abierto la puerta? 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #sindromededown #papa #familia
+
+**tiktok**
+Abandoné a mi hijo con síndrome de Down, y volví 💙
+¿Tú le habrías abierto la puerta? 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #sindromededown #papa #familia #historiasdevida #storytime #parati #fyp
+
+**youtube**
+Le dijo a su esposa que iba por unas cobijas al carro, y se fue. Tardó cinco años en volver. 💙
+Ella le abrió la puerta con una sola condición.
+
+¿Tú le habrías abierto la puerta? 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #sindromededown #papa #familia #shorts
