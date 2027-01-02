@@ -379,3 +379,41 @@ Suscríbete para más confesiones 🔔
 
 🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
 #confesiones #padrastro #papaehija #familia #shorts
+
+## En el velorio de mi amante, su esposo me ofreció un café ☕
+2027-01-03 19:00 (hora de México) · 17-miercoles
+
+**instagram**
+Durante quince años se vieron los miércoles. Nadie le avisó que ella había muerto, porque nadie sabía que había que avisarle. 🕯️
+En el velorio, su esposo se sentó junto a él.
+
+¿Le habrías dicho quién eras? 👇
+Sígueme para más confesiones 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amorprohibido #infidelidad #duelo #confesionesanonimas #historiasdevida #reels
+
+**facebook**
+Durante quince años se vieron los miércoles. Nadie le avisó que ella había muerto, porque nadie sabía que había que avisarle. 🕯️
+En el velorio, su esposo se sentó junto a él.
+
+¿Le habrías dicho quién eras? 👇 Compártelo con alguien que necesite escucharlo. 🖤
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amorprohibido #infidelidad #duelo
+
+**tiktok**
+En el velorio de mi amante, su esposo me ofreció un café ☕
+¿Le habrías dicho quién eras? 👇
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amorprohibido #infidelidad #duelo #historiasdevida #storytime #parati #fyp
+
+**youtube**
+Durante quince años se vieron los miércoles. Nadie le avisó que ella había muerto, porque nadie sabía que había que avisarle. 🕯️
+En el velorio, su esposo se sentó junto a él.
+
+¿Le habrías dicho quién eras? 👇
+Suscríbete para más confesiones 🔔
+
+🎹 Piano: Salamander Grand Piano, Alexander Holm (CC BY 3.0)
+#confesiones #amorprohibido #infidelidad #duelo #shorts
